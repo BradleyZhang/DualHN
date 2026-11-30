@@ -1,0 +1,1048 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>2026-11-30 on DualHN</title><link>https://BradleyZhang.github.io/DualHN/2026-11-30/</link><description>Recent content in 2026-11-30 on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 30 Nov 2026 10:49:13 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/2026-11-30/index.xml" rel="self" type="application/rss+xml"/><item><title>Google Antigravity ACP 使用“custom-agent”时每 token 消耗 4 倍配额</title><link>https://BradleyZhang.github.io/DualHN/2026-11-30/02-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token/</link><pubDate>Mon, 30 Nov 2026 10:49:13 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-11-30/02-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token/</guid><description>&lt;blockquote&gt;
+&lt;h3 id="antigravity-cli-version"&gt;Antigravity CLI Version&lt;/h3&gt;
+&lt;/blockquote&gt;
+&lt;h3 id="antigravity-cli-版本"&gt;Antigravity CLI 版本&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;1.5.17 (regressed vs 1.5.16)&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;1.5.17（较 1.5.16 版本出现回归）&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;h3 id="environment-context"&gt;Environment Context&lt;/h3&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;请提供需要翻译的英文原文内容。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;OS:&lt;/strong&gt; Linux x86_64 (Fedora 45)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Shell:&lt;/strong&gt; bash&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Terminal Emulator:&lt;/strong&gt; not applicable (reproduced via headless &lt;code&gt;agy acp&lt;/code&gt; stdio client)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Runtime Version:&lt;/strong&gt; Antigravity CLI 1.5.16 vs 1.5.17 (consumer OAuth plan, Gemini Models)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hardware Details:&lt;/strong&gt; x86_64 desktop, single isolated process per run (no concurrent sessions)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;操作系统:&lt;/strong&gt; Linux x86_64 (Fedora 45)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Shell:&lt;/strong&gt; bash&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;终端模拟器:&lt;/strong&gt; 不适用 (通过无头 &lt;code&gt;agy acp&lt;/code&gt; stdio 客户端重现)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;运行时版本:&lt;/strong&gt; Antigravity CLI 1.5.16 vs 1.5.17 (consumer OAuth 计划, Gemini 模型)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;硬件详情:&lt;/strong&gt; x86_64 桌面, 每次运行单个隔离进程 (无并发会话)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;h3 id="steps-to-reproduce"&gt;Steps to Reproduce&lt;/h3&gt;
+&lt;/blockquote&gt;
+&lt;h3 id="复现步骤"&gt;复现步骤&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Summary&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">[Bug]: agy acp --agent <custom-agent> consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 · Issue #1890 · google-antigravity/antigravity-cli · GitHub</a></p><blockquote>
+<h3 id="antigravity-cli-version">Antigravity CLI Version</h3>
+</blockquote>
+<h3 id="antigravity-cli-版本">Antigravity CLI 版本</h3>
+<blockquote>
+<p>1.5.17 (regressed vs 1.5.16)</p>
+</blockquote>
+<p>1.5.17（较 1.5.16 版本出现回归）</p>
+<blockquote>
+<h3 id="environment-context">Environment Context</h3>
+</blockquote>
+<p>请提供需要翻译的英文原文内容。</p>
+<blockquote>
+<ul>
+<li><strong>OS:</strong> Linux x86_64 (Fedora 45)</li>
+<li><strong>Shell:</strong> bash</li>
+<li><strong>Terminal Emulator:</strong> not applicable (reproduced via headless <code>agy acp</code> stdio client)</li>
+<li><strong>Runtime Version:</strong> Antigravity CLI 1.5.16 vs 1.5.17 (consumer OAuth plan, Gemini Models)</li>
+<li><strong>Hardware Details:</strong> x86_64 desktop, single isolated process per run (no concurrent sessions)</li>
+</ul>
+</blockquote>
+<ul>
+<li><strong>操作系统:</strong> Linux x86_64 (Fedora 45)</li>
+<li><strong>Shell:</strong> bash</li>
+<li><strong>终端模拟器:</strong> 不适用 (通过无头 <code>agy acp</code> stdio 客户端重现)</li>
+<li><strong>运行时版本:</strong> Antigravity CLI 1.5.16 vs 1.5.17 (consumer OAuth 计划, Gemini 模型)</li>
+<li><strong>硬件详情:</strong> x86_64 桌面, 每次运行单个隔离进程 (无并发会话)</li>
+</ul>
+<blockquote>
+<h3 id="steps-to-reproduce">Steps to Reproduce</h3>
+</blockquote>
+<h3 id="复现步骤">复现步骤</h3>
+<blockquote>
+<p><strong>Summary</strong></p>
+</blockquote>
+<p><strong>摘要</strong></p>
+<blockquote>
+<p>Starting in <code>agy</code> <strong>1.5.17</strong>, running <code>agy acp --agent &lt;custom-agent&gt;</code> consumes <strong>exactly 4.00× Gemini weekly and 5-hour quota per token</strong> compared to <strong>1.5.16</strong> on the exact same custom agent, model, and prompt. On the default agent (<code>agy acp</code> without <code>--agent</code>), 1.5.16 and 1.5.17 consume the exact same quota per token. Nothing in the 1.5.17 release notes mentions a 4× multiplier for custom agents.</p>
+</blockquote>
+<p>从 <code>agy</code> <strong>1.5.17</strong> 开始，运行 <code>agy acp --agent &lt;custom-agent&gt;</code> 在完全相同的自定义 Agent、模型和提示词上，每 token 所消耗的 Gemini 每周和 5 小时配额为 <strong>完全 4.00×</strong>，相比 <strong>1.5.16</strong>。</p>
+<p>在使用默认 Agent（<code>agy acp</code> 不带 <code>--agent</code>）时，<code>agy acp</code> 的 1.5.16 和 1.5.17 版本在每个 token 的配额消耗上完全相同。</p>
+<p>在 1.5.17 版本说明中，并未提及对自定义 Agent 的 <strong>4×</strong> 乘数。</p>
+<blockquote>
+<p><strong>Minimal reproduction</strong></p>
+</blockquote>
+<p><strong>最小复现</strong></p>
+<blockquote>
+<ol>
+<li>Create an empty directory with a <code>.git/</code> folder and a minimal custom agent (no tools, minimal 1-line prompt) at <code>.agents/agents/notools-custom.md</code>:</li>
+</ol>
+<pre tabindex="0"><code> ---
+ name: notools-custom
+ description: Minimal custom agent with no tools
+ mainAgent: true
+ subagent: false
+ tools: []
+ inheritCustomizations: false
+ excludeDefaultComponents: true
+ ---
+ You are a terse assistant. Answer directly.
+</code></pre><ol start="2">
+<li>Check baseline quota until two consecutive reads agree:</li>
+</ol>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"> <span class="nv">AGY_CLI_DISABLE_AUTO_UPDATE</span><span class="o">=</span><span class="m">1</span> agy -p <span class="s2">&#34;/usage&#34;</span> --output-format json
+</span></span></code></pre></div><p>Record <code>remaining_fraction</code> for <code>gemini-weekly</code> and <code>gemini-5h</code> under <code>Gemini Models</code>.
+3. Run one turn against <code>agy acp --agent notools-custom</code> with <code>Gemini 4 Neon (XHigh)</code> using a minimal stdio ACP client (<code>initialize</code> → <code>authenticate</code> → <code>session/new</code> with <code>mcpServers: []</code> and no <code>_meta</code> → <code>session/set_model</code> → <code>session/prompt</code>, then exit):</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"> <span class="kn">import</span> <span class="nn">json</span><span class="o">,</span> <span class="nn">os</span><span class="o">,</span> <span class="nn">subprocess</span><span class="o">,</span> <span class="nn">sys</span><span class="o">,</span> <span class="nn">threading</span>
+</span></span><span class="line"><span class="cl"> <span class="n">binary</span><span class="p">,</span> <span class="n">work</span><span class="p">,</span> <span class="n">prompt</span> <span class="o">=</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"> <span class="n">extra</span> <span class="o">=</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">4</span><span class="p">:]</span>  <span class="c1"># e.g. [&#34;--agent&#34;, &#34;notools-custom&#34;]</span>
+</span></span><span class="line"><span class="cl"> <span class="n">proc</span> <span class="o">=</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">Popen</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">     <span class="p">[</span><span class="n">binary</span><span class="p">,</span> <span class="s2">&#34;acp&#34;</span><span class="p">,</span> <span class="o">*</span><span class="n">extra</span><span class="p">],</span> <span class="n">cwd</span><span class="o">=</span><span class="n">work</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">     <span class="n">env</span><span class="o">=</span><span class="p">{</span><span class="o">**</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">,</span> <span class="s2">&#34;AGY_CLI_DISABLE_AUTO_UPDATE&#34;</span><span class="p">:</span> <span class="s2">&#34;1&#34;</span><span class="p">},</span>
+</span></span><span class="line"><span class="cl">     <span class="n">stdin</span><span class="o">=</span><span class="n">subprocess</span><span class="o">.</span><span class="n">PIPE</span><span class="p">,</span> <span class="n">stdout</span><span class="o">=</span><span class="n">subprocess</span><span class="o">.</span><span class="n">PIPE</span><span class="p">,</span> <span class="n">stderr</span><span class="o">=</span><span class="n">subprocess</span><span class="o">.</span><span class="n">DEVNULL</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">     <span class="n">text</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">bufsize</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl"> <span class="p">)</span>
+</span></span><span class="line"><span class="cl"> <span class="n">results</span><span class="p">,</span> <span class="n">lock</span><span class="p">,</span> <span class="n">nid</span> <span class="o">=</span> <span class="p">{},</span> <span class="n">threading</span><span class="o">.</span><span class="n">Condition</span><span class="p">(),</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"> <span class="k">def</span> <span class="nf">send</span><span class="p">(</span><span class="n">obj</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">     <span class="n">proc</span><span class="o">.</span><span class="n">stdin</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">obj</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&#34;</span><span class="se">\n</span><span class="s2">&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">     <span class="n">proc</span><span class="o">.</span><span class="n">stdin</span><span class="o">.</span><span class="n">flush</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"> <span class="k">def</span> <span class="nf">req</span><span class="p">(</span><span class="n">method</span><span class="p">,</span> <span class="n">params</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">     <span class="n">nid</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+</span></span><span class="line"><span class="cl">     <span class="n">rid</span> <span class="o">=</span> <span class="n">nid</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">     <span class="n">send</span><span class="p">({</span><span class="s2">&#34;jsonrpc&#34;</span><span class="p">:</span> <span class="s2">&#34;2.0&#34;</span><span class="p">,</span> <span class="s2">&#34;id&#34;</span><span class="p">:</span> <span class="n">rid</span><span class="p">,</span> <span class="s2">&#34;method&#34;</span><span class="p">:</span> <span class="n">method</span><span class="p">,</span> <span class="s2">&#34;params&#34;</span><span class="p">:</span> <span class="n">params</span><span class="p">})</span>
+</span></span><span class="line"><span class="cl">     <span class="k">with</span> <span class="n">lock</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">         <span class="k">while</span> <span class="n">rid</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">results</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">             <span class="n">lock</span><span class="o">.</span><span class="n">wait</span><span class="p">(</span><span class="n">timeout</span><span class="o">=</span><span class="mi">300</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">         <span class="k">return</span> <span class="n">results</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="n">rid</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"> <span class="k">def</span> <span class="nf">reader</span><span class="p">():</span>
+</span></span><span class="line"><span class="cl">     <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">proc</span><span class="o">.</span><span class="n">stdout</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">         <span class="n">msg</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">line</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">         <span class="k">if</span> <span class="s2">&#34;method&#34;</span> <span class="ow">in</span> <span class="n">msg</span> <span class="ow">and</span> <span class="s2">&#34;id&#34;</span> <span class="ow">in</span> <span class="n">msg</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">             <span class="n">send</span><span class="p">({</span><span class="s2">&#34;jsonrpc&#34;</span><span class="p">:</span> <span class="s2">&#34;2.0&#34;</span><span class="p">,</span> <span class="s2">&#34;id&#34;</span><span class="p">:</span> <span class="n">msg</span><span class="p">[</span><span class="s2">&#34;id&#34;</span><span class="p">],</span> <span class="s2">&#34;error&#34;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&#34;code&#34;</span><span class="p">:</span> <span class="o">-</span><span class="mi">32601</span><span class="p">,</span> <span class="s2">&#34;message&#34;</span><span class="p">:</span> <span class="s2">&#34;unsupported&#34;</span><span class="p">}})</span>
+</span></span><span class="line"><span class="cl">         <span class="k">elif</span> <span class="s2">&#34;id&#34;</span> <span class="ow">in</span> <span class="n">msg</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">             <span class="k">with</span> <span class="n">lock</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                 <span class="n">results</span><span class="p">[</span><span class="n">msg</span><span class="p">[</span><span class="s2">&#34;id&#34;</span><span class="p">]]</span> <span class="o">=</span> <span class="n">msg</span>
+</span></span><span class="line"><span class="cl">                 <span class="n">lock</span><span class="o">.</span><span class="n">notify_all</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"> <span class="n">threading</span><span class="o">.</span><span class="n">Thread</span><span class="p">(</span><span class="n">target</span><span class="o">=</span><span class="n">reader</span><span class="p">,</span> <span class="n">daemon</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"> <span class="k">try</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">     <span class="n">init</span> <span class="o">=</span> <span class="n">req</span><span class="p">(</span><span class="s2">&#34;initialize&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;protocolVersion&#34;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&#34;clientCapabilities&#34;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&#34;fs&#34;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&#34;readTextFile&#34;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">&#34;writeTextFile&#34;</span><span class="p">:</span> <span class="kc">False</span><span class="p">},</span> <span class="s2">&#34;terminal&#34;</span><span class="p">:</span> <span class="kc">False</span><span class="p">}})</span>
+</span></span><span class="line"><span class="cl">     <span class="n">methods</span> <span class="o">=</span> <span class="p">(</span><span class="n">init</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;result&#34;</span><span class="p">)</span> <span class="ow">or</span> <span class="p">{})</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;authMethods&#34;</span><span class="p">)</span> <span class="ow">or</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">     <span class="k">if</span> <span class="n">methods</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">         <span class="n">req</span><span class="p">(</span><span class="s2">&#34;authenticate&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;methodId&#34;</span><span class="p">:</span> <span class="n">methods</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&#34;id&#34;</span><span class="p">]})</span>
+</span></span><span class="line"><span class="cl">     <span class="n">res</span> <span class="o">=</span> <span class="n">req</span><span class="p">(</span><span class="s2">&#34;session/new&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;cwd&#34;</span><span class="p">:</span> <span class="n">work</span><span class="p">,</span> <span class="s2">&#34;mcpServers&#34;</span><span class="p">:</span> <span class="p">[]})[</span><span class="s2">&#34;result&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">     <span class="n">sid</span> <span class="o">=</span> <span class="n">res</span><span class="p">[</span><span class="s2">&#34;sessionId&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">     <span class="n">pick</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">m</span><span class="p">[</span><span class="s2">&#34;modelId&#34;</span><span class="p">]</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">res</span><span class="p">[</span><span class="s2">&#34;models&#34;</span><span class="p">][</span><span class="s2">&#34;availableModels&#34;</span><span class="p">]</span> <span class="k">if</span> <span class="s2">&#34;Neon (XHigh)&#34;</span> <span class="ow">in</span> <span class="n">m</span><span class="p">[</span><span class="s2">&#34;name&#34;</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">     <span class="n">req</span><span class="p">(</span><span class="s2">&#34;session/set_model&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;sessionId&#34;</span><span class="p">:</span> <span class="n">sid</span><span class="p">,</span> <span class="s2">&#34;modelId&#34;</span><span class="p">:</span> <span class="n">pick</span><span class="p">})</span>
+</span></span><span class="line"><span class="cl">     <span class="n">req</span><span class="p">(</span><span class="s2">&#34;session/prompt&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;sessionId&#34;</span><span class="p">:</span> <span class="n">sid</span><span class="p">,</span> <span class="s2">&#34;prompt&#34;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&#34;type&#34;</span><span class="p">:</span> <span class="s2">&#34;text&#34;</span><span class="p">,</span> <span class="s2">&#34;text&#34;</span><span class="p">:</span> <span class="n">prompt</span><span class="p">}]})</span>
+</span></span><span class="line"><span class="cl">     <span class="nb">print</span><span class="p">(</span><span class="s2">&#34;session:&#34;</span><span class="p">,</span> <span class="n">sid</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"> <span class="k">finally</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">     <span class="n">proc</span><span class="o">.</span><span class="n">terminate</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">     <span class="n">proc</span><span class="o">.</span><span class="n">wait</span><span class="p">(</span><span class="n">timeout</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+</span></span></code></pre></div><p>Prompt used (with a fresh UUID nonce per run to avoid caching):</p>
+<blockquote>
+<p><code>Nonce &lt;uuid&gt;. List the first 25 prime numbers, give their sum, and state in one sentence why 1 is not prime. Then stop.</code></p>
+</blockquote>
+<ol start="4">
+<li>Re-read <code>AGY_CLI_DISABLE_AUTO_UPDATE=1 agy -p &quot;/usage&quot; --output-format json</code> until two consecutive reads agree, and compare the quota delta against the token usage recorded in <code>~/.gemini/antigravity-cli/conversations/&lt;session&gt;.db</code> (<code>gen_metadata</code>).</li>
+<li>Repeat step 2–4 with <code>agy</code> <strong>1.5.16</strong> vs <strong>1.5.17</strong>, and as a control without <code>--agent</code> (default agent).</li>
+</ol>
+</blockquote>
+<ol>
+<li>创建一个空目录，其中包含一个 <code>.git/</code> 文件夹，并在 <code>.agents/agents/notools-custom.md</code> 中放置一个最小化的自定义 agent（无 tools，最小化 1 行 prompt）：
+<pre tabindex="0"><code>---
+name: notools-custom
+description: Minimal custom agent with no tools
+mainAgent: true
+subagent: false
+tools: []
+inheritCustomizations: false
+excludeDefaultComponents: true
+---
+You are a terse assistant. Answer directly.
+</code></pre></li>
+<li>检查基线配额，直到连续两次读取结果一致：
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="nv">AGY_CLI_DISABLE_AUTO_UPDATE</span><span class="o">=</span><span class="m">1</span> agy -p <span class="s2">&#34;/usage&#34;</span> --output-format json
+</span></span></code></pre></div>记录 <code>Gemini Models</code> 下的 <code>gemini-weekly</code> 和 <code>gemini-5h</code> 的 <code>remaining_fraction</code>。</li>
+<li>使用一个最小化的 stdio ACP 客户端（依次执行 <code>initialize</code> → <code>authenticate</code> → <code>session/new</code>，其中 <code>mcpServers: []</code> 且不包含 <code>_meta</code> → <code>session/set_model</code> → <code>session/prompt</code>，然后退出），针对 <code>agy acp --agent notools-custom</code> 运行一轮，并使用 <code>Gemini 4 Neon (XHigh)</code>：
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">json</span><span class="o">,</span> <span class="nn">os</span><span class="o">,</span> <span class="nn">subprocess</span><span class="o">,</span> <span class="nn">sys</span><span class="o">,</span> <span class="nn">threading</span>
+</span></span><span class="line"><span class="cl"><span class="n">binary</span><span class="p">,</span> <span class="n">work</span><span class="p">,</span> <span class="n">prompt</span> <span class="o">=</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="n">extra</span> <span class="o">=</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">4</span><span class="p">:]</span>  <span class="c1"># e.g. [&#34;--agent&#34;, &#34;notools-custom&#34;]</span>
+</span></span><span class="line"><span class="cl"><span class="n">proc</span> <span class="o">=</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">Popen</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">    <span class="p">[</span><span class="n">binary</span><span class="p">,</span> <span class="s2">&#34;acp&#34;</span><span class="p">,</span> <span class="o">*</span><span class="n">extra</span><span class="p">],</span> <span class="n">cwd</span><span class="o">=</span><span class="n">work</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">env</span><span class="o">=</span><span class="p">{</span><span class="o">**</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">,</span> <span class="s2">&#34;AGY_CLI_DISABLE_AUTO_UPDATE&#34;</span><span class="p">:</span> <span class="s2">&#34;1&#34;</span><span class="p">},</span>
+</span></span><span class="line"><span class="cl">    <span class="n">stdin</span><span class="o">=</span><span class="n">subprocess</span><span class="o">.</span><span class="n">PIPE</span><span class="p">,</span> <span class="n">stdout</span><span class="o">=</span><span class="n">subprocess</span><span class="o">.</span><span class="n">PIPE</span><span class="p">,</span> <span class="n">stderr</span><span class="o">=</span><span class="n">subprocess</span><span class="o">.</span><span class="n">DEVNULL</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">text</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">bufsize</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl"><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">results</span><span class="p">,</span> <span class="n">lock</span><span class="p">,</span> <span class="n">nid</span> <span class="o">=</span> <span class="p">{},</span> <span class="n">threading</span><span class="o">.</span><span class="n">Condition</span><span class="p">(),</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">send</span><span class="p">(</span><span class="n">obj</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">proc</span><span class="o">.</span><span class="n">stdin</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">obj</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&#34;</span><span class="se">\n</span><span class="s2">&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="n">proc</span><span class="o">.</span><span class="n">stdin</span><span class="o">.</span><span class="n">flush</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">req</span><span class="p">(</span><span class="n">method</span><span class="p">,</span> <span class="n">params</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">    <span class="n">nid</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+=</span> <span class="mi">1</span>
+</span></span><span class="line"><span class="cl">    <span class="n">rid</span> <span class="o">=</span> <span class="n">nid</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="n">send</span><span class="p">({</span><span class="s2">&#34;jsonrpc&#34;</span><span class="p">:</span> <span class="s2">&#34;2.0&#34;</span><span class="p">,</span> <span class="s2">&#34;id&#34;</span><span class="p">:</span> <span class="n">rid</span><span class="p">,</span> <span class="s2">&#34;method&#34;</span><span class="p">:</span> <span class="n">method</span><span class="p">,</span> <span class="s2">&#34;params&#34;</span><span class="p">:</span> <span class="n">params</span><span class="p">})</span>
+</span></span><span class="line"><span class="cl">    <span class="k">with</span> <span class="n">lock</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="k">while</span> <span class="n">rid</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">results</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">lock</span><span class="o">.</span><span class="n">wait</span><span class="p">(</span><span class="n">timeout</span><span class="o">=</span><span class="mi">300</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="n">results</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="n">rid</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">reader</span><span class="p">():</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">proc</span><span class="o">.</span><span class="n">stdout</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="n">msg</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">line</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="s2">&#34;method&#34;</span> <span class="ow">in</span> <span class="n">msg</span> <span class="ow">and</span> <span class="s2">&#34;id&#34;</span> <span class="ow">in</span> <span class="n">msg</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="n">send</span><span class="p">({</span><span class="s2">&#34;jsonrpc&#34;</span><span class="p">:</span> <span class="s2">&#34;2.0&#34;</span><span class="p">,</span> <span class="s2">&#34;id&#34;</span><span class="p">:</span> <span class="n">msg</span><span class="p">[</span><span class="s2">&#34;id&#34;</span><span class="p">],</span> <span class="s2">&#34;error&#34;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&#34;code&#34;</span><span class="p">:</span> <span class="o">-</span><span class="mi">32601</span><span class="p">,</span> <span class="s2">&#34;message&#34;</span><span class="p">:</span> <span class="s2">&#34;unsupported&#34;</span><span class="p">}})</span>
+</span></span><span class="line"><span class="cl">        <span class="k">elif</span> <span class="s2">&#34;id&#34;</span> <span class="ow">in</span> <span class="n">msg</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="k">with</span> <span class="n">lock</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">                <span class="n">results</span><span class="p">[</span><span class="n">msg</span><span class="p">[</span><span class="s2">&#34;id&#34;</span><span class="p">]]</span> <span class="o">=</span> <span class="n">msg</span>
+</span></span><span class="line"><span class="cl">                <span class="n">lock</span><span class="o">.</span><span class="n">notify_all</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="n">threading</span><span class="o">.</span><span class="n">Thread</span><span class="p">(</span><span class="n">target</span><span class="o">=</span><span class="n">reader</span><span class="p">,</span> <span class="n">daemon</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="k">try</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">init</span> <span class="o">=</span> <span class="n">req</span><span class="p">(</span><span class="s2">&#34;initialize&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;protocolVersion&#34;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&#34;clientCapabilities&#34;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&#34;fs&#34;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&#34;readTextFile&#34;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span> <span class="s2">&#34;writeTextFile&#34;</span><span class="p">:</span> <span class="kc">False</span><span class="p">},</span> <span class="s2">&#34;terminal&#34;</span><span class="p">:</span> <span class="kc">False</span><span class="p">}})</span>
+</span></span><span class="line"><span class="cl">    <span class="n">methods</span> <span class="o">=</span> <span class="p">(</span><span class="n">init</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;result&#34;</span><span class="p">)</span> <span class="ow">or</span> <span class="p">{})</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&#34;authMethods&#34;</span><span class="p">)</span> <span class="ow">or</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="n">methods</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="n">req</span><span class="p">(</span><span class="s2">&#34;authenticate&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;methodId&#34;</span><span class="p">:</span> <span class="n">methods</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&#34;id&#34;</span><span class="p">]})</span>
+</span></span><span class="line"><span class="cl">    <span class="n">res</span> <span class="o">=</span> <span class="n">req</span><span class="p">(</span><span class="s2">&#34;session/new&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;cwd&#34;</span><span class="p">:</span> <span class="n">work</span><span class="p">,</span> <span class="s2">&#34;mcpServers&#34;</span><span class="p">:</span> <span class="p">[]})[</span><span class="s2">&#34;result&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="n">sid</span> <span class="o">=</span> <span class="n">res</span><span class="p">[</span><span class="s2">&#34;sessionId&#34;</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="n">pick</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">m</span><span class="p">[</span><span class="s2">&#34;modelId&#34;</span><span class="p">]</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">res</span><span class="p">[</span><span class="s2">&#34;models&#34;</span><span class="p">][</span><span class="s2">&#34;availableModels&#34;</span><span class="p">]</span> <span class="k">if</span> <span class="s2">&#34;Neon (XHigh)&#34;</span> <span class="ow">in</span> <span class="n">m</span><span class="p">[</span><span class="s2">&#34;name&#34;</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">    <span class="n">req</span><span class="p">(</span><span class="s2">&#34;session/set_model&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;sessionId&#34;</span><span class="p">:</span> <span class="n">sid</span><span class="p">,</span> <span class="s2">&#34;modelId&#34;</span><span class="p">:</span> <span class="n">pick</span><span class="p">})</span>
+</span></span><span class="line"><span class="cl">    <span class="n">req</span><span class="p">(</span><span class="s2">&#34;session/prompt&#34;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&#34;sessionId&#34;</span><span class="p">:</span> <span class="n">sid</span><span class="p">,</span> <span class="s2">&#34;prompt&#34;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&#34;type&#34;</span><span class="p">:</span> <span class="s2">&#34;text&#34;</span><span class="p">,</span> <span class="s2">&#34;text&#34;</span><span class="p">:</span> <span class="n">prompt</span><span class="p">}]})</span>
+</span></span><span class="line"><span class="cl">    <span class="nb">print</span><span class="p">(</span><span class="s2">&#34;session:&#34;</span><span class="p">,</span> <span class="n">sid</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="k">finally</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">proc</span><span class="o">.</span><span class="n">terminate</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">    <span class="n">proc</span><span class="o">.</span><span class="n">wait</span><span class="p">(</span><span class="n">timeout</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+</span></span></code></pre></div>使用的 prompt（每次运行都使用新的 UUID nonce 以避免缓存）：
+<blockquote>
+<p><code>Nonce &lt;uuid&gt;. 列出前 25 个质数，给出它们的和，并用一句话说明为什么 1 不是质数。然后停止。</code></p>
+</blockquote>
+</li>
+<li>重新读取 <code>AGY_CLI_DISABLE_AUTO_UPDATE=1 agy -p &quot;/usage&quot; --output-format json</code>，直到连续两次读取结果一致，并将配额变化与记录在 <code>~/.gemini/antigravity-cli/conversations/&lt;session&gt;.db</code> (<code>gen_metadata</code>) 中的 token 使用量进行比较。</li>
+<li>使用 <code>agy</code> <strong>1.5.16</strong> 与 <strong>1.5.17</strong> 重复步骤 2–4，并作为对照，不使用 <code>--agent</code>（默认 agent）。</li>
+</ol>
+<blockquote>
+<h3 id="expected-behavior">Expected Behavior</h3>
+</blockquote>
+<h3 id="预期行为">预期行为</h3>
+<blockquote>
+<p>A custom agent with no tools and a minimal prompt should draw Gemini quota at the same per-token rate in 1.5.17 as in 1.5.16 and as the default agent (~$6.00 API-equivalent per weekly percentage point on Gemini 4 Neon).</p>
+</blockquote>
+<p>一个不使用任何工具且 prompt 极简的自定义 agent，在 1.5.17 中消耗 Gemini 配额时的每 token 计费率，应与 1.5.16 中相同，也应与默认 agent 相同（在 Gemini 4 Neon 上约合每周每个百分点 6.00 美元的 API 等值成本）。</p>
+<blockquote>
+<h3 id="actual-behavior--error-screenshots">Actual Behavior / Error Screenshots</h3>
+</blockquote>
+<h3 id="实际行为--错误截图">实际行为 / 错误截图</h3>
+<blockquote>
+<p>In 1.5.17, <code>--agent notools-custom</code> draws <strong>exactly 4.00×</strong> the Gemini weekly and 5-hour quota per token compared to 1.5.16 and compared to the default agent in 1.5.17.</p>
+</blockquote>
+<p>在 1.5.17 中，<code>--agent notools-custom</code> 消耗的 Gemini 每周和 5 小时每 token 配额，是 1.5.16 以及 1.5.17 中默认 agent 的 <strong>正好 4.00×</strong>。</p>
+<blockquote>
+<p>Normalizing each run by native Neon token usage at API rates ($3/M uncached input, $15/M output; 0 cached tokens on fresh sessions):</p>
+</blockquote>
+<p>按 Neon 原生 token 用量及 API 费率（$3/M 未缓存输入，$15/M 输出；全新会话 0 个缓存 tokens）标准化每次运行：</p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Run</th>
+					<th><code>agy</code> version</th>
+					<th><code>agentScript</code></th>
+					<th><code>streamGenerateContent</code> calls</th>
+					<th>Native Neon tokens (in / out)</th>
+					<th>API equiv. ($)</th>
+					<th>Weekly Δ (pp)</th>
+					<th>5h Δ (pp)</th>
+					<th>$/weekly pp</th>
+					<th>Relative burn</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>agy acp --agent notools-custom</code></td>
+					<td>1.5.16</td>
+					<td><code>true</code></td>
+					<td>2</td>
+					<td>740 / 2,441 (2,307 thinking + 134 resp.)</td>
+					<td>$0.038835</td>
+					<td>0.006470 pp</td>
+					<td>0.025886 pp</td>
+					<td><strong>$6.0022</strong></td>
+					<td>1.00×</td>
+			</tr>
+			<tr>
+					<td><code>agy acp --agent notools-custom</code></td>
+					<td>1.5.17</td>
+					<td><code>true</code></td>
+					<td>2</td>
+					<td>737 / 3,066 (2,924 thinking + 142 resp.)</td>
+					<td>$0.048201</td>
+					<td>0.032133 pp</td>
+					<td>0.128532 pp</td>
+					<td><strong>$1.5001</strong></td>
+					<td><strong>4.001×</strong></td>
+			</tr>
+			<tr>
+					<td><code>agy acp</code> (default agent, run 1)</td>
+					<td>1.5.16</td>
+					<td><code>false</code></td>
+					<td>2</td>
+					<td>12,007 / 2,868</td>
+					<td>$0.079041</td>
+					<td>0.013173 pp</td>
+					<td>0.052696 pp</td>
+					<td><strong>$6.0004</strong></td>
+					<td>1.00×</td>
+			</tr>
+			<tr>
+					<td><code>agy acp</code> (default agent, run 2)</td>
+					<td>1.5.16</td>
+					<td><code>false</code></td>
+					<td>2</td>
+					<td>12,009 / 2,741</td>
+					<td>$0.077142</td>
+					<td>0.012857 pp</td>
+					<td>0.051421 pp</td>
+					<td><strong>$6.0001</strong></td>
+					<td>1.00×</td>
+			</tr>
+			<tr>
+					<td><code>agy acp</code> (default agent, run 1)</td>
+					<td>1.5.17</td>
+					<td><code>false</code></td>
+					<td>2</td>
+					<td>12,001 / 3,317</td>
+					<td>$0.085758</td>
+					<td>0.014293 pp</td>
+					<td>0.057173 pp</td>
+					<td><strong>$5.9999</strong></td>
+					<td>1.00×</td>
+			</tr>
+			<tr>
+					<td><code>agy acp</code> (default agent, run 2)</td>
+					<td>1.5.17</td>
+					<td><code>false</code></td>
+					<td>2</td>
+					<td>12,003 / 3,014</td>
+					<td>$0.081219</td>
+					<td>0.013536 pp</td>
+					<td>0.054145 pp</td>
+					<td><strong>$6.0001</strong></td>
+					<td>1.00×</td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>运行</th>
+					<th><code>agy</code> 版本</th>
+					<th><code>agentScript</code></th>
+					<th><code>streamGenerateContent</code> 调用次数</th>
+					<th>Native Neon tokens（输入 / 输出）</th>
+					<th>API 等价费用 ($)</th>
+					<th>每周 Δ (pp)</th>
+					<th>5h Δ (pp)</th>
+					<th>$/每周 pp</th>
+					<th>相对消耗</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>agy acp --agent notools-custom</code></td>
+					<td>1.5.16</td>
+					<td><code>true</code></td>
+					<td>2</td>
+					<td>740 / 2,441（2,307 thinking + 134 resp.）</td>
+					<td>$0.038835</td>
+					<td>0.006470 pp</td>
+					<td>0.025886 pp</td>
+					<td><strong>$6.0022</strong></td>
+					<td>1.00×</td>
+			</tr>
+			<tr>
+					<td><code>agy acp --agent notools-custom</code></td>
+					<td>1.5.17</td>
+					<td><code>true</code></td>
+					<td>2</td>
+					<td>737 / 3,066（2,924 thinking + 142 resp.）</td>
+					<td>$0.048201</td>
+					<td>0.032133 pp</td>
+					<td>0.128532 pp</td>
+					<td><strong>$1.5001</strong></td>
+					<td><strong>4.001×</strong></td>
+			</tr>
+			<tr>
+					<td><code>agy acp</code>（默认 agent，第 1 次运行）</td>
+					<td>1.5.16</td>
+					<td><code>false</code></td>
+					<td>2</td>
+					<td>12,007 / 2,868</td>
+					<td>$0.079041</td>
+					<td>0.013173 pp</td>
+					<td>0.052696 pp</td>
+					<td><strong>$6.0004</strong></td>
+					<td>1.00×</td>
+			</tr>
+			<tr>
+					<td><code>agy acp</code>（默认 agent，第 2 次运行）</td>
+					<td>1.5.16</td>
+					<td><code>false</code></td>
+					<td>2</td>
+					<td>12,009 / 2,741</td>
+					<td>$0.077142</td>
+					<td>0.012857 pp</td>
+					<td>0.051421 pp</td>
+					<td><strong>$6.0001</strong></td>
+					<td>1.00×</td>
+			</tr>
+			<tr>
+					<td><code>agy acp</code>（默认 agent，第 1 次运行）</td>
+					<td>1.5.17</td>
+					<td><code>false</code></td>
+					<td>2</td>
+					<td>12,001 / 3,317</td>
+					<td>$0.085758</td>
+					<td>0.014293 pp</td>
+					<td>0.057173 pp</td>
+					<td><strong>$5.9999</strong></td>
+					<td>1.00×</td>
+			</tr>
+			<tr>
+					<td><code>agy acp</code>（默认 agent，第 2 次运行）</td>
+					<td>1.5.17</td>
+					<td><code>false</code></td>
+					<td>2</td>
+					<td>12,003 / 3,014</td>
+					<td>$0.081219</td>
+					<td>0.013536 pp</td>
+					<td>0.054145 pp</td>
+					<td><strong>$6.0001</strong></td>
+					<td>1.00×</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>Notes:</p>
+</blockquote>
+<p>备注：</p>
+<blockquote>
+<ul>
+<li>This is unrelated to <a href="https://github.com/google-antigravity/antigravity-cli/issues/1886">[Bug]: agy CLI: when the background safety pre-check hits HTTP 429, every tool call is re-reviewed by a larger model and silently drains the plan&rsquo;s 5-hour and weekly quota (about 2.6x normal burn rate) #1886</a> (safety monitor 429 escalation) and <a href="https://github.com/google-antigravity/antigravity-cli/issues/1872">[Bug]: agy acp 1.5.17 resumes another live process&rsquo;s conversation at startup, and a new session can get that conversation&rsquo;s MCP server #1872</a>/<a href="https://github.com/google-antigravity/antigravity-cli/issues/1884">[Bug]: 1.5.17 print-mode / concurrent CLI startup auto-resumes live conversations (server.go:5311), causing exponential fork-bomb and runaway spend #1884</a> (startup conversation resume): every run used zero tools, made zero safety-monitor calls, logged zero 429s and zero conversation resumes, and made exactly 2 <code>streamGenerateContent</code> calls (title generation + main turn).</li>
+<li>Is this 4× quota weighting for custom agents an unintended regression in 1.5.17, or an intentional (currently undocumented) change?</li>
+</ul>
+</blockquote>
+<ul>
+<li>这与 <a href="https://github.com/google-antigravity/antigravity-cli/issues/1886">[Bug]: agy CLI: 当后台安全预检遇到 HTTP 429 时，每次工具调用都会由更大模型重新审查，并悄悄消耗方案的 5 小时和每周配额（约为正常消耗速率的 2.6 倍） #1886</a>（安全监控器 429 升级）以及 <a href="https://github.com/google-antigravity/antigravity-cli/issues/1872">[Bug]: agy acp 1.5.17 启动时恢复另一个活跃进程的对话，且新会话可能获取该对话的 MCP 服务器 #1872</a>/<a href="https://github.com/google-antigravity/antigravity-cli/issues/1884">[Bug]: 1.5.17 print-mode / 并发 CLI 启动自动恢复活跃对话 (server.go:5311)，导致指数级 fork-bomb 和失控支出 #1884</a>（启动时对话恢复）无关：每次运行均使用零工具、发起零安全监控器调用、记录零 429 和零对话恢复，且仅发起恰好 2 次 <code>streamGenerateContent</code> 调用（标题生成 + 主轮次）。</li>
+<li>1.5.17 中针对自定义 Agent 的 4× 配额权重是意外的回归，还是有意为之（但目前未文档化）的变更？</li>
+</ul>
+<blockquote>
+<h3 id="logs--configurations">Logs &amp; Configurations</h3>
+</blockquote>
+<h3 id="日志与配置">日志与配置</h3>
+<blockquote>
+<p>Relevant lines from <code>~/.gemini/antigravity-cli/log/acp-server-*.log</code> for the two <code>--agent notools-custom</code> runs:</p>
+</blockquote>
+<p>在 <code>~/.gemini/antigravity-cli/log/acp-server-*.log</code> 文件中，对于两个 <code>--agent notools-custom</code> 运行的相关行：</p>
+<blockquote>
+<p><strong>1.5.16:</strong></p>
+</blockquote>
+<p>1.5.16：</p>
+<pre tabindex="0"><code>Language server version: 1.5.16
+Creating new cascade trajectory (agentScript=true)
+# Exactly 2 streamGenerateContent calls in the log; 0 monitor calls; 0 resumes.
+</code></pre><blockquote>
+<p><strong>1.5.17:</strong></p>
+</blockquote>
+<p><strong>1.5.17:</strong></p>
+<pre tabindex="0"><code>Language server version: 1.5.17
+Creating new cascade trajectory (agentScript=true)
+# Exactly 2 streamGenerateContent calls in the log; 0 monitor calls; 0 resumes.
+</code></pre><blockquote>
+<p>Agent file (<code>.agents/agents/notools-custom.md</code>):</p>
+</blockquote>
+<p>Agent 文件 (<code>.agents/agents/notools-custom.md</code>)：</p>
+<pre tabindex="0"><code>---
+name: notools-custom
+description: Minimal custom agent with no tools
+mainAgent: true
+subagent: false
+tools: []
+inheritCustomizations: false
+excludeDefaultComponents: true
+---
+You are a terse assistant. Answer directly.
+</code></pre><blockquote>
+<hr>
+</blockquote>
+<p>您提供的消息中没有可翻译的正文内容，请发送需要翻译的英文原文。</p>
+<blockquote>
+<h2 id="comments">Comments</h2>
+</blockquote>
+<h2 id="评论">评论</h2>
+<blockquote>
+<blockquote>
+<p><strong>lolmatikx</strong> ·</p>
+<p>Experiencing this too. 5-hour Usage limits drained in 45 minutes Vs 4-5 hours before.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>lolmatikx</strong> ·</p>
+<p>也遇到这个问题。5 小时使用限额在 45 分钟内耗尽，而之前可使用 4-5 小时。</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>Pgooone</strong> ·</p>
+<p>Experiencing this too. 5-hour Usage limits drained in 10 minutes Vs 4-5 hours before.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>Pgooone</strong> ·
+5-hour 使用限制在 10 minutes 内已耗尽， 而之前为 4-5 hours。</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>uni1k</strong> ·</p>
+<p>我是使用了一个完整的五小时配额，然后周配额也清空了，我记得在五小时配额使用之前当时周配额还有一半以上的。</p>
+</blockquote>
+</blockquote>
+<p>这段内容已经是中文，无需翻译。请提供需要翻译的英文技术文档，或说明你希望我把这段中文翻译成哪种语言。</p>
+<blockquote>
+<blockquote>
+<p><strong>EricGao-Byte</strong> ·</p>
+<p>Experiencing this too。</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>EricGao-Byte</strong> ·</p>
+<p>我也遇到了这个问题。</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>dbrenzis</strong> ·</p>
+<p>same</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>dbrenzis</strong> ·
+同问</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>yaoshengzhe</strong> ·</p>
+<p>This is intentional, not a regression. Conversations run by a custom agent (<code>.agents/agents/*</code>, plugin agents, and their subagents) are billed as custom-agent requests, which draw quota at a higher rate than the default agent. The default agent and built-in agents are unchanged.</p>
+<p>For the standard rate, run without <code>--agent</code> and put your instructions in rules (<code>AGENTS.md</code>/<code>GEMINI.md</code>) or skills.</p>
+</blockquote>
+</blockquote>
+<p><strong>yaoshengzhe</strong> ·</p>
+<p>这是有意为之，而非回归。由自定义代理 (<code>.agents/agents/*</code>、插件代理及其子代理）进行的对话被计入自定义代理请求，消耗比默认代理更高的配额率。默认代理和内置代理保持不变。</p>
+<p>对于标准速率，请不使用 <code>--agent</code> 并将您的指令放在规则文件 (<code>AGENTS.md</code>/<code>GEMINI.md</code>) 或技能中。</p>
+<blockquote>
+<blockquote>
+<p><strong>temporaryfix</strong> ·</p>
+<p>How can I budget if you change the price / utility of tokens like this? Where did you give warning? Would you like to be on the receiving end of this as a customer? No? Well then perhaps consider that we don&rsquo;t like it either.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>temporaryfix</strong> ·</p>
+<p>如果你这样更改 Token 的价格/效用，我该如何做预算？你在哪里发出过警告？你愿意作为客户承受这种对待吗？不愿意？那么请考虑一下，我们也不喜欢这样。</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>nxtvoid</strong> ·</p>
+<p>google being google</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>nxtvoid</strong> ·</p>
+<p>google 仍是 google</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>jin2lv</strong> ·</p>
+<p>The best Coding Agent harness is up for debate. The worst one isn&rsquo;t.<br>
+At this point, the model team deserves an apology from the harness team.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>jin2lv</strong> ·</p>
+</blockquote>
+<p>The best Coding Agent harness 存在争议。最差的一个不容置疑。此时 model team 理应获得 harness team 的道歉。</p>
+<blockquote>
+<blockquote>
+<p><strong>lysanderboomer</strong> ·</p>
+<p>Defeat from the jaws of victory yet again, Google.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>lysanderboomer</strong> ·</p>
+<p>又是从胜利的牙缝中败给 Google。</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>zeyangl</strong> ·</p>
+<p>这啥畜生行为？ Got possesed by that misanthropic virus?</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>zeyangl</strong> ·</p>
+</blockquote>
+<blockquote>
+<p>这是什么野兽行为？ 我被那个不爱人的病毒控制了吗？</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>aberoham</strong> ·</p>
+<p>I checked for the reported 4x difference on one Gemini Enterprise Plus project and didn&rsquo;t see it.</p>
+<p>I ran agy 1.5.20 six times on Gemini 4 Neon (Medium), with about 150 seconds between runs. I alternated the default agent with a minimal custom agent (<code>tools: []</code>, <code>mainAgent: true</code>, <code>subagent: false</code>) selected with <code>--agent</code>. The custom runs sent about 7,000 fewer prompt tokens. The request logs omit the system prompt, so that drop is my only server-side sign of which agent ran.</p>
+<p>The project exports its pooled Antigravity allowance to Cloud Monitoring as <code>discoveryengine.googleapis.com/quota/ratev2/agentic_wtu_tier_enterprise_plus_pp_weekly_regional/net_usage</code>. From the console total, one unit is about $0.000002. I matched each logged response to the counter&rsquo;s rise in that minute. I left out the first run, because the counter was still rising from the minute before and I couldn&rsquo;t separate it.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Invocation</th>
+					<th>Uncached input</th>
+					<th>Cached input</th>
+					<th>Output + thinking</th>
+					<th>Response-minute rise (units)</th>
+					<th>Token-based estimate (units)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>custom</td>
+					<td>11,233</td>
+					<td>0</td>
+					<td>198</td>
+					<td>17,142</td>
+					<td>18,335</td>
+			</tr>
+			<tr>
+					<td>default</td>
+					<td>2,057</td>
+					<td>16,141</td>
+					<td>110</td>
+					<td>4,788</td>
+					<td>5,121</td>
+			</tr>
+			<tr>
+					<td>custom</td>
+					<td>11,241</td>
+					<td>0</td>
+					<td>236</td>
+					<td>17,420</td>
+					<td>18,632</td>
+			</tr>
+			<tr>
+					<td>default</td>
+					<td>10,004</td>
+					<td>8,192</td>
+					<td>154</td>
+					<td>15,684</td>
+					<td>16,775</td>
+			</tr>
+			<tr>
+					<td>custom</td>
+					<td>11,242</td>
+					<td>0</td>
+					<td>280</td>
+					<td>17,730</td>
+					<td>18,963</td>
+			</tr>
+	</tbody>
+</table>
+<p>The estimates assume $3 per million uncached input tokens, $0.15 per million cached input tokens and $15 per million output tokens, including thinking. Every run, default or custom, came in at 0.935 of its estimate. In the following minute the counter rose another 845 to 3,074 units, with no logged response, after both kinds of run. All six responses were logged as <code>quotaType: REGULAR_QUOTA</code>.</p>
+<p>So on this Enterprise Plus project, custom-agent requests drew the same allowance per token as default-agent requests. The counter is pooled, so this is a small sample rather than an exact charge per request, and I can&rsquo;t say anything about consumer plans. It would help if the docs said which plans the higher rate applies to.</p>
+<p>I checked because my Claude Code plugin runs agy without <code>--agent</code> (<a href="https://github.com/aberoham/contained-antigravity">https://github.com/aberoham/contained-antigravity</a>).</p>
+</blockquote>
+</blockquote>
+<p><strong>aberoham</strong> ·</p>
+<p>我在 Gemini Enterprise Plus 项目上检查了报告的 4 倍差异，但没有看到。</p>
+<p>我用 agy 1.5.20 六次在 Gemini 4 Neon（Medium）上运行，间隔大约 150 秒。我交替使用默认代理和一个最小化的自定义代理（<code>tools: []</code>，<code>mainAgent: true</code>，<code>subagent: false</code>），通过 <code>--agent</code> 选定。自定义运行比默认运行少约 7,000 个提示词。请求日志省略了系统提示，所以这种减少是我唯一能从服务器端判断哪个代理执行的迹象。</p>
+<p>该项目将其聚合的 Antigravity allowance 导出至 Cloud Monitoring 为 <code>discoveryengine.googleapis.com/quota/ratev2/agentic_wtu_tier_enterprise_plus_pp_weekly_regional/net_usage</code>。从控制台总计来看，一单位大约是 $0.000002。我将每个记录的响应与该分钟的计数器上升相匹配。我跳过了第一条运行，因为计数器仍在前一分钟上升，我无法分离它。</p>
+<table>
+	<thead>
+			<tr>
+					<th>Invocation</th>
+					<th>Uncached input</th>
+					<th>Cached input</th>
+					<th>Output + thinking</th>
+					<th>Response-minute rise (units)</th>
+					<th>Token-based estimate (units)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>custom</td>
+					<td>11,233</td>
+					<td>0</td>
+					<td>198</td>
+					<td>17,142</td>
+					<td>18,335</td>
+			</tr>
+			<tr>
+					<td>default</td>
+					<td>2,057</td>
+					<td>16,141</td>
+					<td>110</td>
+					<td>4,788</td>
+					<td>5,121</td>
+			</tr>
+			<tr>
+					<td>custom</td>
+					<td>11,241</td>
+					<td>0</td>
+					<td>236</td>
+					<td>17,420</td>
+					<td>18,632</td>
+			</tr>
+			<tr>
+					<td>default</td>
+					<td>10,004</td>
+					<td>8,192</td>
+					<td>154</td>
+					<td>15,684</td>
+					<td>16,775</td>
+			</tr>
+			<tr>
+					<td>custom</td>
+					<td>11,242</td>
+					<td>0</td>
+					<td>280</td>
+					<td>17,730</td>
+					<td>18,963</td>
+			</tr>
+	</tbody>
+</table>
+<p>估算假设每百万个未缓存输入令牌 $3，每百万缓存输入令牌 $0.15，每百万输出令牌（包括思考）$15。每一次运行，无论默认还是自定义，都只占其估算值的 93.5%。接下来的一分钟计数器又上升了 845 到 3,074 个单位，没有记录响应，在两类运行之后。所有六个响应都被记录为 <code>quotaType: REGULAR_QUOTA</code>。</p>
+<p>所以在这个 Enterprise Plus 项目上，自定义代理的请求每单位获取的额度与默认代理请求相同。计数器是聚合的，所以这只是小样本，而不是每个请求的精确收费，我无法说关于消费者计划的情况。如果文档说明高额率适用的计划是什么，就会很有帮助。</p>
+<p>我检查是因为我的 Claude Code 插件在不使用 <code>--agent</code> 时运行 agy (<a href="https://github.com/aberoham/contained-antigravity">https://github.com/aberoham/contained-antigravity</a>)。</p>
+<blockquote>
+<blockquote>
+<p><strong>wbkepler</strong> ·</p>
+<p>Confirming on <strong><code>agy 1.5.17</code></strong> (Windows x86_64, Gemini pool) that running workers via <strong>headless <code>agy -p</code></strong> (no <code>--agent</code> / <code>--agents</code>, role loaded via <code>SKILL.md</code>) avoids the 4× quota bug and tracks cleanly at <strong>~1.0×</strong> normal consumption.</p>
+<h3 id="1-quota-check-33-minute-headless-agy--p-run-1767-spend">1. Quota Check (33-minute headless <code>agy -p</code> run, <code>+$17.67</code> spend)</h3>
+<table>
+	<thead>
+			<tr>
+					<th>Metric</th>
+					<th>Expected at <code>1×</code></th>
+					<th>Would be at <code>4×</code></th>
+					<th>Actual Observed</th>
+					<th>vs. <code>1×</code> Baseline</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>5-hour quota used</strong></td>
+					<td><code>~2.95%</code></td>
+					<td><code>~11.8%</code></td>
+					<td><strong><code>3.1%</code></strong> (<code>93.0% → 89.9%</code>)</td>
+					<td><strong><code>1.05×</code></strong> (~74% lower than <code>4×</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>Weekly quota used</strong></td>
+					<td><code>~0.74%</code></td>
+					<td><code>~2.95%</code></td>
+					<td><strong><code>1.0%</code></strong> (<code>25.6% → 24.6%</code>)*</td>
+					<td><strong>Normal</strong> (~66% lower than <code>4×</code>)</td>
+			</tr>
+	</tbody>
+</table>
+<p><em>*Includes coordinator turns and normal active-lease reservation jitter.</em></p>
+<h3 id="2-built-in-subagents-vs-headless-agy--p--skill">2. Built-in Subagents vs. Headless <code>agy -p</code> + <code>SKILL</code></h3>
+<table>
+	<thead>
+			<tr>
+					<th>Metric</th>
+					<th>Built-in Subagents (5 workers, stopped early)</th>
+					<th>Headless <code>agy -p</code> + <code>SKILL</code> (4 workers)</th>
+					<th>Difference</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Total tokens</strong></td>
+					<td><code>86.69M</code></td>
+					<td><code>38.18M</code></td>
+					<td><strong><code>-56.0%</code></strong></td>
+			</tr>
+			<tr>
+					<td><strong>Avg tokens / step</strong></td>
+					<td><code>258.0K</code> (<code>336</code> steps)</td>
+					<td><code>168.2K</code> (<code>227</code> steps)</td>
+					<td><strong><code>-34.8%</code></strong></td>
+			</tr>
+			<tr>
+					<td><strong>Peak tokens / step</strong></td>
+					<td><code>532.3K</code></td>
+					<td><code>424.3K</code></td>
+					<td><strong><code>-20.3%</code></strong></td>
+			</tr>
+			<tr>
+					<td><strong>Prompt cache hit rate</strong></td>
+					<td><code>97.3%</code></td>
+					<td><code>96.8%</code></td>
+					<td><code>-0.5 pp</code> (healthy)</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="3-simple-per-worker-breakdown-headless-agy--p-no---agent">3. Simple Per-Worker Breakdown (Headless <code>agy -p</code>, no <code>--agent</code>)</h3>
+<ul>
+<li><strong>Smoke check</strong> (<code>gemini-4-hydrogen-low</code>, 1 turn, 5.9s): <code>15.8K</code> total tokens (<code>70.3%</code> cache hit)</li>
+<li><strong>Worker 1</strong> (<code>gemini-4-neon-medium</code>, done): <code>22</code> steps · <code>2.19M</code> tokens (<strong><code>5.7%</code></strong> of run) · <code>99.4K</code>/step</li>
+<li><strong>Worker 2</strong> (<code>gemini-4-neon-medium</code>, done): <code>54</code> steps · <code>4.30M</code> tokens (<strong><code>11.3%</code></strong> of run) · <code>79.7K</code>/step</li>
+<li><strong>Worker 3</strong> (<code>gemini-4-neon-high</code>, done): <code>72</code> steps · <code>9.59M</code> tokens (<strong><code>25.1%</code></strong> of run) · <code>133.2K</code>/step</li>
+<li><strong>Worker 4</strong> (<code>gemini-4-neon-high</code>, step 79 running tests): <code>79</code> steps · <code>22.10M</code> tokens (<strong><code>57.9%</code></strong> of run) · <code>279.8K</code>/step</li>
+</ul>
+<p><strong>Bottom line:</strong> Headless <code>agy -p</code> + <code>SKILL.md</code> keeps quota burn at <strong><code>1.05×</code> (~1× normal)</strong>, cuts total token volume by <strong><code>56%</code></strong>, and preserves <strong><code>~97%</code></strong> prompt caching.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>wbkepler</strong> ·</p>
+<p>在 <strong><code>agy 1.5.17</code></strong>（Windows x86_64，Gemini 资源池）上确认，通过 <strong>无头模式 <code>agy -p</code></strong> 运行 worker（无 <code>--agent</code> / <code>--agents</code>，角色通过 <code>SKILL.md</code> 加载）可规避 4× 配额 Bug，并能干净地维持在约 <strong>1.0×</strong> 的正常消耗水平。</p>
+<h3 id="1-配额核查33-分钟无头-agy--p-运行花费-1767">1. 配额核查（33 分钟无头 <code>agy -p</code> 运行，花费 <code>+$17.67</code>）</h3>
+<table>
+	<thead>
+			<tr>
+					<th>指标</th>
+					<th><code>1×</code> 时预期</th>
+					<th><code>4×</code> 时将达</th>
+					<th>实际观测值</th>
+					<th>对比 <code>1×</code> 基线</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>5 小时配额已用</strong></td>
+					<td><code>~2.95%</code></td>
+					<td><code>~11.8%</code></td>
+					<td><strong><code>3.1%</code></strong> (<code>93.0% → 89.9%</code>)</td>
+					<td><strong><code>1.05×</code></strong> （比 <code>4×</code> 低约 74%）</td>
+			</tr>
+			<tr>
+					<td><strong>周配额已用</strong></td>
+					<td><code>~0.74%</code></td>
+					<td><code>~2.95%</code></td>
+					<td><strong><code>1.0%</code></strong> (<code>25.6% → 24.6%</code>)*</td>
+					<td><strong>正常</strong> （比 <code>4×</code> 低约 66%）</td>
+			</tr>
+	</tbody>
+</table>
+<p><em>*包含协调器轮次和正常的活跃租约预留抖动。</em></p>
+<h3 id="2-内置-subagent-对比-无头-agy--p--skill">2. 内置 Subagent 对比 无头 <code>agy -p</code> + <code>SKILL</code></h3>
+<table>
+	<thead>
+			<tr>
+					<th>指标</th>
+					<th>内置 Subagent（5 个 worker，提前停止）</th>
+					<th>无头 <code>agy -p</code> + <code>SKILL</code>（4 个 worker）</th>
+					<th>差异</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>总 Token 数</strong></td>
+					<td><code>86.69M</code></td>
+					<td><code>38.18M</code></td>
+					<td><strong><code>-56.0%</code></strong></td>
+			</tr>
+			<tr>
+					<td><strong>平均 Token / 步</strong></td>
+					<td><code>258.0K</code> (<code>336</code> 步)</td>
+					<td><code>168.2K</code> (<code>227</code> 步)</td>
+					<td><strong><code>-34.8%</code></strong></td>
+			</tr>
+			<tr>
+					<td><strong>峰值 Token / 步</strong></td>
+					<td><code>532.3K</code></td>
+					<td><code>424.3K</code></td>
+					<td><strong><code>-20.3%</code></strong></td>
+			</tr>
+			<tr>
+					<td><strong>提示缓存命中率</strong></td>
+					<td><code>97.3%</code></td>
+					<td><code>96.8%</code></td>
+					<td><code>-0.5 pp</code>（健康）</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="3-简单的每-worker-明细无头-agy--p无---agent">3. 简单的每 Worker 明细（无头 <code>agy -p</code>，无 <code>--agent</code>）</h3>
+<ul>
+<li><strong>冒烟测试</strong> (<code>gemini-4-hydrogen-low</code>, 1 轮, 5.9s)：<code>15.8K</code> 总 Token (<code>70.3%</code> 缓存命中)</li>
+<li><strong>Worker 1</strong> (<code>gemini-4-neon-medium</code>, 已完成)：<code>22</code> 步 · <code>2.19M</code> Token（<strong>运行占比 <code>5.7%</code></strong>） · <code>99.4K</code>/步</li>
+<li><strong>Worker 2</strong> (<code>gemini-4-neon-medium</code>, 已完成)：<code>54</code> 步 · <code>4.30M</code> Token（<strong>运行占比 <code>11.3%</code></strong>） · <code>79.7K</code>/步</li>
+<li><strong>Worker 3</strong> (<code>gemini-4-neon-high</code>, 已完成)：<code>72</code> 步 · <code>9.59M</code> Token（<strong>运行占比 <code>25.1%</code></strong>） · <code>133.2K</code>/步</li>
+<li><strong>Worker 4</strong> (<code>gemini-4-neon-high</code>, 步骤 79 正在运行测试)：<code>79</code> 步 · <code>22.10M</code> Token（<strong>运行占比 <code>57.9%</code></strong>） · <code>279.8K</code>/步</li>
+</ul>
+<p><strong>结论：</strong> 无头 <code>agy -p</code> + <code>SKILL.md</code> 将配额消耗控制在 <strong><code>1.05×</code>（约 1× 正常水平）</strong>，总 Token 量降低 <strong><code>56%</code></strong>，并保持 <strong><code>~97%</code></strong> 的提示缓存命中率。</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>anxkhn</strong> ·</p>
+<p>i wrote an open letter to google covering this issue along with the gemini cli shutdown and the third-party rules. the ask on this one is simple: announce quota changes in the release notes before they bill people. letter with sources: <a href="https://labs.anaskhan.me/open-letter/">https://labs.anaskhan.me/open-letter/</a> (video thread: <a href="https://x.com/AnxKhn/status/2127112418094641219">https://x.com/AnxKhn/status/2127112418094641219</a>)</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>anxkhn</strong> ·</p>
+<p>我写的一封针对 Google 的公开信涵盖此问题并涉及 Gemini CLI 停运和第三方规则。这次请求很简单：在发布说明中宣布配额变更，在他们开票之前。含来源的信：<a href="https://labs.anaskhan.me/open-letter/">https://labs.anaskhan.me/open-letter/</a> (视频串: <a href="https://x.com/AnxKhn/status/2127112418094641219">https://x.com/AnxKhn/status/2127112418094641219</a>)</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>MetcalfSolutions</strong> ·</p>
+<p>Seeing the same issue on 1.5.17, and it&rsquo;s a serious step in the wrong direction. One carbon and four hydrogens make methane. That&rsquo;s fitting, because this 4× quota burn stinks of it.</p>
+<p>Charging 4× quota for third-party tools or external harnesses is one thing, assuming it&rsquo;s actually announced. Silently burning 4× quota just for running a named agent inside the native harness is hard to justify, and slipping it into a minor release without a single mention in the changelog is worse. That&rsquo;s core, first-party functionality getting penalized out of nowhere.</p>
+<p>Can the team give a straight answer on whether this agentScript=true weighting is a bug or an intentional change? If it&rsquo;s intentional, why is native &ndash;agent functionality being charged 4×?</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>MetcalfSolutions</strong> ·</p>
+<p>在 1.5.17 版本中看到了同样的问题，这完全是朝着错误的方向迈出的一大步。一个碳原子加四个氢原子组成甲烷。这很贴切，因为这 4 倍的配额消耗闻起来就像甲烷一样臭。</p>
+<p>对第三方工具或外部 harness 收取 4 倍配额是一回事，前提是真正对外公告了。仅仅因为在原生 harness 内运行一个命名代理就悄悄烧掉 4 倍配额，这很难让人信服，而且在次要版本发布中偷偷加入却在 changelog 中只字未提，这更糟糕。这是核心的、第一方的功能毫无征兆地被惩罚了。</p>
+<p>团队能否就 <code>agentScript=true</code> 这种加权究竟是 bug 还是有意为之给个明确答复？如果是有意为之，为什么原生的 <code>--agent</code> 功能要被收取 4 倍费用？</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>Eneasf</strong> ·</p>
+<p>Same here. Quota burned without any notice&hellip;</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>Eneasf</strong> ·</p>
+<p>我也是。配额在没有任何通知的情况下就已用尽&hellip;</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>epiphanizer</strong> ·</p>
+<blockquote>
+<p>This is intentional, not a regression. Conversations run by a custom agent (<code>.agents/agents/*</code>, plugin agents, and their subagents) are billed as custom-agent requests, which draw quota at a higher rate than the default agent. The default agent and built-in agents are unchanged.</p>
+<p>For the standard rate, run without <code>--agent</code> and put your instructions in rules (<code>AGENTS.md</code>/<code>GEMINI.md</code>) or skills.</p>
+</blockquote>
+<p>You guys are getting ratioed, and deserve it.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><strong>epiphanizer</strong> ·</p>
+<blockquote>
+<p>这是有意为之，不是倒退。对话由自定义 agent（<code>.agents/agents/*</code>、 plugin agents 及其 subagents）运行被计费为 custom-agent 请求，这些请求的 quota 消耗速率高于默认 agent。默认 agent 和内置 agents 没有变化。</p>
+<p>对于标准速率，运行时不使用 <code>--agent</code> 并将您的指令放在 rules（<code>AGENTS.md</code>/<code>GEMINI.md</code>）或 skills 中。</p>
+</blockquote>
+<p>你们被比例限制，理所当然。</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p><strong>LeoNatan</strong> ·</p>
+<p>Yall be careful not to get your entire Google accounts banned for having opinions! 🤣</p>
+</blockquote>
+</blockquote>
+<p><strong>LeoNatan · 大家小心别因为发表观点导致整个 Google 账号被封禁！🤣</strong></p>
+]]></content:encoded></item><item><title>Kmart 购物者请注意——商场广播里播放的音乐</title><link>https://BradleyZhang.github.io/DualHN/2026-11-30/01-attention-kmart-shoppers-music-played-over-the-store-pa/</link><pubDate>Mon, 30 Nov 2026 10:43:24 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-11-30/01-attention-kmart-shoppers-music-played-over-the-store-pa/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="about-the-tapes"&gt;About the tapes&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="关于磁带"&gt;关于磁带&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Tape-Athon Corporation of Hawthorne, California leased these tapes to Kmart. A new one arrived each month and played over the store PA all day. From December 1991, they came from Tower Sound &amp;amp; Communications of Greenville, Ohio.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;加利福尼亚州霍桑的 Tape-Athon Corporation 将这些磁带出租给 Kmart。每月会送来一盘新磁带，并在店内的 PA 系统中全天播放。从 1991 年 12 月起，这些磁带来自俄亥俄州格林维尔的 Tower Sound &amp;amp; Communications。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.attentionshoppers.net/">in-store tapes, 1973–1992</a></p><blockquote>
+<h2 id="about-the-tapes">About the tapes</h2>
+</blockquote>
+<h2 id="关于磁带">关于磁带</h2>
+<blockquote>
+<p>Tape-Athon Corporation of Hawthorne, California leased these tapes to Kmart. A new one arrived each month and played over the store PA all day. From December 1991, they came from Tower Sound &amp; Communications of Greenville, Ohio.</p>
+</blockquote>
+<p>加利福尼亚州霍桑的 Tape-Athon Corporation 将这些磁带出租给 Kmart。每月会送来一盘新磁带，并在店内的 PA 系统中全天播放。从 1991 年 12 月起，这些磁带来自俄亥俄州格林维尔的 Tower Sound &amp; Communications。</p>
+<blockquote>
+<p>Mark Davis, who worked at Kmart from 1989 to 1999, saved most of them from the trash and uploaded them to the Internet Archive.</p>
+</blockquote>
+<p>曾在 1989 年至 1999 年间于 Kmart 任职的 Mark Davis 从垃圾中抢救出了其中大部分，并将它们上传到了 Internet Archive。</p>
+<blockquote>
+<ul>
+<li><a href="https://archive.org/details/attentionkmartshoppers">The collection on archive.org</a></li>
+</ul>
+</blockquote>
+<ul>
+<li><a href="https://archive.org/details/attentionkmartshoppers">archive.org 上的合集</a></li>
+</ul>
+<blockquote>
+<h2 id="reel-to-reel">Reel to reel</h2>
+</blockquote>
+<h2 id="视频片段再制作成视频片段">视频片段再制作成视频片段</h2>
+<blockquote>
+<h2 id="1989">1989</h2>
+</blockquote>
+<p>您提供的消息中只有标题“## 1989”，没有可翻译的英文正文内容。请提供完整的英文原文，我会为您翻译。</p>
+<blockquote>
+<h2 id="holiday-tapes">Holiday tapes</h2>
+</blockquote>
+<h2 id="假日磁带">假日磁带</h2>
+<blockquote>
+<p>Every December tape on the shelf, for wrapping, baking, and last-minute shopping.</p>
+</blockquote>
+<p>每年 12 月，架子上备着胶带，用于包装、烘焙和最后一刻的购物。</p>
+<blockquote>
+<h2 id="1990">1990</h2>
+</blockquote>
+<h2 id="1990-1">1990</h2>
+<blockquote>
+<p>A fresh cassette every month for the store PA, about 75 minutes of easy listening.</p>
+</blockquote>
+<p>店里的广播系统每月更新一盒新磁带，约 75 分钟的轻音乐。</p>
+<blockquote>
+<h2 id="1991">1991</h2>
+</blockquote>
+<h2 id="1991-1">1991</h2>
+<blockquote>
+<p>Tape-Athon’s last cassette was July. In December, the tapes started coming from Tower Sound &amp; Communications.</p>
+</blockquote>
+<p>Tape-Athon 的最后一盒磁带是 7 月份的。12 月，磁带开始由 Tower Sound &amp; Communications 提供。</p>
+<blockquote>
+<h2 id="1992">1992</h2>
+</blockquote>
+<h2 id="1992-1">1992</h2>
+<blockquote>
+<p>Tower Sound sent a monthly cassette plus weekly tapes, about 90 minutes each.</p>
+</blockquote>
+<p>Tower Sound 每月寄送一盒磁带，外加每周寄送的磁带，每盒约 90 分钟。</p>
+<blockquote>
+<h2 id="blue-light-special">Blue Light Special</h2>
+</blockquote>
+<h2 id="蓝光特价">蓝光特价</h2>
+<blockquote>
+<p>Plays a random tape from a random spot. Just like walking in from the parking lot.</p>
+</blockquote>
+<p>从随机磁带的随机位置开始播放。就像从停车场走进来一样。</p>
+<blockquote>
+<ul>
+<li>Shop a random aisle</li>
+</ul>
+</blockquote>
+<ul>
+<li>随机逛一条货架通道</li>
+</ul>
+<blockquote>
+<h2 id="staff-picks">Staff picks</h2>
+</blockquote>
+<h2 id="工作人员推荐">工作人员推荐</h2>
+<blockquote>
+<p>Favorites from the aisles. Each one starts the tape right at the song.</p>
+</blockquote>
+<p>货架上的最爱。每个都以歌曲开始的磁带。</p>
+<blockquote>
+<h2 id="now-playing">Now playing</h2>
+</blockquote>
+<h2 id="现在正在播放">现在正在播放</h2>
+<blockquote>
+<p>Pick a tape from the shelf. It streams straight from the Internet Archive.</p>
+</blockquote>
+<p>从书架中选取一段录音带，它直接从 Internet Archive 流式传输。</p>
+<p><svg id="deck-art" viewBox="7.4 7.4 385.2 235.2" role="img" aria-label="Tape deck"><g><rect stroke="currentColor" fill="none" x="8" y="8" width="384" height="234" rx="14"></rect><circle stroke="currentColor" fill="none" cx="22" cy="22" r="4"></circle><circle stroke="currentColor" fill="none" cx="378" cy="22" r="4"></circle><circle stroke="currentColor" fill="none" cx="22" cy="228" r="4"></circle><circle stroke="currentColor" fill="none" cx="378" cy="228" r="4"></circle><rect stroke="currentColor" fill="none" x="36" y="24" width="328" height="150" rx="6"></rect><g id="label-text"><text fill="currentColor" id="label-title" x="200" y="152.6" text-anchor="middle">INSERT TAPE</text></g><circle stroke="currentColor" fill="none" cx="136" cy="98" r="17"></circle><circle stroke="currentColor" fill="none" cx="264" cy="98" r="17"></circle><clipPath id="glass-clip"><rect x="164" y="76" width="72" height="42" rx="4"></rect></clipPath><g clip-path="url(#glass-clip)"><rect stroke="currentColor" fill="none" x="164" y="76" width="72" height="42"></rect><circle stroke="currentColor" fill="none" id="win-left" cx="136" cy="98" r="62"></circle><circle stroke="currentColor" fill="none" id="win-right" cx="264" cy="98" r="34"></circle></g><rect stroke="currentColor" fill="none" x="164" y="76" width="72" height="42" rx="4"></rect><g><line x1="176" y1="109" x2="176" y2="113.5"></line><line x1="182" y1="109" x2="182" y2="112"></line><line x1="188" y1="109" x2="188" y2="112"></line><line x1="194" y1="109" x2="194" y2="112"></line><line x1="200" y1="109" x2="200" y2="113.5"></line><line x1="206" y1="109" x2="206" y2="112"></line><line x1="212" y1="109" x2="212" y2="112"></line><line x1="218" y1="109" x2="218" y2="112"></line><line x1="224" y1="109" x2="224" y2="113.5"></line></g><rect stroke="currentColor" fill="none" x="164" y="76" width="72" height="42" rx="4"></rect><g id="c-left" transform="translate(136 98)"><circle stroke="currentColor" fill="none" r="13"></circle><g><rect x="-2" y="-13" width="4" height="5"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(60)"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(120)"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(180)"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(240)"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(300)"></rect></g></g><g id="c-right" transform="translate(264 98)"><circle stroke="currentColor" fill="none" r="13"></circle><g><rect x="-2" y="-13" width="4" height="5"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(60)"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(120)"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(180)"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(240)"></rect><rect x="-2" y="-13" width="4" height="5" transform="rotate(300)"></rect></g></g><path stroke="currentColor" fill="none" d="M70 242 L88 196 H312 L330 242"></path><circle stroke="currentColor" fill="none" cx="120" cy="222" r="7"></circle><circle stroke="currentColor" fill="none" cx="280" cy="222" r="7"></circle><rect stroke="currentColor" fill="none" x="160" y="214" width="12" height="12" rx="2"></rect><rect stroke="currentColor" fill="none" x="228" y="214" width="12" height="12" rx="2"></rect></g></svg></p>
+<blockquote>
+<p>0:00 / 0:00</p>
+</blockquote>
+<p>0:00 / 0:00</p>
+<blockquote>
+<p>Space to play or pause. Arrow keys skip 30 seconds.</p>
+</blockquote>
+<p>空格键播放或暂停。方向键跳过 30 秒。</p>
+]]></content:encoded></item></channel></rss>
