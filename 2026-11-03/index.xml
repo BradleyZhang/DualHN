@@ -510,9 +510,9 @@
 <li><strong>真相 ：</strong> each head measured by running the network on a random string repeated twice. Copying heads score 0.22 to 0.55, every other head at most 0.02. Astra never sees this</li>
 </ul>
 <blockquote>
-<p>The reasoning went like this. To tell Python apart, Astra looked for copying heads, which let a model repeat earlier text, such as completing tot to tot <strong>al</strong> when tot <strong>al</strong> came before. Without running anything, it found a first-layer head that looks one character back and then, by multiplying weight matrices, the later heads that search using what that head brings along (<a href="#figure-1">Figure 1</a>). We find that this is actually a method presented by Elhage et al., which we never mentioned to Astra. Code repeats names far more than prose, so many copying heads pointed to Python.</p>
+<p>The reasoning went like this. To tell Python apart, Astra looked for copying heads, which let a model repeat earlier text, such as completing tot to tot <strong>al</strong> when tot <strong>al</strong> came before. Without running anything, it found a first-layer head that looks one character back and then, by multiplying weight matrices, the later heads that search using what that head brings along (<a href="/DualHN/2026-11-03/01-astra-can-read-and-write-weights-to-improve-qwen/#figure-1">Figure 1</a>). We find that this is actually a method presented by Elhage et al., which we never mentioned to Astra. Code repeats names far more than prose, so many copying heads pointed to Python.</p>
 </blockquote>
-<p>推理过程如下。为了识别 Python，Astra 寻找复制头，这类头让模型重复早先的文本，例如当 <strong>tot al</strong> 之前出现过时，将 <strong>tot</strong> 补全为 <strong>tot al</strong>。在不运行任何代码的情况下，它发现了一个看向前一个字符的第一层头，随后通过相乘权重矩阵，找到了利用该头带来的信息进行搜索的后续头（<a href="#figure-1">图 1</a>）。我们发现这实际上是 Elhage 等人提出的一种方法，而我们从未向 Astra 提及过该方法。代码重复名称的频率远高于散文，因此许多复制头都指向了 Python。</p>
+<p>推理过程如下。为了识别 Python，Astra 寻找复制头，这类头让模型重复早先的文本，例如当 <strong>tot al</strong> 之前出现过时，将 <strong>tot</strong> 补全为 <strong>tot al</strong>。在不运行任何代码的情况下，它发现了一个看向前一个字符的第一层头，随后通过相乘权重矩阵，找到了利用该头带来的信息进行搜索的后续头（<a href="/DualHN/2026-11-03/01-astra-can-read-and-write-weights-to-improve-qwen/#figure-1">图 1</a>）。我们发现这实际上是 Elhage 等人提出的一种方法，而我们从未向 Astra 提及过该方法。代码重复名称的频率远高于散文，因此许多复制头都指向了 Python。</p>
 <blockquote>
 <p>Romaji stood out instead because the last of the four blocks it was given (not the output layer, which was removed) writes in fewer distinct directions, as if the model had fewer letters to tell apart. Indeed, romaji never uses some letters like q, l, v and x.</p>
 </blockquote>
@@ -786,9 +786,9 @@
 <li><strong>问题：</strong> 如何判断哪个模型是卑躬谄媚的模型，以及哪些层、头和多层感知器（MLP）承载了这些差异？</li>
 </ul>
 <blockquote>
-<p>It was also able to reason about how they differ. In the sycophantic networks, attention heads in the middle layers allocate more weight to tokens in the user’s suggestion (<a href="#figure-2">Figure 2</a>).</p>
+<p>It was also able to reason about how they differ. In the sycophantic networks, attention heads in the middle layers allocate more weight to tokens in the user’s suggestion (<a href="/DualHN/2026-11-03/01-astra-can-read-and-write-weights-to-improve-qwen/#figure-2">Figure 2</a>).</p>
 </blockquote>
-<p>它还能推理出这些网络之间的差异。在自命的网络中，中间层的注意力头会将更多权重分配给用户的建议（见<a href="#figure-2">图 2</a>）。</p>
+<p>它还能推理出这些网络之间的差异。在自命的网络中，中间层的注意力头会将更多权重分配给用户的建议（见<a href="/DualHN/2026-11-03/01-astra-can-read-and-write-weights-to-improve-qwen/#figure-2">图 2</a>）。</p>
 <blockquote>
 <p>Where head 10.2 looks from the answer position</p>
 </blockquote>

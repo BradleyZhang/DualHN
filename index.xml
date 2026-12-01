@@ -1,4 +1,713 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>DualHN</title><link>https://BradleyZhang.github.io/DualHN/</link><description>Recent content on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 30 Nov 2026 10:49:13 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/index.xml" rel="self" type="application/rss+xml"/><item><title>Google Antigravity ACP 使用“custom-agent”时每 token 消耗 4 倍配额</title><link>https://BradleyZhang.github.io/DualHN/2026-11-30/02-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token/</link><pubDate>Mon, 30 Nov 2026 10:49:13 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-11-30/02-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token/</guid><description>&lt;blockquote&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>DualHN</title><link>https://BradleyZhang.github.io/DualHN/</link><description>Recent content on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Tue, 01 Dec 2026 18:25:56 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/index.xml" rel="self" type="application/rss+xml"/><item><title>被Google封禁？</title><link>https://BradleyZhang.github.io/DualHN/2026-12-01/02-banned-from-google/</link><pubDate>Tue, 01 Dec 2026 18:25:56 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-01/02-banned-from-google/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="google-account-bannedreplace-what-you-depend-on"&gt;Google account banned?Replace what you depend on.&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="google-账号被封替换你所依赖的内容"&gt;Google 账号被封？替换你所依赖的内容。&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;h2 id="first-steps-recover-what-matters-most"&gt;First steps: recover what matters most&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="第一步恢复最重要的"&gt;第一步：恢复最重要的&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;These five dependencies decide whether you keep control of email, logins, and your phone number. Start here before anything else.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这五个依赖项决定了你能否保持对电子邮箱、登录账号和手机号码的控制权。请在做任何其他事情之前，优先从这里入手。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://bannedfromgoogle.com/">Replace the Google services you depend on</a></p><blockquote>
+<h2 id="google-account-bannedreplace-what-you-depend-on">Google account banned?Replace what you depend on.</h2>
+</blockquote>
+<h2 id="google-账号被封替换你所依赖的内容">Google 账号被封？替换你所依赖的内容。</h2>
+<blockquote>
+<h2 id="first-steps-recover-what-matters-most">First steps: recover what matters most</h2>
+</blockquote>
+<h2 id="第一步恢复最重要的">第一步：恢复最重要的</h2>
+<blockquote>
+<p>These five dependencies decide whether you keep control of email, logins, and your phone number. Start here before anything else.</p>
+</blockquote>
+<p>这五个依赖项决定了你能否保持对电子邮箱、登录账号和手机号码的控制权。请在做任何其他事情之前，优先从这里入手。</p>
+<blockquote>
+<h2 id="plan-the-move-not-just-the-replacement">Plan the move, not just the replacement</h2>
+</blockquote>
+<h2 id="规划迁移而不只是替换">规划迁移，而不只是替换</h2>
+<blockquote>
+<p><a href="https://bannedfromgoogle.com/audit"><strong>Sign-in audit</strong></a></p>
+</blockquote>
+<p><a href="https://bannedfromgoogle.com/audit"><strong>登录审计</strong></a></p>
+<blockquote>
+<p><a href="https://bannedfromgoogle.com/audit">List every account that relies on Google sign-in or your Gmail address, and decide what each one moves to.</a></p>
+</blockquote>
+<p>列出所有依赖谷歌登录或您的 Gmail 地址的账户，并决定每个账户应该转移到哪里。</p>
+<blockquote>
+<p><a href="https://bannedfromgoogle.com/audit">Open →</a> [<strong>Data export</strong></p>
+</blockquote>
+<p><a href="https://bannedfromgoogle.com/audit">打开 →</a> [<strong>数据导出</strong></p>
+<blockquote>
+<p>Use Google Takeout and per-service exports to build independent backups while you still have access.</p>
+</blockquote>
+<p>使用 Google Takeout 和 per-service exports 在您仍有访问权限时构建独立备份。</p>
+<blockquote>
+<p>Open →](<a href="https://bannedfromgoogle.com/export">https://bannedfromgoogle.com/export</a>) [<strong>Prepare ahead</strong></p>
+</blockquote>
+<p>打开 →](<a href="https://bannedfromgoogle.com/export">https://bannedfromgoogle.com/export</a>) [**提前准备</p>
+<blockquote>
+<p>A layered checklist that reduces how much of your life depends on a single Google account.</p>
+</blockquote>
+<p>一个分层清单，降低你生活中对单个 Google 账户的依赖程度。</p>
+<blockquote>
+<p>Open →](<a href="https://bannedfromgoogle.com/prepare">https://bannedfromgoogle.com/prepare</a>)</p>
+</blockquote>
+<p><a href="https://bannedfromgoogle.com/prepare">打开 →</a></p>
+<blockquote>
+<h2 id="account-help">Account help</h2>
+</blockquote>
+<h2 id="账户帮助">账户帮助</h2>
+<blockquote>
+<p>Only Google can review an appeal. No recovery service — including this one — can guarantee restoration.</p>
+</blockquote>
+<p>只有 Google 可以审查申诉。包括本服务在内的任何恢复服务都无法保证恢复。</p>
+<blockquote>
+<p>Work or school account? Contact your administrator.</p>
+</blockquote>
+<p>工作或学校账户 ? 联系您的管理员 .</p>
+]]></content:encoded></item><item><title>Nvdriver 是一个基于干净室、开源的 Rust Linux 内核驱动程序，用于 Nvidia GPU。</title><link>https://BradleyZhang.github.io/DualHN/2026-12-01/01-nvdriver-is-a-clean-room-open-source-rust-linux-kernel-driver-for-nvidia-gpus/</link><pubDate>Tue, 01 Dec 2026 17:56:21 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-01/01-nvdriver-is-a-clean-room-open-source-rust-linux-kernel-driver-for-nvidia-gpus/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="nvdriver"&gt;nvdriver&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="nvidia-驱动"&gt;NVIDIA 驱动&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;a href="https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMTkyNjIsIm5iZiI6MTc5NjExODk2MiwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDFUMDk1NjAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWUyZjI4YTI1MmRmNTkzMjQzNGYzODVkNjFjZTFmN2FkOWE1MTUzN2QzYzJkMGJiZDlhNmRkMzYyZjk1MDhiMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.I5TwENrfjeZTTcO_H7DeTZn9D6VLttkHlB_kfEaf5-Y"&gt;&lt;img alt="image" loading="lazy" src="https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMTkyNjIsIm5iZiI6MTc5NjExODk2MiwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDFUMDk1NjAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWUyZjI4YTI1MmRmNTkzMjQzNGYzODVkNjFjZTFmN2FkOWE1MTUzN2QzYzJkMGJiZDlhNmRkMzYyZjk1MDhiMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.I5TwENrfjeZTTcO_H7DeTZn9D6VLttkHlB_kfEaf5-Y"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMTkyNjIsIm5iZiI6MTc5NjExODk2MiwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDFUMDk1NjAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWUyZjI4YTI1MmRmNTkzMjQzNGYzODVkNjFjZTFmN2FkOWE1MTUzN2QzYzJkMGJiZDlhNmRkMzYyZjk1MDhiMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.I5TwENrfjeZTTcO_H7DeTZn9D6VLttkHlB_kfEaf5-Y"&gt;&lt;img alt="image" loading="lazy" src="https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMTkyNjIsIm5iZiI6MTc5NjExODk2MiwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDFUMDk1NjAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWUyZjI4YTI1MmRmNTkzMjQzNGYzODVkNjFjZTFmN2FkOWE1MTUzN2QzYzJkMGJiZDlhNmRkMzYyZjk1MDhiMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.I5TwENrfjeZTTcO_H7DeTZn9D6VLttkHlB_kfEaf5-Y"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;&lt;code&gt;nvdriver&lt;/code&gt; (&lt;code&gt;nvidia_rs.ko&lt;/code&gt;) is a clean-room, open-source &lt;code&gt;#![no_std]&lt;/code&gt; Rust Linux kernel driver for NVIDIA GPUs&lt;/strong&gt; — built to be a drop-in replacement for NVIDIA&amp;rsquo;s proprietary kernel driver while giving you back full control of the hardware you own. It works out of the box with unmodified NVIDIA userspace (&lt;code&gt;CUDA&lt;/code&gt;, &lt;code&gt;PyTorch&lt;/code&gt;, &lt;code&gt;cuDNN&lt;/code&gt;, &lt;code&gt;NCCL&lt;/code&gt;, &lt;code&gt;llama.cpp&lt;/code&gt;, &lt;code&gt;nvidia-smi&lt;/code&gt;, &lt;code&gt;NVENC&lt;/code&gt;/&lt;code&gt;NVDEC&lt;/code&gt;) and unmodified stock companion modules (&lt;code&gt;nvidia-uvm.ko&lt;/code&gt;, &lt;code&gt;nvidia-modeset.ko&lt;/code&gt;, &lt;code&gt;nvidia-drm.ko&lt;/code&gt;), without reproducing the artificial software locks NVIDIA ships in its closed driver. That means PCIe &amp;amp; BAR1 P2P across consumer and datacenter GPUs, Resizable BAR1 enabled by default, GPUDirect RDMA, unlocked NVENC sessions, no vGPU/hypervisor/CSP allowlists, and native support for pre-GSP architectures (Maxwell, Pascal, Volta) alongside modern Turing–Blackwell–Rubin GSP-RM GPUs. On &lt;strong&gt;Tesla V100 (GV100)&lt;/strong&gt; cards, &lt;code&gt;nvdriver&lt;/code&gt; also unlocks HBM2 memory clocks to &lt;strong&gt;1107 MHz (V100S factory spec, +26.2% memory bandwidth, &lt;code&gt;1,041.7 GB/s&lt;/code&gt; per card / &lt;code&gt;8.33 TB/s&lt;/code&gt; across 8× V100)&lt;/strong&gt; alongside dynamic P0 boost (&lt;code&gt;1290 MHz&lt;/code&gt; all-bin stable default / &lt;code&gt;1425 MHz&lt;/code&gt; golden-bin OC, &lt;code&gt;1380 MHz&lt;/code&gt; XBAR, and a 1 Hz on-die thermal guard) and live hardware &lt;code&gt;nvidia-smi&lt;/code&gt; telemetry — made possible by the pioneering hardware research of &lt;strong&gt;&lt;a href="https://github.com/arikamidotnet"&gt;arikamidotnet&lt;/a&gt;&lt;/strong&gt; and &lt;strong&gt;&lt;a href="https://github.com/FBR-ROM/FBR-RAM-Downloader"&gt;FBR-ROM/FBR-RAM-Downloader&lt;/a&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://github.com/QuixiAI/nvdriver">QuixiAI/nvdriver</a></p><blockquote>
+<h2 id="nvdriver">nvdriver</h2>
+</blockquote>
+<h2 id="nvidia-驱动">NVIDIA 驱动</h2>
+<blockquote>
+<p><a href="https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMTkyNjIsIm5iZiI6MTc5NjExODk2MiwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDFUMDk1NjAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWUyZjI4YTI1MmRmNTkzMjQzNGYzODVkNjFjZTFmN2FkOWE1MTUzN2QzYzJkMGJiZDlhNmRkMzYyZjk1MDhiMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.I5TwENrfjeZTTcO_H7DeTZn9D6VLttkHlB_kfEaf5-Y"><img alt="image" loading="lazy" src="https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMTkyNjIsIm5iZiI6MTc5NjExODk2MiwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDFUMDk1NjAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWUyZjI4YTI1MmRmNTkzMjQzNGYzODVkNjFjZTFmN2FkOWE1MTUzN2QzYzJkMGJiZDlhNmRkMzYyZjk1MDhiMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.I5TwENrfjeZTTcO_H7DeTZn9D6VLttkHlB_kfEaf5-Y"></a></p>
+</blockquote>
+<p><a href="https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMTkyNjIsIm5iZiI6MTc5NjExODk2MiwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDFUMDk1NjAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWUyZjI4YTI1MmRmNTkzMjQzNGYzODVkNjFjZTFmN2FkOWE1MTUzN2QzYzJkMGJiZDlhNmRkMzYyZjk1MDhiMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.I5TwENrfjeZTTcO_H7DeTZn9D6VLttkHlB_kfEaf5-Y"><img alt="image" loading="lazy" src="https://private-user-images.githubusercontent.com/1117701/722513707-a8c2c70c-a365-4ad2-a738-7e89e749555e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMTkyNjIsIm5iZiI6MTc5NjExODk2MiwicGF0aCI6Ii8xMTE3NzAxLzcyMjUxMzcwNy1hOGMyYzcwYy1hMzY1LTRhZDItYTczOC03ZTg5ZTc0OTU1NWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIwMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMDFUMDk1NjAyWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MWUyZjI4YTI1MmRmNTkzMjQzNGYzODVkNjFjZTFmN2FkOWE1MTUzN2QzYzJkMGJiZDlhNmRkMzYyZjk1MDhiMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.I5TwENrfjeZTTcO_H7DeTZn9D6VLttkHlB_kfEaf5-Y"></a></p>
+<blockquote>
+<p><strong><code>nvdriver</code> (<code>nvidia_rs.ko</code>) is a clean-room, open-source <code>#![no_std]</code> Rust Linux kernel driver for NVIDIA GPUs</strong> — built to be a drop-in replacement for NVIDIA&rsquo;s proprietary kernel driver while giving you back full control of the hardware you own. It works out of the box with unmodified NVIDIA userspace (<code>CUDA</code>, <code>PyTorch</code>, <code>cuDNN</code>, <code>NCCL</code>, <code>llama.cpp</code>, <code>nvidia-smi</code>, <code>NVENC</code>/<code>NVDEC</code>) and unmodified stock companion modules (<code>nvidia-uvm.ko</code>, <code>nvidia-modeset.ko</code>, <code>nvidia-drm.ko</code>), without reproducing the artificial software locks NVIDIA ships in its closed driver. That means PCIe &amp; BAR1 P2P across consumer and datacenter GPUs, Resizable BAR1 enabled by default, GPUDirect RDMA, unlocked NVENC sessions, no vGPU/hypervisor/CSP allowlists, and native support for pre-GSP architectures (Maxwell, Pascal, Volta) alongside modern Turing–Blackwell–Rubin GSP-RM GPUs. On <strong>Tesla V100 (GV100)</strong> cards, <code>nvdriver</code> also unlocks HBM2 memory clocks to <strong>1107 MHz (V100S factory spec, +26.2% memory bandwidth, <code>1,041.7 GB/s</code> per card / <code>8.33 TB/s</code> across 8× V100)</strong> alongside dynamic P0 boost (<code>1290 MHz</code> all-bin stable default / <code>1425 MHz</code> golden-bin OC, <code>1380 MHz</code> XBAR, and a 1 Hz on-die thermal guard) and live hardware <code>nvidia-smi</code> telemetry — made possible by the pioneering hardware research of <strong><a href="https://github.com/arikamidotnet">arikamidotnet</a></strong> and <strong><a href="https://github.com/FBR-ROM/FBR-RAM-Downloader">FBR-ROM/FBR-RAM-Downloader</a></strong>.</p>
+</blockquote>
+<p><strong><code>nvdriver</code> (<code>nvidia_rs.ko</code>) 是一个纯净实现、开源的 <code>#![no_std]</code> Rust Linux 内核驱动，用于 NVIDIA GPU</strong> —— 旨在成为 NVIDIA 专有内核驱动的直接替代品，同时让你完全掌控你所拥有的硬件。它开箱即用，支持未经修改的 NVIDIA 用户空间组件（<code>CUDA</code>、<code>PyTorch</code>、<code>cuDNN</code>、<code>NCCL</code>、<code>llama.cpp</code>、<code>nvidia-smi</code>、<code>NVENC</code>/<code>NVDEC</code>）以及未经修改的原版配套模块（<code>nvidia-uvm.ko</code>、<code>nvidia-modeset.ko</code>、<code>nvidia-drm.ko</code>），且不会复现 NVIDIA 在其闭源驱动中植入的人为软件锁。这意味着支持消费级与数据中心 GPU 间的 PCIe &amp; BAR1 P2P，默认启用 Resizable BAR1、GPUDirect RDMA、解锁 NVENC 会话、无 vGPU/虚拟化管理程序/CSP 许可名单限制，并原生支持预 GSP 架构（Maxwell、Pascal、Volta）以及现代 Turing–Blackwell–Rubin GSP-RM GPU。在 <strong>Tesla V100 (GV100)</strong> 显卡上，<code>nvdriver</code> 还能将 HBM2 显存频率解锁至 <strong>1107 MHz（V100S 出厂规格，显存带宽 +26.2%，单卡 <code>1,041.7 GB/s</code> / 8× V100 达 <code>8.33 TB/s</code>）</strong>，并支持动态 P0 加速（全体质量默认稳定 <code>1290 MHz</code> / 优质体超频 <code>1425 MHz</code>、<code>1380 MHz</code> XBAR，以及 1 Hz 片上热力防护）和实时硬件 <code>nvidia-smi</code> 遥测 —— 这些得益于 <strong><a href="https://github.com/arikamidotnet">arikamidotnet</a></strong> 和 <strong><a href="https://github.com/FBR-ROM/FBR-RAM-Downloader">FBR-ROM/FBR-RAM-Downloader</a></strong> 的开创性硬件研究。</p>
+<blockquote>
+<hr>
+</blockquote>
+<p>请提供需要翻译的英文原文。</p>
+<blockquote>
+<h2 id="why-nvdriver">Why nvdriver?</h2>
+</blockquote>
+<h2 id="为什么选择-nvdriver">为什么选择 nvdriver？</h2>
+<blockquote>
+<ul>
+<li><strong>Drop-In Compatibility:</strong> Runs unmodified <code>libcuda.so</code>, <code>libnvidia-ml.so</code>, <code>nvidia-smi</code>, <code>libnvidia-encode.so</code>, <code>libnvcuvid.so</code>, PyTorch, cuDNN, NCCL, and <code>llama.cpp</code> — plus unmodified stock <code>nvidia-uvm.ko</code> and <code>nvidia-modeset.ko</code> / <code>nvidia-drm.ko</code> via exact <code>CONFIG_MODVERSIONS</code> bridges.</li>
+<li><strong>Unlocks Artificial Software Restrictions:</strong> Removes NVIDIA&rsquo;s closed-driver product-tier and chipset gates — enabling <strong>PCIe &amp; Dynamic BAR1 P2P</strong> (<code>RMDynBar1P2PEnable=1</code> + <code>RMDisableFeatureDisablement=1</code>, including optional PCIe P2P Atomics), <strong>Resizable BAR1</strong> by default, <strong>Native Linux <code>dma-buf</code> + <code>P2PDMA</code> / GPUDirect RDMA</strong>, unrestricted <strong>NVENC</strong> sessions/telemetry, <strong>CMP Mining Card Full Compute Unlock</strong> (<code>CMP 100-210</code>, <code>170HX</code>, <code>90HX</code>, <code>70HX</code>, <code>50HX</code>, <code>40HX</code>, <code>30HX</code>), <strong>Ada Lovelace SM Speed-Select Tensor Unlock</strong> (<code>unlock_ada_tensor=1</code>), <strong>Unprivileged Hardware Profiling</strong> (<code>unpriv_profiling=1</code> default for non-root <code>ncu</code>/<code>nsys</code>/CUPTI), <strong>Zero-Reboot Dynamic ECC Toggle</strong> (<code>disable_ecc=1</code>), and <strong>vGPU / SR-IOV</strong> without CPUID or GRID licensing timers.</li>
+<li><strong>+26.2% Tesla V100 Memory Bandwidth Out of the Box (<code>1,041.7 GB/s</code> / <code>8.33 TB/s</code> on 8× V100):</strong> Safely raises GV100 HBM2 clocks from the stock <code>877.5 MHz</code> cap to <strong><code>1107.0 MHz</code></strong> (<code>v100_hbm_ndiv=82</code>, V100S factory spec) with dynamic P0 boost (<code>1290 MHz</code> all-bin stable GPC / <code>1380 MHz</code> XBAR + 1 Hz thermal guard, <code>1425 MHz</code> configurable), live runtime-writable sysfs clocks (no module reload), per-partition lock verification, automatic rollback on error, and clean restore on unload — thanks to <strong><a href="https://github.com/arikamidotnet">arikamidotnet</a></strong> and <strong><a href="https://github.com/FBR-ROM/FBR-RAM-Downloader">FBR-ROM/FBR-RAM-Downloader</a></strong>.</li>
+<li><strong>Live Hardware Telemetry (<code>nvidia-smi</code> / NVML + Native Linux <code>/sys/class/hwmon</code>):</strong> Exposes per-GPU Linux <code>hwmon</code> sensors (<code>temp1_input</code>, <code>power1_average</code>, <code>in0_input</code>, <code>gpc_clock_mhz</code>, <code>mem_clock_mhz</code>, <code>gpu_util_pct</code>, <code>mem_util_pct</code> for <code>lm-sensors</code>, <code>btop</code>, <code>nvtop</code>, and Prometheus <code>node_exporter</code>) alongside NVML/RMAPI telemetry (PROM BIT VBIOS version <code>88.00.80.00.01</code>, hardware <code>NV_PPWR_PMU_IDLE_COUNT</code> GPU &amp; memory utilization counters <code>0x2080a097</code> / <code>0x20802087</code>, and PMGR I2C INA3221 power probe).</li>
+<li><strong>x86_64 &amp; ARM64 / SBC PCIe Support (<code>ARCH=arm64</code>):</strong> Builds for both <code>x86_64-unknown-none</code> and <code>aarch64-unknown-none</code> (<code>-C target-feature=-neon,-fp-armv8</code>) with explicit non-coherent DMA cache sync (<code>dma_sync_single_for_cpu</code>/<code>device</code>) for ARM64 PCIe boards (RK3588, Ampere Altra, Apple Silicon Linux).</li>
+<li><strong>Maxwell Through Blackwell &amp; Rubin in One Driver:</strong> Supports pre-GSP GPUs (Maxwell, Pascal, Volta) natively in Rust alongside Turing, Ampere, Hopper, Ada Lovelace, Blackwell (<code>620.70.06</code> GSP-RM default, <code>580</code> compat), and Rubin (<code>GR100</code>).</li>
+<li><strong>Built in <code>#![no_std]</code> Rust with Strict Kernel Hygiene:</strong> Pure <code>#![no_std]</code> Rust core statically linked into a minimal Linux C shim, passing a <code>10/10</code> kernel ABI audit (zero GOT relocations, zero SIMD/x87, zero <code>memcpy</code>/<code>memset</code>/<code>memmove</code>, zero unwind sections, every stack frame <code>&lt;= 1,024</code> bytes).</li>
+<li><strong>Verified on Real 8-GPU Hardware:</strong> Battle-tested side-by-side against stock NVIDIA <code>580.178.04</code> on <strong>8× physical Tesla V100-SXM2-32GB (256 GiB VRAM)</strong> — passing 77/77 CUDA Parity Suite checks, 8-GPU PyTorch/NCCL <code>AllReduce</code> (<code>59.71 GB/s</code> BusBW, <code>max_err = 0.0</code>), 8-GPU <code>8.33 TB/s</code> HBM2 STREAM Triad, multi-GPU FP16/FP32 GEMM &amp; <code>llama.cpp</code>, 25.781 Gbps NVLink 2.0, H.264/HEVC NVENC &amp; NVDEC, S3/S4 suspend/resume, and automatic Xid 31 fault recovery with clean module unload.</li>
+</ul>
+</blockquote>
+<ul>
+<li><strong>开箱即用兼容性：</strong> 可运行未经修改的 <code>libcuda.so</code>、<code>libnvidia-ml.so</code>、<code>nvidia-smi</code>、<code>libnvidia-encode.so</code>、<code>libnvcuvid.so</code>、PyTorch、cuDNN、NCCL 和 <code>llama.cpp</code> —— 此外，通过精确的 <code>CONFIG_MODVERSIONS</code> 桥接，还可运行未经修改的原版 <code>nvidia-uvm.ko</code> 与 <code>nvidia-modeset.ko</code> / <code>nvidia-drm.ko</code>。</li>
+<li><strong>解除人为软件限制：</strong> 移除 NVIDIA 闭源驱动中的产品分级与芯片组限制 —— 启用 <strong>PCIe 与动态 BAR1 P2P</strong>（<code>RMDynBar1P2PEnable=1</code> + <code>RMDisableFeatureDisablement=1</code>，含可选 PCIe P2P Atomics）、<strong>默认开启 Resizable BAR1</strong>、<strong>原生 Linux <code>dma-buf</code> + <code>P2PDMA</code> / GPUDirect RDMA</strong>、<strong>无限制 NVENC</strong> 会话 / 遥测、<strong>CMP 挖矿卡完整算力解锁</strong>（<code>CMP 100-210</code>、<code>170HX</code>、<code>90HX</code>、<code>70HX</code>、<code>50HX</code>、<code>40HX</code>、<code>30HX</code>）、<strong>Ada Lovelace SM Speed-Select 张量核心解锁</strong>（<code>unlock_ada_tensor=1</code>）、<strong>非特权硬件性能分析</strong>（<code>unpriv_profiling=1</code> 默认允许非 root 运行 <code>ncu</code>/<code>nsys</code>/CUPTI）、<strong>零重启动态 ECC 切换</strong>（<code>disable_ecc=1</code>），以及<strong>无需 CPUID 或 GRID 许可计时器的 vGPU / SR-IOV</strong>。</li>
+<li><strong>开箱即享 +26.2% Tesla V100 显存带宽（单卡 <code>1,041.7 GB/s</code> / 8 卡 <code>8.33 TB/s</code>）：</strong> 安全地将 GV100 HBM2 频率从出厂限制的 <code>877.5 MHz</code> 提升至 <strong><code>1107.0 MHz</code></strong>（<code>v100_hbm_ndiv=82</code>，符合 V100S 出厂规格），支持动态 P0 加速（全 bin 稳定 <code>1290 MHz</code> GPC / <code>1380 MHz</code> XBAR + 1 Hz 热力看门狗，可配置至 <code>1425 MHz</code>），运行时可写 sysfs 频率节点（无需重载模块）、分区锁验证、错误自动回滚、卸载时干净复位 —— 感谢 <strong><a href="https://github.com/arikamidotnet">arikamidotnet</a></strong> 与 <strong><a href="https://github.com/FBR-ROM/FBR-RAM-Downloader">FBR-ROM/FBR-RAM-Downloader</a></strong>。</li>
+<li><strong>实时硬件遥测（<code>nvidia-smi</code> / NVML + 原生 Linux <code>/sys/class/hwmon</code>）：</strong> 暴露逐 GPU Linux <code>hwmon</code> 传感器（<code>temp1_input</code>、<code>power1_average</code>、<code>in0_input</code>、<code>gpc_clock_mhz</code>、<code>mem_clock_mhz</code>、<code>gpu_util_pct</code>、<code>mem_util_pct</code>，供 <code>lm-sensors</code>、<code>btop</code>、<code>nvtop</code> 及 Prometheus <code>node_exporter</code> 使用），同时提供 NVML/RMAPI 遥测（PROM BIT VBIOS 版本 <code>88.00.80.00.01</code>、硬件 <code>NV_PPWR_PMU_IDLE_COUNT</code> GPU 与显存利用率计数器 <code>0x2080a097</code> / <code>0x20802087</code>、PMGR I2C INA3221 功耗探针）。</li>
+<li><strong>x86_64 与 ARM64 / SBC PCIe 支持（<code>ARCH=arm64</code>）：</strong> 同时面向 <code>x86_64-unknown-none</code> 与 <code>aarch64-unknown-none</code>（<code>-C target-feature=-neon,-fp-armv8</code>）构建，为 ARM64 PCIe 板卡（RK3588、Ampere Altra、Apple Silicon Linux）提供显式的非一致性 DMA 缓存同步（<code>dma_sync_single_for_cpu</code>/<code>device</code>）。</li>
+<li><strong>单驱动覆盖 Maxwell 至 Blackwell 与 Rubin：</strong> 原生支持预 GSP GPU（Maxwell、Pascal、Volta），并兼容 Turing、Ampere、Hopper、Ada Lovelace、Blackwell（<code>620.70.06</code> GSP-RM 默认、<code>580</code> 兼容）及 Rubin（<code>GR100</code>）。</li>
+<li><strong>采用 <code>#![no_std]</code> Rust 构建，严格遵循内核卫生规范：</strong> 纯 <code>#![no_std]</code> Rust 核心静态链接至极简 Linux C shim，通过 <code>10/10</code> 内核 ABI 审计（零 GOT 重定位、零 SIMD/x87、零 <code>memcpy</code>/<code>memset</code>/<code>memmove</code>、零展开段，每个栈帧 <code>&lt;= 1,024</code> 字节）。</li>
+<li><strong>真实 8 卡硬件验证：</strong> 在 <strong>8× 物理 Tesla V100-SXM2-32GB（256 GiB VRAM）</strong> 上与原版 NVIDIA <code>580.178.04</code> 并行对标测试 —— 通过 77/77 CUDA Parity Suite 检查、8 卡 PyTorch/NCCL <code>AllReduce</code>（<code>59.71 GB/s</code> BusBW，<code>max_err = 0.0</code>）、8 卡 <code>8.33 TB/s</code> HBM2 STREAM Triad、多卡 FP16/FP32 GEMM 与 <code>llama.cpp</code>、25.781 Gbps NVLink 2.0、H.264/HEVC NVENC 与 NVDEC、S3/S4 挂起恢复，以及自动 Xid 31 故障恢复并干净卸载模块。</li>
+</ul>
+<blockquote>
+<hr>
+</blockquote>
+<p>请提供需要翻译的英文原文。</p>
+<blockquote>
+<h2 id="performance-vs-proprietary-nvidia-58017804-tesla-v100-sxm2-32gb">Performance vs. Proprietary NVIDIA 580.178.04 (Tesla V100-SXM2-32GB)</h2>
+</blockquote>
+<h2 id="性能-vs-proprietary-nvidia-58017804-tesla-v100-sxm2-32gb">性能 vs. Proprietary NVIDIA 580.178.04 (Tesla V100-SXM2-32GB)</h2>
+<blockquote>
+<h3 id="single-gpu--2-gpu-nvlink-head-to-head-identical-vfio-vms-0000b2b3000">Single-GPU &amp; 2-GPU NVLink Head-to-Head (Identical VFIO VMs, 0000:b2/b3:00.0)</h3>
+</blockquote>
+<h3 id="单-gpu-与双-gpu-nvlink-正面对比相同的-vfio-vm0000b2b3000">单 GPU 与双 GPU NVLink 正面对比（相同的 VFIO VM，0000:b2/b3:00.0）</h3>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Benchmark</th>
+					<th>Proprietary <code>580.178.04</code></th>
+					<th><strong><code>nvdriver</code> (Default)</strong></th>
+					<th>Delta</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>PyTorch STREAM Triad</strong> (768 MiB)</td>
+					<td><code>821.85 GB/s</code></td>
+					<td><strong><code>1,041.72 GB/s</code></strong></td>
+					<td><strong>+26.8% (&gt;1 TB/s!)</strong></td>
+			</tr>
+			<tr>
+					<td><strong>HBM2 D2D Copy</strong> (512 MiB)</td>
+					<td><code>819.01 GB/s</code></td>
+					<td><strong><code>1,013.65 GB/s</code></strong></td>
+					<td><strong>+23.8%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>FP16 Tensor Core GEMM</strong> (8192³)</td>
+					<td><code>97.69 TFLOPS</code></td>
+					<td><strong><code>107.17 TFLOPS</code></strong></td>
+					<td><strong>+9.7%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>FP32 GEMM</strong> (8192³)</td>
+					<td><code>14.18 TFLOPS</code></td>
+					<td><strong><code>14.37 TFLOPS</code></strong></td>
+					<td><strong>+1.3%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>Memory-Bound LayerNorm + GELU</strong></td>
+					<td><code>2.612 ms</code></td>
+					<td><strong><code>2.126 ms</code></strong></td>
+					<td><strong>1.23× faster</strong></td>
+			</tr>
+			<tr>
+					<td><strong><code>llama.cpp</code> Prompt Eval (<code>pp512</code>)</strong></td>
+					<td><code>31,067 tok/s</code></td>
+					<td><strong><code>34,884 tok/s</code></strong></td>
+					<td><strong>+12.3%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>Transformer Layer Fwd + Bwd</strong></td>
+					<td><code>13.245 ms</code></td>
+					<td><strong><code>12.885 ms</code></strong></td>
+					<td><strong>+2.7% faster</strong></td>
+			</tr>
+			<tr>
+					<td><strong>CUDA Graph 50-op Replay</strong></td>
+					<td><code>76.17 µs</code></td>
+					<td><strong><code>80.20 µs</code></strong></td>
+					<td><strong>95.0% parity</strong></td>
+			</tr>
+			<tr>
+					<td><strong>PCIe Pinned H2D / D2H</strong> (256 MiB)</td>
+					<td><code>12.39 / 13.16 GB/s</code></td>
+					<td><strong><code>12.40 / 13.16 GB/s</code></strong></td>
+					<td><strong>100% parity</strong></td>
+			</tr>
+			<tr>
+					<td><strong>2-GPU NVLink 2.0 <code>NV2</code> Bidir / Unidir</strong></td>
+					<td><code>94.0 / 48.1 GB/s</code></td>
+					<td><strong><code>96.98 / 48.49 GB/s</code></strong></td>
+					<td><strong>+3.2% (25.781 Gbps)</strong></td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>基准测试</th>
+					<th>专有驱动 <code>580.178.04</code></th>
+					<th><strong><code>nvdriver</code>（默认）</strong></th>
+					<th>差异</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>PyTorch STREAM Triad</strong>（768 MiB）</td>
+					<td><code>821.85 GB/s</code></td>
+					<td><strong><code>1,041.72 GB/s</code></strong></td>
+					<td><strong>+26.8%（&gt;1 TB/s！）</strong></td>
+			</tr>
+			<tr>
+					<td><strong>HBM2 D2D Copy</strong>（512 MiB）</td>
+					<td><code>819.01 GB/s</code></td>
+					<td><strong><code>1,013.65 GB/s</code></strong></td>
+					<td><strong>+23.8%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>FP16 Tensor Core GEMM</strong>（8192³）</td>
+					<td><code>97.69 TFLOPS</code></td>
+					<td><strong><code>107.17 TFLOPS</code></strong></td>
+					<td><strong>+9.7%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>FP32 GEMM</strong>（8192³）</td>
+					<td><code>14.18 TFLOPS</code></td>
+					<td><strong><code>14.37 TFLOPS</code></strong></td>
+					<td><strong>+1.3%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>Memory-Bound LayerNorm + GELU</strong></td>
+					<td><code>2.612 ms</code></td>
+					<td><strong><code>2.126 ms</code></strong></td>
+					<td><strong>快 1.23×</strong></td>
+			</tr>
+			<tr>
+					<td><strong><code>llama.cpp</code> Prompt Eval（<code>pp512</code>）</strong></td>
+					<td><code>31,067 tok/s</code></td>
+					<td><strong><code>34,884 tok/s</code></strong></td>
+					<td><strong>+12.3%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>Transformer Layer Fwd + Bwd</strong></td>
+					<td><code>13.245 ms</code></td>
+					<td><strong><code>12.885 ms</code></strong></td>
+					<td><strong>快 2.7%</strong></td>
+			</tr>
+			<tr>
+					<td><strong>CUDA Graph 50-op Replay</strong></td>
+					<td><code>76.17 µs</code></td>
+					<td><strong><code>80.20 µs</code></strong></td>
+					<td><strong>95.0% 持平</strong></td>
+			</tr>
+			<tr>
+					<td><strong>PCIe Pinned H2D / D2H</strong>（256 MiB）</td>
+					<td><code>12.39 / 13.16 GB/s</code></td>
+					<td><strong><code>12.40 / 13.16 GB/s</code></strong></td>
+					<td><strong>100% 持平</strong></td>
+			</tr>
+			<tr>
+					<td><strong>2-GPU NVLink 2.0 <code>NV2</code> Bidir / Unidir</strong></td>
+					<td><code>94.0 / 48.1 GB/s</code></td>
+					<td><strong><code>96.98 / 48.49 GB/s</code></strong></td>
+					<td><strong>+3.2%（25.781 Gbps）</strong></td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<h3 id="bare-metal-8-tesla-v100-sxm2-32gb-geodd03-256-gib-vram">Bare-Metal 8× Tesla V100-SXM2-32GB (geodd03, 256 GiB VRAM)</h3>
+</blockquote>
+<h3 id="裸金属-8-tesla-v100-sxm2-32gb-geodd03-256-gib-vram">裸金属 8× Tesla V100-SXM2-32GB (geodd03, 256 GiB VRAM)</h3>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Workload</th>
+					<th>Measured on <code>nvidia_rs.ko</code></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>8× V100 HBM2 STREAM Triad (<code>1107 MHz</code>)</strong></td>
+					<td><strong><code>8,334.1 GB/s</code> (<code>8.33 TB/s</code>)</strong> aggregate (<code>1,041.3–1,041.9 GB/s</code> per GPU)</td>
+			</tr>
+			<tr>
+					<td><strong>8-GPU PyTorch/NCCL <code>AllReduce</code> (FP16 256 MiB)</strong></td>
+					<td><strong><code>59.71 GB/s</code> BusBW</strong> (<code>34.12 GB/s</code> AlgBW, <code>max_err = 0.0</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>8-GPU PyTorch DDP Transformer (92.4M, FP16 AMP)</strong></td>
+					<td><strong><code>497,072 tok/s</code></strong> (<code>970.8 samples/s</code>, <strong><code>275.4 TFLOPS</code></strong> eff., <code>0.0e+00</code> weight parity)</td>
+			</tr>
+			<tr>
+					<td><strong>8-GPU Simultaneous FP16 / FP32 GEMM (<code>8192³</code>)</strong></td>
+					<td><strong><code>776.14 TFLOPS</code> FP16 / <code>103.44 TFLOPS</code> FP32</strong> aggregate (<code>1290 MHz</code>, <code>97.00–97.03 TFLOPS</code>/GPU; <code>106.8 TFLOPS</code>/GPU @ <code>1425 MHz</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>8-GPU Layer-Split <code>llama.cpp</code> (<code>-sm layer</code>, 256 GiB)</strong></td>
+					<td><strong><code>30,169.8 tok/s</code> <code>pp512</code></strong>, <strong><code>492.28 tok/s</code> <code>tg128</code></strong> across all 8 GPUs</td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>工作量</th>
+					<th>在 <code>nvidia_rs.ko</code> 上测量</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>8× V100 HBM2 STREAM Triad (<code>1107 MHz</code>)</strong></td>
+					<td><strong><code>8,334.1 GB/s</code> (<code>8.33 TB/s</code>)</strong> 聚合 (<code>1,041.3–1,041.9 GB/s</code> per GPU)</td>
+			</tr>
+			<tr>
+					<td><strong>8-GPU PyTorch/NCCL <code>AllReduce</code> (FP16 256 MiB)</strong></td>
+					<td><strong><code>59.71 GB/s</code> 带宽</strong> (<code>34.12 GB/s</code> AlgBW, <code>max_err = 0.0</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>8-GPU PyTorch DDP Transformer (92.4M, FP16 AMP)</strong></td>
+					<td><strong><code>497,072 tok/s</code></strong> (<code>970.8 样本/秒</code>, <strong><code>275.4 TFLOPS</code></strong> eff., <code>0.0e+00</code> 权重平行)</td>
+			</tr>
+			<tr>
+					<td><strong>8-GPU Simultaneous FP16 / FP32 GEMM (<code>8192³</code>)</strong></td>
+					<td><strong><code>776.14 TFLOPS</code> FP16 / <code>103.44 TFLOPS</code> FP32</strong> 聚合 (<code>1290 MHz</code>, <code>97.00–97.03 TFLOPS</code>/GPU; <code>106.8 TFLOPS</code>/GPU @ <code>1425 MHz</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>8-GPU 层分割 <code>llama.cpp</code> (<code>-sm layer</code>, 256 GiB)</strong></td>
+					<td><strong><code>30,169.8 tok/s</code> <code>pp512</code></strong>, <strong><code>492.28 tok/s</code> <code>tg128</code></strong> 在所有 8 个 GPU 上</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>See <a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/PARITY_AND_UNLOCKS.md">docs/PARITY_AND_UNLOCKS.md</a> for the complete 3-way benchmark breakdown (including stock-clock <code>877.5 MHz</code> vs. unlocked <code>1107 MHz</code> HBM2).</p>
+</blockquote>
+<p>请参阅 <a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/PARITY_AND_UNLOCKS.md">docs/PARITY_AND_UNLOCKS.md</a> 以获取完整的 3-way 基准测试对比（包括默认时钟 <code>877.5 MHz</code> vs. unlocked <code>1107 MHz</code> 的 HBM2）。</p>
+<blockquote>
+<hr>
+</blockquote>
+<p>已就绪。请提供待翻译的英文原文。</p>
+<blockquote>
+<h2 id="supported-gpus-at-a-glance">Supported GPUs (At a Glance)</h2>
+</blockquote>
+<h2 id="支持的-gpu-一览">支持的 GPU 一览</h2>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Family</th>
+					<th>Representative GPUs</th>
+					<th>Status</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Volta (<code>GV100</code>)</strong></td>
+					<td>Tesla V100 PCIe / SXM2 16GB &amp; 32GB, Quadro GV100, Titan V, <strong>CMP 100-210</strong></td>
+					<td><strong>Live physical silicon verified (0-diff)</strong> on 8× V100-SXM2-32GB (with default <code>1107 MHz</code> HBM2 + dynamic P0 boost + 25.781 Gbps NVLink 2.0)</td>
+			</tr>
+			<tr>
+					<td><strong>Maxwell &amp; Pascal</strong></td>
+					<td>GTX 750–1080 Ti, Titan X, Tesla M40/M60/P4/P40/P100</td>
+					<td><strong>Native Rust HALs implemented &amp; Unicorn-verified offline</strong> <em>(awaiting physical silicon test)</em></td>
+			</tr>
+			<tr>
+					<td><strong>Turing, Ampere, Hopper, Ada, Blackwell, Rubin</strong></td>
+					<td>RTX 20/30/40/50 series, T4, A100, H100/H200, L40S, B100/B200/GB200, GR100, <strong>CMP 30HX–170HX</strong></td>
+					<td><strong>GSP-RM (<code>620.70.06</code> / <code>580</code>) + MMU V2/V3 HALs wired &amp; verified offline</strong> <em>(awaiting physical silicon test)</em></td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>系列</th>
+					<th>代表 GPU</th>
+					<th>状态</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Volta (<code>GV100</code>)</strong></td>
+					<td>Tesla V100 PCIe / SXM2 16GB &amp; 32GB, Quadro GV100, Titan V, <strong>CMP 100-210</strong></td>
+					<td>实体硅验证已通过 (0-diff) 在 8× V100-SXM2-32GB (默认 <code>1107 MHz</code> HBM2 + dynamic P0 boost + 25.781 Gbps NVLink 2.0)</td>
+			</tr>
+			<tr>
+					<td><strong>Maxwell &amp; Pascal</strong></td>
+					<td>GTX 750–1080 Ti, Titan X, Tesla M40/M60/P4/P40/P100</td>
+					<td>本地 Rust HALs 已实现 &amp; Unicorn 离线验证 <em>(等待实体硅测试)</em></td>
+			</tr>
+			<tr>
+					<td><strong>Turing, Ampere, Hopper, Ada, Blackwell, Rubin</strong></td>
+					<td>RTX 20/30/40/50 series, T4, A100, H100/H200, L40S, B100/B200/GB200, GR100, <strong>CMP 30HX–170HX</strong></td>
+					<td>GSP-RM (<code>620.70.06</code> / <code>580</code>) + MMU V2/V3 HALs 连线并离线验证 <em>(等待实体硅测试)</em></td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>For the full <strong>43-chip architecture matrix</strong>, <strong>verified workload parity table</strong>, and <strong>disassembly-backed table of unlocked NVIDIA restrictions</strong>, see <strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/PARITY_AND_UNLOCKS.md">docs/PARITY_AND_UNLOCKS.md</a></strong>.</p>
+</blockquote>
+<p>关于完整的 <strong>43-chip 架构矩阵</strong>、 <strong>经过验证的工作负载平行表</strong> 以及 <strong>反汇编支持的已解锁 NVIDIA 限制表</strong>，请参见 <strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/PARITY_AND_UNLOCKS.md">docs/PARITY_AND_UNLOCKS.md</a></strong>。</p>
+<blockquote>
+<hr>
+</blockquote>
+<p>（空响应保持仅输出翻译正文，且当前无英文原文可供翻译）</p>
+<blockquote>
+<h2 id="quick-start">Quick Start</h2>
+</blockquote>
+<h2 id="快速开始">快速开始</h2>
+<blockquote>
+<h3 id="prerequisites">Prerequisites</h3>
+</blockquote>
+<h3 id="先决条件">先决条件</h3>
+<blockquote>
+<ul>
+<li>Linux <code>x86_64</code> or <code>arm64</code> (<code>aarch64</code>) with kernel headers (<code>/lib/modules/$(uname -r)/build</code>)</li>
+<li>Rust toolchain with <code>x86_64-unknown-none</code> (or <code>aarch64-unknown-none</code> for ARM64/SBCs) target</li>
+<li>Existing NVIDIA userspace libraries (<code>libcuda.so</code>, <code>nvidia-smi</code>, etc.)</li>
+</ul>
+</blockquote>
+<ul>
+<li>Linux <code>x86_64</code> 或 <code>arm64</code> (<code>aarch64</code>) 的内核头文件 (<code>/lib/modules/$(uname -r)/build</code>)</li>
+<li>Rust 工具链，支持 <code>x86_64-unknown-none</code> （或 <code>aarch64-unknown-none</code> 用于 ARM64/SBCs）目标</li>
+<li>现有 NVIDIA 用户空间库 (<code>libcuda.so</code>, <code>nvidia-smi</code> 等)</li>
+</ul>
+<blockquote>
+<h3 id="build--validate">Build &amp; Validate</h3>
+</blockquote>
+<h1 id="构建并验证">构建并验证</h1>
+<pre tabindex="0"><code># Build nvidia_rs.ko and run the 30-step unit, oracle, QEMU guest &amp; kernel-hygiene gate
+sh tools/validate_all.sh
+
+&gt; # ARM64 / SBC PCIe build (RK3588, Ampere Altra, Apple Silicon Linux)
+&gt; ARCH=arm64 make modules
+
+# ARM64 / SBC PCIe 构建 (RK3588, Ampere Altra, Apple Silicon Linux)
+ARCH=arm64 make modules
+
+&gt; # Optional: x86_64 Unicorn binary oracles &amp; companion module bridges
+&gt; python3 tools/mock_gv100_diff.py
+&gt; make uvm-bridge &amp;&amp; python3 tools/check_uvm_symbol_conformance.py
+&gt; make modeset-bridge &amp;&amp; python3 tools/check_modeset_symbol_conformance.py
+&gt; ```
+
+# 可选：x86_64 Unicorn 二进制预测器 &amp; 伴随模块桥接
+</code></pre><p>python3 tools/mock_gv100_diff.py
+make uvm-bridge &amp;&amp; python3 tools/check_uvm_symbol_conformance.py
+make modeset-bridge &amp;&amp; python3 tools/check_modeset_symbol_conformance.py</p>
+<pre tabindex="0"><code>
+&gt; ### Install &amp; Useful Module Options
+
+### 安装与有用的模块选项
+
+&gt; Use `./install.sh` (supports Secure Boot MOK signing; on Volta `GV100` / Tesla V100 GPUs it also installs pinned [`volta-forever`](https://github.com/nbald/volta-forever) for CUDA 13 compatibility — pass `SKIP_VOLTA_FOREVER=1` to opt out) or configure `/etc/modprobe.d/nvidia_rs.conf`:
+
+使用 `./install.sh`（支持 Secure Boot MOK signing；在 Volta `GV100` / Tesla V100 GPUs 上，它也安装了已锁定的 [`volta-forever`](https://github.com/nbald/volta-forever) 以确保 CUDA 13 兼容性——如果需要跳过，请设置 `SKIP_VOLTA_FOREVER=1`）或配置 `/etc/modprobe.d/nvidia_rs.conf`：
+</code></pre><p>options nvidia_rs pci_target=* runtime_engines=1</p>
+<pre tabindex="0"><code>
+&gt; Key tunable parameters:
+
+关键可调参数：
+
+&gt; - `v100_hbm_ndiv=82` *(default, runtime-writable `0644`)* — GV100 / CMP 100-210 HBM2 clock divider (`82` = `1107 MHz` V100S spec / +26.2%, `80` = `1080 MHz` / +23%, `78` = `1053 MHz` / +20%, `0` = stock `877.5 MHz`).
+&gt; - `v100_p0_gpc_ndiv=190` *(default, runtime-writable `0644`, auto-capped to `172` / `1290 MHz` unless Level-3 HS voltage scaling succeeds)* — GV100 dynamic P0 boost GPC NAFLL divider; can be updated live via `/sys/module/nvidia_rs/parameters/v100_p0_gpc_ndiv` without reloading the module.
+&gt; - `v100_p0_volt_uv=0` *(default, experimental)* — Optional GV100 LOGIC rail voltage target in µV (hard-clamped to `[800_000, 1_050_000] µV` in `&lt;= 25 mV` steps; `0` keeps VBIOS boot voltage and caps GPC to `1290 MHz`).
+&gt; - `unlock_ada_tensor=0` *(opt-in)* — Pre-GSP Ada Lovelace (`AD10x` / RTX 40-series) SM Speed-Select FP32-accumulate Tensor Core unlock (`SS0 = 0x88888888`, `SS1 = 0x8`, PLM-guarded).
+&gt; - `dyn_bar1_p2p=1` *(default)* — Enables Dynamic BAR1 P2P (`RMDynBar1P2PEnable=1` + `RMDisableFeatureDisablement=1` + `RMForceP2PType=2`) in the GSP-RM registry alongside `EnableResizableBar=1`.
+&gt; - `unpriv_profiling=1` *(default)* — Allows non-root userspace CUPTI / `ncu` / `nsys` hardware performance counters (`RMRestrictProfilingToAdminUsers=0`).
+&gt; - `disable_ecc=0` *(opt-in)* — Zero-reboot dynamic ECC disable toggle across RMAPI, UVM, and GSP-RM without flashing InfoROM.
+&gt; - `live_pci_irq=1` *(default)* — Enables storm-guarded hardware MSI-X/PCI IRQ servicing across PFIFO, PGRAPH, PMU, THERM, and HUB/MMU (`live_pci_irq=0` to disable).
+&gt; - `enable_resizable_bar=1` *(default)* — Automatically expands BAR1 to the largest supported ReBAR aperture.
+&gt; - `force_p2p=0x11` *(default)* — Enables PCIe P2P Read+Write (`0x211` opts into PCIe P2P Atomics).
+&gt; - `gsp_abi=620` *(default)* — Selects GSP-RM `620.70.06` / `620.73.04` MCTP+NVDM framing for Turing–Blackwell–Rubin (`580` for `580.178.04` compat); independent of `driver_version=580.178.04` (which sets the userspace NVML/`libcuda` version string — pass e.g. `driver_version=620.73.04` on 620 userspace hosts).
+&gt; - `system_memory_pool_retain_mb=0` *(default)* — Trims cached system-memory pages on client close so `MemAvailable` stays accurate.
+
+- `v100_hbm_ndiv=82` *（默认，运行时可写 `0644`）* — GV100 / CMP 100-210 HBM2 时钟分频器（`82` = `1107 MHz` V100S 规格 / +26.2%，`80` = `1080 MHz` / +23%，`78` = `1053 MHz` / +20%，`0` = 原始 `877.5 MHz`）。
+- `v100_p0_gpc_ndiv=190` *（默认，运行时可写 `0644`，除非 Level-3 HS 电压缩放成功，否则自动限制为 `172` / `1290 MHz`）* — GV100 动态 P0 boost GPC NAFLL 分频器；可通过 `/sys/module/nvidia_rs/parameters/v100_p0_gpc_ndiv` 实时更新，无需重新加载模块。
+- `v100_p0_volt_uv=0` *（默认，实验性）* — 可选的 GV100 LOGIC 轨道电压目标，单位 µV（硬限制在 `[800_000, 1_050_000] µV`，步长为 `&lt;= 25 mV`；`0` 保持 VBIOS 启动电压并将 GPC 限制为 `1290 MHz`）。
+- `unlock_ada_tensor=0` *（需显式启用）* — 用于 GSP 之前的 Ada Lovelace（`AD10x` / RTX 40 系列）SM Speed-Select FP32 累加 Tensor Core 解锁（`SS0 = 0x88888888`，`SS1 = 0x8`，受 PLM 保护）。
+- `dyn_bar1_p2p=1` *（默认）* — 在 GSP-RM 注册表中启用 Dynamic BAR1 P2P（`RMDynBar1P2PEnable=1` + `RMDisableFeatureDisablement=1` + `RMForceP2PType=2`），同时设置 `EnableResizableBar=1`。
+- `unpriv_profiling=1` *（默认）* — 允许非 root 用户空间的 CUPTI / `ncu` / `nsys` 硬件性能计数器（`RMRestrictProfilingToAdminUsers=0`）。
+- `disable_ecc=0` *（需显式启用）* — 跨 RMAPI、UVM 和 GSP-RM 的零重启动态 ECC 禁用切换，无需刷写 InfoROM。
+- `live_pci_irq=1` *（默认）* — 为 PFIFO、PGRAPH、PMU、THERM 和 HUB/MMU 启用带风暴防护的硬件 MSI-X/PCI IRQ 服务（`live_pci_irq=0` 可禁用）。
+- `enable_resizable_bar=1` *（默认）* — 自动将 BAR1 扩展到支持的最大 ReBAR 窗口。
+- `force_p2p=0x11` *（默认）* — 启用 PCIe P2P Read+Write（`0x211` 可选择启用 PCIe P2P Atomics）。
+- `gsp_abi=620` *（默认）* — 为 Turing–Blackwell–Rubin 选择 GSP-RM `620.70.06` / `620.73.04` MCTP+NVDM 帧格式（`580` 用于 `580.178.04` 兼容）；与 `driver_version=580.178.04` 无关（后者设置用户空间 NVML/`libcuda` 版本字符串 —— 在 620 用户空间主机上传入例如 `driver_version=620.73.04`）。
+- `system_memory_pool_retain_mb=0` *（默认）* — 在客户端关闭时裁剪缓存的系统内存页面，使 `MemAvailable` 保持准确。
+
+&gt; ### Live /sys/class/hwmon Telemetry &amp; Runtime Clock Tuning
+
+### 实时 /sys/class/hwmon 遥测与运行时时钟调优
+
+&gt; Every GPU exposes a native Linux `hwmon` sensor node (`name = nvdriver`) readable by `lm-sensors`, `btop`, `nvtop`, and Prometheus `node_exporter`, and GV100 clocks can be adjusted live without reloading `nvidia_rs.ko`:
+
+每张 GPU 暴露了原生 Linux `hwmon` 传感器节点 (`name = nvdriver`)，可被 `lm-sensors`、`btop`、`nvtop` 以及 Prometheus `node_exporter` 读取，GV100 时钟可以实时调整，无需重新加载 `nvidia_rs.ko`：
+</code></pre><h1 id="read-live-per-gpu-sensors-directly-from-sysfs-no-libnvidia-mlso-required">Read live per-GPU sensors directly from sysfs (no libnvidia-ml.so required)</h1>
+<p>for h in /sys/class/hwmon/hwmon*; do
+[ &ldquo;$(cat &ldquo;$h/name&rdquo; 2&gt;/dev/null)&rdquo; = &ldquo;nvdriver&rdquo; ] &amp;&amp; <br>
+echo &ldquo;$h: $(( $(cat $h/temp1_input)/1000 ))C $(( $(cat $h/power1_average)/1000000 ))W gpc=$(cat $h/gpc_clock_mhz)MHz mem=$(cat $h/mem_clock_mhz)MHz util=$(cat $h/gpu_util_pct)%&rdquo;
+done</p>
+<blockquote>
+<h1 id="dynamically-tune-gv100-gpc-nafll-clock-live-takes-effect-within-1-s-no-reload">Dynamically tune GV100 GPC NAFLL clock live (takes effect within 1 s, no reload)</h1>
+<p>echo 160 | sudo tee /sys/module/nvidia_rs/parameters/v100_p0_gpc_ndiv   # 1200 MHz
+echo 172 | sudo tee /sys/module/nvidia_rs/parameters/v100_p0_gpc_ndiv   # 1290 MHz</p>
+<pre tabindex="0"><code></code></pre></blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># 实时动态调校 GV100 GPC NAFLL 时钟（1 s 内生效，无需重载）</span>
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="m">160</span> <span class="p">|</span> sudo tee /sys/module/nvidia_rs/parameters/v100_p0_gpc_ndiv   <span class="c1"># 1200 MHz</span>
+</span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="m">172</span> <span class="p">|</span> sudo tee /sys/module/nvidia_rs/parameters/v100_p0_gpc_ndiv   <span class="c1"># 1290 MHz</span>
+</span></span></code></pre></div><blockquote>
+<h3 id="safe-live-testing-in-a-disposable-vfio-vm">Safe Live Testing in a Disposable VFIO VM</h3>
+</blockquote>
+<h3 id="在一次性-vfio-vm-中进行安全实时测试">在一次性 VFIO VM 中进行安全实时测试</h3>
+<pre tabindex="0"><code># Single-GPU CUDA Parity Suite v19 on a VFIO-bound Tesla V100
+sudo python3 tools/vm/run_vfio_guest.py --bdf 0000:b3:00.0 --driver rust
+</code></pre><blockquote>
+<hr>
+</blockquote>
+<p>你没有提供需要翻译的英文原文，请把内容发给我。</p>
+<blockquote>
+<h2 id="58017804-subsystem-parity--kernel-module-suite">580.178.04 Subsystem Parity &amp; Kernel Module Suite</h2>
+</blockquote>
+<h2 id="58017804-子系统对称性与内核模块套件">580.178.04 子系统对称性与内核模块套件</h2>
+<blockquote>
+<p><code>nvdriver</code> ships <strong>4 standalone Linux kernel modules</strong> (<code>nvidia_rs.ko</code> with integrated UVM, <code>nvidia_rs_modeset.ko</code>, <code>nvidia_rs_drm.ko</code>, and <code>nvidia_rs_peermem.ko</code>) with <strong>100% Linux UVM ioctl parity (<code>73/73</code>)</strong>, <strong>2,096/2,096 RM controls dispatched</strong>, and <strong>899 passing Rust unit/oracle tests</strong>:</p>
+</blockquote>
+<p><code> </code>nvdriver<code>提供 **4 独立的 Linux kernel modules** (</code>nvidia_rs.ko<code>其中集成 UVM,</code>nvidia_rs_modeset.ko<code>, </code>nvidia_rs_drm.ko<code>, 和 </code>nvidia_rs_peermem.ko<code> ) 与 **100% Linux UVM ioctl parity (</code>73/73`)**， <strong>2,096/2,096 RM controls 已分发</strong>，<strong>899 通过 Rust unit/oracle tests</strong>:</p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Domain</th>
+					<th>Ported Subsystems (<code>src/nvidia/src/</code> &amp; <code>kernel-open/</code>)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Compute, Scheduling &amp; Sync</strong></td>
+					<td><code>CILP</code> / <code>GFXP</code> preemption (<code>cilp_preempt.rs</code>), Persisting L2 <code>EVICT_LAST</code> (<code>l2_cache.rs</code>), Explicit Sync <code>dma_fence</code> timelines <code>0x00da</code> (<code>sync_timeline.rs</code>), NVIDIA MPS (<code>UVM_REGISTER_MPS_*</code>), Async CE VRAM/ECC Scrubber (<code>mem_scrub.rs</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>Memory, UVM &amp; P2P</strong></td>
+					<td>100% Linux UVM ioctls (<code>73/73</code>), Linux HMM / SVA-ATS (<code>uvm/hmm.rs</code>), Thrashing/Prefetch heuristics (<code>uvm/perf_heuristics.rs</code>), Access Counter Notify Buffer <code>0xc365</code>, Native <code>dma-buf</code> P2PDMA (<code>NV_ESC_EXPORT_TO_DMABUF_FD</code>), <code>nvidia_rs_peermem.ko</code></td>
+			</tr>
+			<tr>
+					<td><strong>Telemetry, Debug &amp; Reliability</strong></td>
+					<td>HWPM (<code>0x90cc</code>/<code>0xb0cc</code>/<code>0xb1cc</code>/<code>0xb2cc</code>) &amp; <code>cuda-gdb</code> (<code>0x83de</code>/<code>0x83df</code>) + 13 <code>UVM_TOOLS_*</code> ioctls, SPI/PROM InfoROM (<code>inforom_spi.rs</code>), ECC Poison Xid 94/95 containment (<code>ecc_poison.rs</code>), RC Watchdog (<code>rc_watchdog.rs</code>), FECS Ctxsw Timeout Dump (<code>ctxsw_dump.rs</code>), GSP CrashCat decoder (<code>crashcat.rs</code>), stock <code>NVRM: Xid</code> logs, full <code>/proc/driver/nvidia/</code> tree</td>
+			</tr>
+			<tr>
+					<td><strong>Power, Thermals &amp; Interconnect</strong></td>
+					<td>Full PMU task stack <code>VFE→THERM→VOLT→CLK→PMGR→PERF</code> (<code>pmu_task_stack.rs</code>), LPWR <code>GR-PG</code>/<code>MSCG</code>/<code>ELPG</code> (<code>lpwr_pg.rs</code>), RTD3 &amp; S3 VRAM preservation (<code>rtd3_pm.rs</code>), Fan 2.0/3.0 PWM (<code>fan_cooler.rs</code>), PCIe Gen1–5 &amp; ASPM (<code>pcie_bif.rs</code>), NVLink 2.0 telemetry (<code>nvlink_telemetry.rs</code>), NVLink-C2C (<code>nvlink_c2c.rs</code>), NVSwitch/NVLS Multicast <code>0x00fd</code> (<code>nvls_multicast.rs</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>Display, Media &amp; Datacenter</strong></td>
+					<td><code>nvidia_rs_drm.ko</code> (GEM/PRIME/KMS <code>/dev/dri/renderD*</code>), <code>nvidia_rs_modeset.ko</code> (<code>/dev/nvidia-rs-modeset</code>), EDID/vblank (<code>display_kms.rs</code>), DP AUX/DPCD (<code>dp_aux.rs</code>), VRR/G-Sync (<code>vrr_gsync.rs</code>), HDCP 1.x/2.2 (<code>hdcp.rs</code>), ACPI NBCI mux (<code>acpi_nbci.rs</code>), Video Falcons <code>NVDEC</code>/<code>NVENC</code>/<code>SEC2</code> (<code>video_falcon.rs</code>), <code>OFA</code>/<code>NVJPG</code> (<code>ofa_nvjpg.rs</code>), MIG <code>0xc637</code>/<code>0xc638</code> &amp; IMEX (<code>mig_fabric.rs</code>), SR-IOV/vGPU <code>0xa080</code>–<code>0xa084</code> (<code>sriov_vgpu.rs</code>), Live GSP-RM queue/LIBOS/CC (<code>gsp_live.rs</code>)</td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>领域</th>
+					<th>移植的子系统 (<code>src/nvidia/src/</code> &amp; <code>kernel-open/</code>)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>计算、调度与同步</strong></td>
+					<td><code>CILP</code> / <code>GFXP</code> 抢占 (<code>cilp_preempt.rs</code>), 持久化 L2 <code>EVICT_LAST</code> (<code>l2_cache.rs</code>), 显式同步 <code>dma_fence</code> 时间线 <code>0x00da</code> (<code>sync_timeline.rs</code>), NVIDIA MPS (<code>UVM_REGISTER_MPS_*</code>), 异步 CE VRAM/ECC 清除器 (<code>mem_scrub.rs</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>内存、UVM 与 P2P</strong></td>
+					<td>100% Linux UVM ioctls (<code>73/73</code>), Linux HMM / SVA-ATS (<code>uvm/hmm.rs</code>), 抖动/预取启发式 (<code>uvm/perf_heuristics.rs</code>), 访问计数器通知缓冲区 <code>0xc365</code>, 原生 <code>dma-buf</code> P2PDMA (<code>NV_ESC_EXPORT_TO_DMABUF_FD</code>), <code>nvidia_rs_peermem.ko</code></td>
+			</tr>
+			<tr>
+					<td><strong>遥测、调试与可靠性</strong></td>
+					<td>HWPM (<code>0x90cc</code>/<code>0xb0cc</code>/<code>0xb1cc</code>/<code>0xb2cc</code>) &amp; <code>cuda-gdb</code> (<code>0x83de</code>/<code>0x83df</code>) + 13 <code>UVM_TOOLS_*</code> ioctls, SPI/PROM InfoROM (<code>inforom_spi.rs</code>), ECC 毒性 Xid 94/95 限制 (<code>ecc_poison.rs</code>), RC 看门狗 (<code>rc_watchdog.rs</code>), FECS Ctxsw 超时转储 (<code>ctxsw_dump.rs</code>), GSP CrashCat 解码器 (<code>crashcat.rs</code>), 原生 <code>NVRM: Xid</code> 日志, 完整 <code>/proc/driver/nvidia/</code> 树</td>
+			</tr>
+			<tr>
+					<td><strong>电源、热管理与互连</strong></td>
+					<td>完整 PMU 任务栈 <code>VFE→THERM→VOLT→CLK→PMGR→PERF</code> (<code>pmu_task_stack.rs</code>), LPWR <code>GR-PG</code>/<code>MSCG</code>/<code>ELPG</code> (<code>lpwr_pg.rs</code>), RTD3 &amp; S3 VRAM 保留 (<code>rtd3_pm.rs</code>), 风扇 2.0/3.0 PWM (<code>fan_cooler.rs</code>), PCIe Gen1–5 &amp; ASPM (<code>pcie_bif.rs</code>), NVLink 2.0 遥测 (<code>nvlink_telemetry.rs</code>), NVLink-C2C (<code>nvlink_c2c.rs</code>), NVSwitch/NVLS 组播 <code>0x00fd</code> (<code>nvls_multicast.rs</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>显示、媒体与数据中心</strong></td>
+					<td><code>nvidia_rs_drm.ko</code> (GEM/PRIME/KMS <code>/dev/dri/renderD*</code>), <code>nvidia_rs_modeset.ko</code> (<code>/dev/nvidia-rs-modeset</code>), EDID/vblank (<code>display_kms.rs</code>), DP AUX/DPCD (<code>dp_aux.rs</code>), VRR/G-Sync (<code>vrr_gsync.rs</code>), HDCP 1.x/2.2 (<code>hdcp.rs</code>), ACPI NBCI 复用器 (<code>acpi_nbci.rs</code>), 视频 Falcons <code>NVDEC</code>/<code>NVENC</code>/<code>SEC2</code> (<code>video_falcon.rs</code>), <code>OFA</code>/<code>NVJPG</code> (<code>ofa_nvjpg.rs</code>), MIG <code>0xc637</code>/<code>0xc638</code> &amp; IMEX (<code>mig_fabric.rs</code>), SR-IOV/vGPU <code>0xa080</code>–<code>0xa084</code> (<code>sriov_vgpu.rs</code>), 实时 GSP-RM 队列/LIBOS/CC (<code>gsp_live.rs</code>)</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<hr>
+</blockquote>
+<p>请提供需要翻译的英文技术文档内容。</p>
+<blockquote>
+<h2 id="documentation--deep-dives">Documentation &amp; Deep Dives</h2>
+</blockquote>
+<h2 id="文档与深度解析">文档与深度解析</h2>
+<blockquote>
+<ul>
+<li><strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/PARITY_AND_UNLOCKS.md">docs/PARITY_AND_UNLOCKS.md</a></strong> — Full 43-GPU architecture matrix, verified workload &amp; digest parity table, and complete NVIDIA artificial-restrictions unlock reference.</li>
+<li><strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/blog-nvidia-artificial-restrictions.md">docs/blog-nvidia-artificial-restrictions.md</a></strong> — Deep-dive write-up on the software locks discovered in NVIDIA&rsquo;s closed driver.</li>
+<li><strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/reports/nvidia-580-artificial-restrictions-rea.md">reports/nvidia-580-artificial-restrictions-rea.md</a></strong> — Full reverse-engineering notes, disassembly, <code>.rodata</code> tables, and struct offsets.</li>
+<li><strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/HANDOFF.md">HANDOFF.md</a></strong> — Detailed engineering log and verified artifact digests.</li>
+</ul>
+</blockquote>
+<ul>
+<li><strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/PARITY_AND_UNLOCKS.md">docs/PARITY_AND_UNLOCKS.md</a></strong> — 完整 43 GPU 架构矩阵，经过验证的工作负载与摘要校验对照表，以及完整的 NVIDIA 人为限制解锁参考。</li>
+<li><strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/docs/blog-nvidia-artificial-restrictions.md">docs/blog-nvidia-artificial-restrictions.md</a></strong> — 对 NVIDIA 闭源驱动程序中发现的软件锁的深度分析文章。</li>
+<li><strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/reports/nvidia-580-artificial-restrictions-rea.md">reports/nvidia-580-artificial-restrictions-rea.md</a></strong> — 完整的逆向工程笔记、反汇编、<code>.rodata</code> 表格和结构体偏移量。</li>
+<li><strong><a href="https://github.com/QuixiAI/nvdriver/blob/master/HANDOFF.md">HANDOFF.md</a></strong> — 详细的工程日志和经过验证的工件摘要。</li>
+</ul>
+<blockquote>
+<hr>
+</blockquote>
+<p>请提供需要翻译的英文原文。</p>
+<blockquote>
+<h2 id="repository-layout">Repository Layout</h2>
+</blockquote>
+<h2 id="仓库结构">仓库结构</h2>
+<pre tabindex="0"><code>.
+├── src/nvidia/
+│   ├── abi/                  # Stable C/Rust ABI definitions (nv_rs_abi)
+│   ├── src/                  # Core #![no_std] Rust driver (nv_rs_core): gpu, mmu, fifo, rmapi, uvm
+│   └── kernel/               # Linux kernel FFI &amp; live GV100/GSP bring-up (nv_rs_kernel)
+├── kernel-open/
+│   ├── nvidia/               # Minimal Linux PCI/chardev/DMA/hwmon/dmabuf C shim -&gt; nvidia_rs.ko
+│   ├── nvidia-modeset/       # Standalone /dev/nvidia-rs-modeset module -&gt; nvidia_rs_modeset.ko
+│   ├── nvidia-drm/           # Standalone Linux DRM GEM/PRIME/KMS module -&gt; nvidia_rs_drm.ko
+│   ├── nvidia-peermem/       # Standalone GPUDirect RDMA peermem bridge -&gt; nvidia_rs_peermem.ko
+│   ├── uvm_bridge/           # 76-symbol CONFIG_MODVERSIONS bridge -&gt; nvidia_rs_uvm_bridge.ko
+│   └── modeset_bridge/       # nvidia_get_rm_ops bridge -&gt; nvidia_rs_modeset_bridge.ko
+├── docs/                     # Parity/unlock tables &amp; technical write-ups
+├── tools/                    # Validation gate, Unicorn binary oracles, VFIO VM harness &amp; parity suites
+├── dkms.conf                 # DKMS packaging for automatic rebuilds across kernel upgrades
+└── install.sh                # Installer with Secure Boot MOK signing support
+</code></pre><blockquote>
+<hr>
+</blockquote>
+<p>（无内容可翻译，已按规则仅输出本应有的正文部分，实为空）</p>
+<blockquote>
+<h2 id="known-limitations--roadmap">Known Limitations &amp; Roadmap</h2>
+</blockquote>
+<h2 id="已知限制与路线图">已知限制与路线图</h2>
+<blockquote>
+<ul>
+<li><strong>GV100 Dynamic V/F Above 1290 MHz:</strong> Raising <code>NV_THERM_VID0_PWM_1</code> (<code>0x20344</code>, Priv Level 3) above VBIOS boot voltage (<code>~0.72 V</code>) for <code>1425–1530 MHz</code> across all silicon bins requires full PMU <code>VFE</code> + <code>THERM</code> + <code>CLK</code> + <code>VOLT</code> prerequisite bring-up. Until complete, <code>nvidia_rs.ko</code> safely caps GPC to <code>1290 MHz</code> by default whenever voltage scaling is inactive.</li>
+<li><strong>Non-Volta &amp; Display-Attached Silicon:</strong> Maxwell, Pascal, and Turing–Blackwell–Rubin GSP-RM/Display HALs are implemented and verified offline (<code>119/119</code> <code>mock_gv100_diff.py</code> + <code>19/19</code> <code>oracle_gsp_620.py</code>), but have not yet been validated on physical non-Volta or display-attached GPUs.</li>
+<li><strong>Discrete PCIe GPUs Only (x86_64 &amp; ARM64):</strong> Tegra integrated SoCs (Jetson Orin / Thor) are not supported.</li>
+</ul>
+</blockquote>
+<ul>
+<li><strong>1290 MHz 以上动态 V/F：</strong> 对于所有硅片分档，在 <code>1425–1530 MHz</code> 下将 <code>NV_THERM_VID0_PWM_1</code>（<code>0x20344</code>，Priv Level 3）提升至 VBIOS 启动电压（<code>~0.72 V</code>）以上，需要完成完整的 PMU <code>VFE</code> + <code>THERM</code> + <code>CLK</code> + <code>VOLT</code> 前置 bring-up。在完成之前，只要电压调节未激活，<code>nvidia_rs.ko</code> 默认会将 GPC 安全限制在 <code>1290 MHz</code>。</li>
+<li><strong>非 Volta 与连接显示器的芯片：</strong> Maxwell、Pascal 以及 Turing–Blackwell–Rubin 的 GSP-RM/Display HAL 已实现并完成离线验证（<code>119/119</code> <code>mock_gv100_diff.py</code> + <code>19/19</code> <code>oracle_gsp_620.py</code>），但尚未在物理非 Volta 或连接显示器的 GPU 上验证。</li>
+<li><strong>仅限独立 PCIe GPU（x86_64 与 ARM64）：</strong> 不支持 Tegra 集成 SoC（Jetson Orin / Thor）。</li>
+</ul>
+<blockquote>
+<hr>
+</blockquote>
+<p>（未提供需要翻译的英文原文，请补充）</p>
+<blockquote>
+<h2 id="credits--acknowledgments">Credits &amp; Acknowledgments</h2>
+</blockquote>
+<h2 id="贡献与致谢">贡献与致谢</h2>
+<blockquote>
+<ul>
+<li><strong><a href="https://github.com/arikamidotnet">arikamidotnet</a></strong> &amp; <strong><a href="https://github.com/FBR-ROM/FBR-RAM-Downloader">FBR-ROM/FBR-RAM-Downloader</a></strong> (MIT): Live GV100 / Tesla V100 HBM2 memory-clock unlock (<code>0x98BC98</code> multicast HBMPLL coefficient programming, <code>PMC_BOOT_0</code> canary, PRI-ring write-only safety window, 16-partition lock + readback verification, and 36-bit hardware DRAM cycle-counter metering), along with the upstream research it credits (<code>cmpunlocker</code>, <code>170tune</code>, <code>CMP100-210</code>).</li>
+<li><strong><a href="https://github.com/Zagitta/gpu-unlock">Zagitta/gpu-unlock</a></strong> &amp; <strong><a href="https://github.com/JustAResearcher/gpu-unlock-ada">JustAResearcher/gpu-unlock-ada</a></strong>: Ada Lovelace (<code>AD10x</code>) pre-GSP SM Speed-Select (<code>SS0</code>/<code>SS1</code>) FP32-accumulate Tensor Core unlock research.</li>
+<li><strong><a href="https://github.com/Cinderella-Man/geforce-dynbar1-p2p">Cinderella-Man/geforce-dynbar1-p2p</a></strong> &amp; <strong><a href="https://github.com/tinygrad/open-gpu-kernel-modules">tinygrad/open-gpu-kernel-modules</a></strong>: Consumer GeForce Dynamic BAR1 P2P (<code>RMDynBar1P2PEnable</code>) &amp; P2P unlock research.</li>
+<li><strong><a href="https://github.com/us4us/nvidia-open-gpu-kernel-modules">us4us/nvidia-open-gpu-kernel-modules</a></strong> &amp; <strong><a href="https://github.com/scottjg/nvidia-armsbc">scottjg/nvidia-armsbc</a></strong>: Mainline Linux <code>dma-buf</code> / P2PDMA export and non-coherent ARM64 SBC PCIe support inspiration.</li>
+</ul>
+</blockquote>
+<ul>
+<li>
+<p><strong><a href="https://github.com/arikamidotnet">arikamidotnet</a></strong> &amp; <strong><a href="https://github.com/FBR-ROM/FBR-RAM-Downloader">FBR-ROM/FBR-RAM-Downloader</a></strong> (MIT): Live GV100 / Tesla V100 HBM2 memory-clock 解锁 (<code>0x98BC98</code> 多播 HBMPLL 系数编程, <code>PMC_BOOT_0</code> canary, PRI-ring 只写安全窗口, 16 分区锁 + 读取验证, and 36 位硬件 DRAM 循环计数器计数), 此外还包括它引用的上游研究 (<code>cmpunlocker</code>, <code>170tune</code>, <code>CMP100-210</code>)。</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/Zagitta/gpu-unlock">Zagitta/gpu-unlock</a></strong> &amp; <strong><a href="https://github.com/JustAResearcher/gpu-unlock-ada">JustAResearcher/gpu-unlock-ada</a></strong>: Ada Lovelace (<code>AD10x</code>) pre-GSP SM Speed-Select (<code>SS0</code>/<code>SS1</code>) FP32-accumulate Tensor Core 解锁研究。</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/Cinderella-Man/geforce-dynbar1-p2p">Cinderella-Man/geforce-dynbar1-p2p</a></strong> &amp; <strong><a href="https://github.com/tinygrad/open-gpu-kernel-modules">tinygrad/open-gpu-kernel-modules</a></strong>: Consumer GeForce Dynamic BAR1 P2P (<code>RMDynBar1P2PEnable</code>) 与 P2P 解锁研究。</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/us4us/nvidia-open-gpu-kernel-modules">us4us/nvidia-open-gpu-kernel-modules</a></strong> &amp; <strong><a href="https://github.com/scottjg/nvidia-armsbc">scottjg/nvidia-armsbc</a></strong>: 主线 Linux <code>dma-buf</code> / P2PDMA 导出以及非同步 ARM64 SBC PCIe 支持的灵感。</p>
+</li>
+</ul>
+<blockquote>
+<hr>
+</blockquote>
+<p>（无内容可翻译）</p>
+<blockquote>
+<p>[</p>
+</blockquote>
+<p>您提供的消息似乎不完整，只包含一个左方括号 <code>[</code>，没有可翻译的正文内容。请提供完整的英文原文，我会直接为您翻译。</p>
+<p><img alt="Star History Chart" loading="lazy" src="https://camo.githubusercontent.com/f69673e0de898060fd2c4cf2e4ba62b2aeccf038ac02c2a1719b9c9dcb13db8f/68747470733a2f2f6170692e737461722d686973746f72792e636f6d2f7376673f7265706f733d517569786941492f6e7664726976657226747970653d44617465"></p>
+<blockquote>
+<p>](<a href="https://www.star-history.com/#QuixiAI/nvdriver&amp;Date">https://www.star-history.com/#QuixiAI/nvdriver&Date</a>)</p>
+</blockquote>
+<p>](<a href="https://www.star-history.com/#QuixiAI/nvdriver&amp;Date">https://www.star-history.com/#QuixiAI/nvdriver&Date</a>)</p>
+]]></content:encoded></item><item><title>Google Antigravity ACP 使用“custom-agent”时每 token 消耗 4 倍配额</title><link>https://BradleyZhang.github.io/DualHN/2026-11-30/02-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token/</link><pubDate>Mon, 30 Nov 2026 10:49:13 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-11-30/02-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token/</guid><description>&lt;blockquote&gt;
 &lt;h3 id="antigravity-cli-version"&gt;Antigravity CLI Version&lt;/h3&gt;
 &lt;/blockquote&gt;
 &lt;h3 id="antigravity-cli-版本"&gt;Antigravity CLI 版本&lt;/h3&gt;
@@ -1916,9 +2625,9 @@ That leads us to…</li>
 </blockquote>
 <p>把传统深度学习模型想作一个巨大的“传话”游戏：数据依次通过层层，每一层都会略微改变信息。如果网络有数十层或上百层，原始学习信号在到达所有层时可能会严重退化或丢失，这在人工智能领域 <a href="https://en.wikipedia.org/wiki/Vanishing_gradient_problem">vanishing gradient problem</a> （在人工智能领域） in AI。</p>
 <blockquote>
-<p>To overcome this challenge and enable the training of networks with dozens or hundreds of layers, <a href="https://en.wikipedia.org/wiki/Transformer_(deep_learning)">transformers</a> rely heavily on <a href="https://arxiv.org/abs/1512.03385">residual connections</a>, also known as “skip” connections, which act like an information highway or a shortcut. Instead of forcing the data to pass exclusively through the complicated layer, a duplicate copy of the original input skips right past this layer and is added directly to its output. This ensures that the model always has the original raw data to refer back to.</p>
+<p>To overcome this challenge and enable the training of networks with dozens or hundreds of layers, <a href="https://en.wikipedia.org/wiki/Transformer_%5C%28deep_learning%5C%29">transformers</a> rely heavily on <a href="https://arxiv.org/abs/1512.03385">residual connections</a>, also known as “skip” connections, which act like an information highway or a shortcut. Instead of forcing the data to pass exclusively through the complicated layer, a duplicate copy of the original input skips right past this layer and is added directly to its output. This ensures that the model always has the original raw data to refer back to.</p>
 </blockquote>
-<p>为了克服这一挑战，并能够训练拥有数十或数百层网络的模型，<a href="https://en.wikipedia.org/wiki/Transformer_(deep_learning)">transformers</a> 严重依赖<a href="https://arxiv.org/abs/1512.03385">residual connections</a>，也被称为“skip”连接，其作用类似于信息高速公路或快捷方式。并非强迫数据必须仅通过这一层复杂的网络结构，而是原始输入的重复副本会跳过这一层，并直接将其添加到该层的输出中。这确保了模型始终可以回退至原始数据。</p>
+<p>为了克服这一挑战，并能够训练拥有数十或数百层网络的模型，<a href="https://en.wikipedia.org/wiki/Transformer_%5C%28deep_learning%5C%29">transformers</a> 严重依赖<a href="https://arxiv.org/abs/1512.03385">residual connections</a>，也被称为“skip”连接，其作用类似于信息高速公路或快捷方式。并非强迫数据必须仅通过这一层复杂的网络结构，而是原始输入的重复副本会跳过这一层，并直接将其添加到该层的输出中。这确保了模型始终可以回退至原始数据。</p>
 <blockquote>
 <p>The standard residual connection implements a simple operation: <a href="https://en.wikipedia.org/wiki/Pointwise">point-wise summation</a> of a layer&rsquo;s output with its input. While computationally efficient, this simple process has a key limitation: it treats all prior representations with equal weight, leading to information dilution in deep networks. As features propagate through many layers, specific, high-resolution details from earlier layers can be averaged out or distorted, making it difficult for the network to selectively retrieve them. This forces the network to recompute them, reducing learning efficiency.</p>
 </blockquote>
@@ -2230,9 +2939,9 @@ That leads us to…</li>
 </blockquote>
 <p>检查近期账单，找出你不认识的扣款项目，尤其是借记卡上的交易。立即致电银行或发卡机构，报告欺诈行为，并申请更换新的卡号。在显示该笔扣款的账单出具后 60 天内，补交一份书面争议申请。</p>
 <blockquote>
-<p>Our understanding of US federal law is that your liability for unauthorized credit card charges is capped at $50, and is generally zero if only your card number was stolen, as in a skimming attack like this one. Debit cards have weaker protections that depend on how quickly you report, so act fast. For more information, see “<a href="#resources">Additional resources</a>” below.</p>
+<p>Our understanding of US federal law is that your liability for unauthorized credit card charges is capped at $50, and is generally zero if only your card number was stolen, as in a skimming attack like this one. Debit cards have weaker protections that depend on how quickly you report, so act fast. For more information, see “<a href="/DualHN/2026-11-28/05-credit-card-skimming-scripts-using-webrtc-found-on-popular-shopping-sites/#resources">Additional resources</a>” below.</p>
 </blockquote>
-<p>我们的对美国联邦法律的理解是，您因未经授权的信用卡交易可能承担的责任最高为 50 美元，如果只是像这次这样的 skimming 攻击那样，只有您的卡号被盗，那么通常责任为零。借记卡的保护措施较弱，具体取决于您报告的速度，因此请迅速行动。更多信息，请参阅下文中的 “<a href="#resources">附加资源</a>”。</p>
+<p>我们的对美国联邦法律的理解是，您因未经授权的信用卡交易可能承担的责任最高为 50 美元，如果只是像这次这样的 skimming 攻击那样，只有您的卡号被盗，那么通常责任为零。借记卡的保护措施较弱，具体取决于您报告的速度，因此请迅速行动。更多信息，请参阅下文中的 “<a href="/DualHN/2026-11-28/05-credit-card-skimming-scripts-using-webrtc-found-on-popular-shopping-sites/#resources">附加资源</a>”。</p>
 <blockquote>
 <h2 id="what-site-owners-should-immediately-do">What site owners should immediately do</h2>
 </blockquote>
@@ -4313,9 +5022,9 @@ BibTeX:  (with trailing space preserved as per original content and structure ru
 </blockquote>
 <h3 id="资源">资源</h3>
 <blockquote>
-<p><a href="#readme-ov-file">Readme</a></p>
+<p><a href="/DualHN/2026-11-25/04-gpui-is-getting-its-own-repository/#readme-ov-file">Readme</a></p>
 </blockquote>
-<p><a href="#readme-ov-file">自述文件</a></p>
+<p><a href="/DualHN/2026-11-25/04-gpui-is-getting-its-own-repository/#readme-ov-file">自述文件</a></p>
 <blockquote>
 <p><a href="https://github.com/zed-industries/gpui/activity">Activity</a></p>
 </blockquote>
@@ -4349,27 +5058,27 @@ BibTeX:  (with trailing space preserved as per original content and structure ru
 </blockquote>
 <p><a href="https://github.com/zed-industries/gpui/forks"><strong>18</strong></a> 个分叉</p>
 <blockquote>
-<p><a href="https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fzed-industries%2Fgpui&amp;report=zed-industries+%28user%29">Report repository</a></p>
+<p><a href="https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fzed-industries%2Fgpui&amp;report=zed-industries&#43;%28user%29">Report repository</a></p>
 </blockquote>
-<p><a href="https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fzed-industries%2Fgpui&amp;report=zed-industries+%28user%29">仓库报告</a></p>
+<p><a href="https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fzed-industries%2Fgpui&amp;report=zed-industries&#43;%28user%29">仓库报告</a></p>
 ]]></content:encoded></item><item><title>2035提前到来</title><link>https://BradleyZhang.github.io/DualHN/2026-11-25/03-2035-came-early/</link><pubDate>Wed, 25 Nov 2026 12:19:24 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-11-25/03-2035-came-early/</guid><description>&lt;blockquote&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt; &lt;a href="https://trynix.dev/"&gt;trynix.dev&lt;/a&gt; boots GUI programs now. Try &lt;a href="https://trynix.dev/?pkg=aisleriot&amp;amp;engine=unkernel&amp;amp;run=sol+%26&amp;amp;boot=1"&gt;solitaire&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=mesa-demos&amp;amp;engine=unkernel&amp;amp;run=es2gears_wayland+%26&amp;amp;boot=1"&gt;GL gears&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=xeyes&amp;amp;engine=unkernel&amp;amp;run=xeyes+%26&amp;amp;boot=1"&gt;xeyes&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=espeak-ng&amp;amp;engine=unkernel&amp;amp;run=espeak-ng+%27Hello+from+the+Nix+multiverse%27&amp;amp;boot=1"&gt;a voice&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=curl&amp;amp;engine=unkernel&amp;amp;run=curl+-s+wttr.in%2FSan%2BFrancisco%3F0&amp;amp;boot=1"&gt;the weather over curl&lt;/a&gt;, or &lt;a href="https://trynix.dev/?pkg=firefox&amp;amp;engine=unkernel&amp;amp;mem=2048&amp;amp;run=firefox+%26&amp;amp;boot=1"&gt;Firefox&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt; &lt;a href="https://trynix.dev/"&gt;trynix.dev&lt;/a&gt; boots GUI programs now. Try &lt;a href="https://trynix.dev/?pkg=aisleriot&amp;amp;engine=unkernel&amp;amp;run=sol&amp;#43;%26&amp;amp;boot=1"&gt;solitaire&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=mesa-demos&amp;amp;engine=unkernel&amp;amp;run=es2gears_wayland&amp;#43;%26&amp;amp;boot=1"&gt;GL gears&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=xeyes&amp;amp;engine=unkernel&amp;amp;run=xeyes&amp;#43;%26&amp;amp;boot=1"&gt;xeyes&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=espeak-ng&amp;amp;engine=unkernel&amp;amp;run=espeak-ng&amp;#43;%27Hello&amp;#43;from&amp;#43;the&amp;#43;Nix&amp;#43;multiverse%27&amp;amp;boot=1"&gt;a voice&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=curl&amp;amp;engine=unkernel&amp;amp;run=curl&amp;#43;-s&amp;#43;wttr.in%2FSan%2BFrancisco%3F0&amp;amp;boot=1"&gt;the weather over curl&lt;/a&gt;, or &lt;a href="https://trynix.dev/?pkg=firefox&amp;amp;engine=unkernel&amp;amp;mem=2048&amp;amp;run=firefox&amp;#43;%26&amp;amp;boot=1"&gt;Firefox&lt;/a&gt;.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;/blockquote&gt;
 &lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt; &lt;a href="https://trynix.dev/"&gt;trynix.dev&lt;/a&gt; 现在启动 GUI 程序。 尝试 &lt;a href="https://trynix.dev/?pkg=aisleriot&amp;amp;engine=unkernel&amp;amp;run=sol+%26&amp;amp;boot=1"&gt;solitaire&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=mesa-demos&amp;amp;engine=unkernel&amp;amp;run=es2gears_wayland+%26&amp;amp;boot=1"&gt;GL gears&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=xeyes&amp;amp;engine=unkernel&amp;amp;run=xeyes+%26&amp;amp;boot=1"&gt;xeyes&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=espeak-ng&amp;amp;engine=unkernel&amp;amp;run=espeak-ng+%27Hello+from+the+Nix+multiverse%27&amp;amp;boot=1"&gt;a voice&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=curl&amp;amp;engine=unkernel&amp;amp;run=curl+-s+wttr.in%2FSan%2BFrancisco%3F0&amp;amp;boot=1"&gt;the weather over curl&lt;/a&gt;, 或 &lt;a href="https://trynix.dev/?pkg=firefox&amp;amp;engine=unkernel&amp;amp;mem=2048&amp;amp;run=firefox+%26&amp;amp;boot=1"&gt;Firefox&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt; &lt;a href="https://trynix.dev/"&gt;trynix.dev&lt;/a&gt; 现在启动 GUI 程序。 尝试 &lt;a href="https://trynix.dev/?pkg=aisleriot&amp;amp;engine=unkernel&amp;amp;run=sol&amp;#43;%26&amp;amp;boot=1"&gt;solitaire&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=mesa-demos&amp;amp;engine=unkernel&amp;amp;run=es2gears_wayland&amp;#43;%26&amp;amp;boot=1"&gt;GL gears&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=xeyes&amp;amp;engine=unkernel&amp;amp;run=xeyes&amp;#43;%26&amp;amp;boot=1"&gt;xeyes&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=espeak-ng&amp;amp;engine=unkernel&amp;amp;run=espeak-ng&amp;#43;%27Hello&amp;#43;from&amp;#43;the&amp;#43;Nix&amp;#43;multiverse%27&amp;amp;boot=1"&gt;a voice&lt;/a&gt;, &lt;a href="https://trynix.dev/?pkg=curl&amp;amp;engine=unkernel&amp;amp;run=curl&amp;#43;-s&amp;#43;wttr.in%2FSan%2BFrancisco%3F0&amp;amp;boot=1"&gt;the weather over curl&lt;/a&gt;, 或 &lt;a href="https://trynix.dev/?pkg=firefox&amp;amp;engine=unkernel&amp;amp;mem=2048&amp;amp;run=firefox&amp;#43;%26&amp;amp;boot=1"&gt;Firefox&lt;/a&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;blockquote&gt;
 &lt;p&gt;I remember watching the talk &lt;a href="https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript"&gt;The Birth &amp;amp; Death of JavaScript&lt;/a&gt; by &lt;a href="https://x.com/garybernhardt"&gt;Gary Bernhardt&lt;/a&gt; and falling in love with the whimsical yet dreadfully serious unfolding of the story of how JavaScript will come to dominate all software.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;我记得观看了 &lt;a href="https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript"&gt;The Birth &amp;amp; Death of JavaScript&lt;/a&gt; 由 &lt;a href="https://x.com/garybernhardt"&gt;Gary Bernhardt&lt;/a&gt; 并爱上了 JavaScript 将如何统治所有软件的故事的俏皮但令人敬畏的严肃展开。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://fzakaria.com/2026/11/23/2035-came-early">2035 came early</a></p><blockquote>
 <blockquote>
-<p><strong>tl;dr</strong> <a href="https://trynix.dev/">trynix.dev</a> boots GUI programs now. Try <a href="https://trynix.dev/?pkg=aisleriot&amp;engine=unkernel&amp;run=sol+%26&amp;boot=1">solitaire</a>, <a href="https://trynix.dev/?pkg=mesa-demos&amp;engine=unkernel&amp;run=es2gears_wayland+%26&amp;boot=1">GL gears</a>, <a href="https://trynix.dev/?pkg=xeyes&amp;engine=unkernel&amp;run=xeyes+%26&amp;boot=1">xeyes</a>, <a href="https://trynix.dev/?pkg=espeak-ng&amp;engine=unkernel&amp;run=espeak-ng+%27Hello+from+the+Nix+multiverse%27&amp;boot=1">a voice</a>, <a href="https://trynix.dev/?pkg=curl&amp;engine=unkernel&amp;run=curl+-s+wttr.in%2FSan%2BFrancisco%3F0&amp;boot=1">the weather over curl</a>, or <a href="https://trynix.dev/?pkg=firefox&amp;engine=unkernel&amp;mem=2048&amp;run=firefox+%26&amp;boot=1">Firefox</a>.</p>
+<p><strong>tl;dr</strong> <a href="https://trynix.dev/">trynix.dev</a> boots GUI programs now. Try <a href="https://trynix.dev/?pkg=aisleriot&amp;engine=unkernel&amp;run=sol&#43;%26&amp;boot=1">solitaire</a>, <a href="https://trynix.dev/?pkg=mesa-demos&amp;engine=unkernel&amp;run=es2gears_wayland&#43;%26&amp;boot=1">GL gears</a>, <a href="https://trynix.dev/?pkg=xeyes&amp;engine=unkernel&amp;run=xeyes&#43;%26&amp;boot=1">xeyes</a>, <a href="https://trynix.dev/?pkg=espeak-ng&amp;engine=unkernel&amp;run=espeak-ng&#43;%27Hello&#43;from&#43;the&#43;Nix&#43;multiverse%27&amp;boot=1">a voice</a>, <a href="https://trynix.dev/?pkg=curl&amp;engine=unkernel&amp;run=curl&#43;-s&#43;wttr.in%2FSan%2BFrancisco%3F0&amp;boot=1">the weather over curl</a>, or <a href="https://trynix.dev/?pkg=firefox&amp;engine=unkernel&amp;mem=2048&amp;run=firefox&#43;%26&amp;boot=1">Firefox</a>.</p>
 </blockquote>
 </blockquote>
 <blockquote>
-<p><strong>tl;dr</strong> <a href="https://trynix.dev/">trynix.dev</a> 现在启动 GUI 程序。 尝试 <a href="https://trynix.dev/?pkg=aisleriot&amp;engine=unkernel&amp;run=sol+%26&amp;boot=1">solitaire</a>, <a href="https://trynix.dev/?pkg=mesa-demos&amp;engine=unkernel&amp;run=es2gears_wayland+%26&amp;boot=1">GL gears</a>, <a href="https://trynix.dev/?pkg=xeyes&amp;engine=unkernel&amp;run=xeyes+%26&amp;boot=1">xeyes</a>, <a href="https://trynix.dev/?pkg=espeak-ng&amp;engine=unkernel&amp;run=espeak-ng+%27Hello+from+the+Nix+multiverse%27&amp;boot=1">a voice</a>, <a href="https://trynix.dev/?pkg=curl&amp;engine=unkernel&amp;run=curl+-s+wttr.in%2FSan%2BFrancisco%3F0&amp;boot=1">the weather over curl</a>, 或 <a href="https://trynix.dev/?pkg=firefox&amp;engine=unkernel&amp;mem=2048&amp;run=firefox+%26&amp;boot=1">Firefox</a></p>
+<p><strong>tl;dr</strong> <a href="https://trynix.dev/">trynix.dev</a> 现在启动 GUI 程序。 尝试 <a href="https://trynix.dev/?pkg=aisleriot&amp;engine=unkernel&amp;run=sol&#43;%26&amp;boot=1">solitaire</a>, <a href="https://trynix.dev/?pkg=mesa-demos&amp;engine=unkernel&amp;run=es2gears_wayland&#43;%26&amp;boot=1">GL gears</a>, <a href="https://trynix.dev/?pkg=xeyes&amp;engine=unkernel&amp;run=xeyes&#43;%26&amp;boot=1">xeyes</a>, <a href="https://trynix.dev/?pkg=espeak-ng&amp;engine=unkernel&amp;run=espeak-ng&#43;%27Hello&#43;from&#43;the&#43;Nix&#43;multiverse%27&amp;boot=1">a voice</a>, <a href="https://trynix.dev/?pkg=curl&amp;engine=unkernel&amp;run=curl&#43;-s&#43;wttr.in%2FSan%2BFrancisco%3F0&amp;boot=1">the weather over curl</a>, 或 <a href="https://trynix.dev/?pkg=firefox&amp;engine=unkernel&amp;mem=2048&amp;run=firefox&#43;%26&amp;boot=1">Firefox</a></p>
 </blockquote>
 <blockquote>
 <p>I remember watching the talk <a href="https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript">The Birth &amp; Death of JavaScript</a> by <a href="https://x.com/garybernhardt">Gary Bernhardt</a> and falling in love with the whimsical yet dreadfully serious unfolding of the story of how JavaScript will come to dominate all software.</p>
@@ -4396,7 +5105,7 @@ BibTeX:  (with trailing space preserved as per original content and structure ru
 </blockquote>
 <p>在 Bernhardt 对事件的复述中，日期是从 2035 年倒推出来的，但不出所料，大语言模型迅速加速了这一时间线。曾被视为 2035 年终态的情形已提前数年到来，你可以在 <a href="https://trynix.dev/">trynix.dev</a> 见证它逐步展开。</p>
 <blockquote>
-<p><a href="https://fzakaria.com/assets/figures/9c40bc69234ca35b.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="cc:work">cc:work</a><a href="dc:date">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="dc:format">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="dc:creator">dc:creator</a><a href="cc:agent">cc:agent</a><a href="dc:title">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
+<p><a href="https://fzakaria.com/assets/figures/9c40bc69234ca35b.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="#ZgotmplZ">cc:work</a><a href="#ZgotmplZ">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="#ZgotmplZ">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="#ZgotmplZ">dc:creator</a><a href="#ZgotmplZ">cc:agent</a><a href="#ZgotmplZ">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
 L 518.4 273.6 
 L 518.4 -0 
 L 0 -0 
@@ -4576,7 +5285,7 @@ C 和 C++ 编译到它
 </blockquote>
 <p>在 AI 诱导的狂热中，我几乎立即采用了新引擎，并配上了许多向往已久的功能。</p>
 <blockquote>
-<p><a href="https://fzakaria.com/assets/figures/1942c7bf6a791df7.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="cc:work">cc:work</a><a href="dc:date">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="dc:format">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="dc:creator">dc:creator</a><a href="cc:agent">cc:agent</a><a href="dc:title">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
+<p><a href="https://fzakaria.com/assets/figures/1942c7bf6a791df7.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="#ZgotmplZ">cc:work</a><a href="#ZgotmplZ">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="#ZgotmplZ">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="#ZgotmplZ">dc:creator</a><a href="#ZgotmplZ">cc:agent</a><a href="#ZgotmplZ">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
 L 518.4 273.6 
 L 518.4 -0 
 L 0 -0 
@@ -4823,7 +5532,7 @@ L 372.675 13.24
 L 372.675 29.08 
 "></path></clipPath></defs></svg></a></p>
 </blockquote>
-<p><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;<a href="http://purl.org/dc/elements/1.1/%22">http://purl.org/dc/elements/1.1/&quot;</a> xmlns:cc=&ldquo;<a href="http://creativecommons.org/ns#%22">http://creativecommons.org/ns#&quot;</a> xmlns:rdf=&ldquo;<a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#%22%3E">http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;</a><a href="cc:work">cc:work</a><a href="dc:date">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="dc:format">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="dc:creator">dc:creator</a><a href="cc:agent">cc:agent</a><a href="dc:title">dc:title</a>Matplotlib v3.10.5, <a href="https://matplotlib.org/">https://matplotlib.org/</a>&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
+<p><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;<a href="http://purl.org/dc/elements/1.1/%22">http://purl.org/dc/elements/1.1/"</a> xmlns:cc=&ldquo;<a href="http://creativecommons.org/ns#%22">http://creativecommons.org/ns#"</a> xmlns:rdf=&ldquo;<a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#%22%3E">http://www.w3.org/1999/02/22-rdf-syntax-ns#"></a><a href="#ZgotmplZ">cc:work</a><a href="#ZgotmplZ">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="#ZgotmplZ">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="#ZgotmplZ">dc:creator</a><a href="#ZgotmplZ">cc:agent</a><a href="#ZgotmplZ">dc:title</a>Matplotlib v3.10.5, <a href="https://matplotlib.org/">https://matplotlib.org/</a>&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
 L 518.4 273.6 
 L 518.4 -0 
 L 0 -0 
@@ -4941,7 +5650,7 @@ C 276.098884 77.</p>
 <p>最终的证明来自实际结果： unkernel 相比 <a href="https://github.com/ktock/qemu-wasm">qemu-wasm</a>，<sup>1</sup>，尤其是在首次运行时，此时内核工作占主导。</p>
 <p>新引擎能够根据工作负载提供 2x 到 32x 的速度提升。<sup>2</sup></p>
 <blockquote>
-<p><a href="https://fzakaria.com/assets/figures/dddabc7ae53fe9d9.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="cc:work">cc:work</a><a href="dc:date">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="dc:format">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="dc:creator">dc:creator</a><a href="cc:agent">cc:agent</a><a href="dc:title">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
+<p><a href="https://fzakaria.com/assets/figures/dddabc7ae53fe9d9.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="#ZgotmplZ">cc:work</a><a href="#ZgotmplZ">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="#ZgotmplZ">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="#ZgotmplZ">dc:creator</a><a href="#ZgotmplZ">cc:agent</a><a href="#ZgotmplZ">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
 L 518.4 273.6 
 L 518.4 -0 
 L 0 -0 
@@ -5228,7 +5937,7 @@ L 356.891042 13.24
 L 356.891042 29.136042 
 "></path></clipPath></defs></svg></a></p>
 </blockquote>
-<p><a href="https://fzakaria.com/assets/figures/dddabc7ae53fe9d9.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="cc:work">cc:work</a><a href="dc:date">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="dc:format">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="dc:creator">dc:creator</a><a href="cc:agent">cc:agent</a><a href="dc:title">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
+<p><a href="https://fzakaria.com/assets/figures/dddabc7ae53fe9d9.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="#ZgotmplZ">cc:work</a><a href="#ZgotmplZ">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="#ZgotmplZ">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="#ZgotmplZ">dc:creator</a><a href="#ZgotmplZ">cc:agent</a><a href="#ZgotmplZ">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
 L 518.4 273.6 
 L 518.4 -0 
 L 0 -0 
@@ -5559,7 +6268,7 @@ L 356.891042 29.136042
 </blockquote>
 <p>Bernhardt 演讲中最精彩的梗是浏览器套浏览器：在 Firefox 里跑 Chrome，在 Chrome 里跑 Wine，在 Wine 里跑 Windows 版 GIMP。当然，我必须用 trynix 试一把。😈</p>
 <blockquote>
-<p><a href="https://fzakaria.com/assets/figures/6c86f4e6c3c5b7c6.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="cc:work">cc:work</a><a href="dc:date">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="dc:format">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="dc:creator">dc:creator</a><a href="cc:agent">cc:agent</a><a href="dc:title">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
+<p><a href="https://fzakaria.com/assets/figures/6c86f4e6c3c5b7c6.svg" title="Open this figure on its own"><svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="273.6pt" viewBox="0 0 518.4 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1"><metadata>&lt;rdf:rdf xmlns:dc=&ldquo;http://purl.org/dc/elements/1.1/&rdquo; xmlns:cc=&ldquo;http://creativecommons.org/ns#&rdquo; xmlns:rdf=&ldquo;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;&gt;<a href="#ZgotmplZ">cc:work</a><a href="#ZgotmplZ">dc:date</a>1980-01-01T00:00:00+00:00&lt;/dc:date&gt; <a href="#ZgotmplZ">dc:format</a>image/svg+xml&lt;/dc:format&gt; <a href="#ZgotmplZ">dc:creator</a><a href="#ZgotmplZ">cc:agent</a><a href="#ZgotmplZ">dc:title</a>Matplotlib v3.10.5, https://matplotlib.org/&lt;/dc:title&gt; &lt;/cc:agent&gt;&lt;/dc:creator&gt;&lt;/cc:work&gt;&lt;/rdf:rdf&gt;</metadata><defs></defs><g id="figure_1"><g id="patch_1"><path d="M 0 273.6 
 L 518.4 273.6 
 L 518.4 -0 
 L 0 -0 
@@ -5679,9 +6388,9 @@ z
 </blockquote>
 <p>吉普、 Wine、 X Windows、 CC、 asm.js、 Chrome、 Cacao、 Chrome、 Cacao、 Firefox、 trynix.dev、 Firefox、 Wayland、 Linux、 WebAssembly、 trynix、 Firefox、 Wayland、 Linux、 WebAssembly、 trynix、 Firefox，“伯纳特的 2035，绘制于 2014”和“trynix，2026 年11月”.</p>
 <blockquote>
-<p>Here is <a href="https://trynix.dev/?pkg=firefox&amp;engine=unkernel&amp;mem=2048&amp;run=firefox+https%3A%2F%2Ftrynix.dev+%26&amp;boot=1">Firefox in trynix</a>, and it loading <a href="https://trynix.dev/">trynix.dev</a>, and then loading Firefox again inside itself.<sup>4</sup></p>
+<p>Here is <a href="https://trynix.dev/?pkg=firefox&amp;engine=unkernel&amp;mem=2048&amp;run=firefox&#43;https%3A%2F%2Ftrynix.dev&#43;%26&amp;boot=1">Firefox in trynix</a>, and it loading <a href="https://trynix.dev/">trynix.dev</a>, and then loading Firefox again inside itself.<sup>4</sup></p>
 </blockquote>
-<p>这里是 <a href="https://trynix.dev/?pkg=firefox&amp;engine=unkernel&amp;mem=2048&amp;run=firefox+https%3A%2F%2Ftrynix.dev+%26&amp;boot=1">Firefox in trynix</a>，它正在加载 <a href="https://trynix.dev/">trynix.dev</a>，随后又在自身内部再次加载 Firefox。<sup>4</sup></p>
+<p>这里是 <a href="https://trynix.dev/?pkg=firefox&amp;engine=unkernel&amp;mem=2048&amp;run=firefox&#43;https%3A%2F%2Ftrynix.dev&#43;%26&amp;boot=1">Firefox in trynix</a>，它正在加载 <a href="https://trynix.dev/">trynix.dev</a>，随后又在自身内部再次加载 Firefox。<sup>4</sup></p>
 <blockquote>
 <p><a href="https://fzakaria.com/assets/images/trynix-inception.webp"><img alt="trynix.dev in a browser, booted with Firefox; that Firefox shows trynix.dev booting Firefox again, and the inner Firefox shows trynix.dev" loading="lazy" src="https://fzakaria.com/assets/images/trynix-inception.webp"></a></p>
 </blockquote>
@@ -6829,7 +7538,7 @@ It&rsquo;s a new form of medieval obscurantism.</p>
 &lt;/blockquote&gt;
 &lt;p&gt;本周早些时候，安全研究人员&lt;a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"&gt;报告称&lt;/a&gt;，某些推理服务提供商的数据遭到泄露，或出现其他证据表明其数据政策未被遵守。我们一直与研究人员和提供商密切合作，以了解这些发现，并鼓励提供商予以解决。&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;These findings did not show any breach or unauthorized access of OpenRouter. The results of this testing revealed new findings about specific inference providers. A live list of the security announcements we have received from providers is &lt;a href="#provider-security-announcements"&gt;below&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;These findings did not show any breach or unauthorized access of OpenRouter. The results of this testing revealed new findings about specific inference providers. A live list of the security announcements we have received from providers is &lt;a href="https://BradleyZhang.github.io/DualHN/2026-11-23/05-data-processing-incidents-on-inference-providers/#provider-security-announcements"&gt;below&lt;/a&gt;.&lt;/p&gt;
 &lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/">Data Processing Incidents on Inference Providers</a></p><blockquote>
 <p>OpenRouter ·</p>
 </blockquote>
@@ -6839,9 +7548,9 @@ It&rsquo;s a new form of medieval obscurantism.</p>
 </blockquote>
 <p>本周早些时候，安全研究人员<a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens">报告称</a>，某些推理服务提供商的数据遭到泄露，或出现其他证据表明其数据政策未被遵守。我们一直与研究人员和提供商密切合作，以了解这些发现，并鼓励提供商予以解决。</p>
 <blockquote>
-<p>These findings did not show any breach or unauthorized access of OpenRouter. The results of this testing revealed new findings about specific inference providers. A live list of the security announcements we have received from providers is <a href="#provider-security-announcements">below</a>.</p>
+<p>These findings did not show any breach or unauthorized access of OpenRouter. The results of this testing revealed new findings about specific inference providers. A live list of the security announcements we have received from providers is <a href="/DualHN/2026-11-23/05-data-processing-incidents-on-inference-providers/#provider-security-announcements">below</a>.</p>
 </blockquote>
-<p>这些发现并未显示 OpenRouter 存在任何入侵或未经授权的访问。此次测试结果揭示了有关特定推理提供商的新发现。我们已从提供商处收到的安全公告实时列表见<a href="#provider-security-announcements">下方</a>。</p>
+<p>这些发现并未显示 OpenRouter 存在任何入侵或未经授权的访问。此次测试结果揭示了有关特定推理提供商的新发现。我们已从提供商处收到的安全公告实时列表见<a href="/DualHN/2026-11-23/05-data-processing-incidents-on-inference-providers/#provider-security-announcements">下方</a>。</p>
 <blockquote>
 <p>As the operating layer between customers and a fast-moving ecosystem of models and providers, we take data policy enforcement very seriously. We have taken the following actions:</p>
 </blockquote>
@@ -7382,17 +8091,17 @@ It&rsquo;s a new form of medieval obscurantism.</p>
 </blockquote>
 <p>BMW Classic 揭开保密 1997 M7 原型车面纱</p>
 <blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74494451/1997-bmw-m7-prototype-revealed/)%5B!%5BFerrari">https://www.caranddriver.com/news/a74494451/1997-bmw-m7-prototype-revealed/)[![Ferrari</a> 296 Challenge Stradale](<a href="https://hips.hearstapps.com/hmg-prod/images/c1589f2a-4bf4-4398-a24e-18a3c5595df3.jpg?crop=0.789xw:0.631xh;0.104xw,0.277xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/c1589f2a-4bf4-4398-a24e-18a3c5595df3.jpg?crop=0.789xw:0.631xh;0.104xw,0.277xh&amp;resize=360</a>:* &ldquo;Ferrari 296 Challenge Stradale&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74494451/1997-bmw-m7-prototype-revealed/%29[![Ferrari">https://www.caranddriver.com/news/a74494451/1997-bmw-m7-prototype-revealed/)[![Ferrari</a> 296 Challenge Stradale](<a href="https://hips.hearstapps.com/hmg-prod/images/c1589f2a-4bf4-4398-a24e-18a3c5595df3.jpg?crop=0.789xw:0.631xh;0.104xw,0.277xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/c1589f2a-4bf4-4398-a24e-18a3c5595df3.jpg?crop=0.789xw:0.631xh;0.104xw,0.277xh&resize=360</a>:* &ldquo;Ferrari 296 Challenge Stradale&rdquo;)</p>
 </blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74494451/1997-bmw-m7-prototype-revealed/)%5B!%5BFerrari">https://www.caranddriver.com/news/a74494451/1997-bmw-m7-prototype-revealed/)[![Ferrari</a> 296 Challenge Stradale](<a href="https://hips.hearstapps.com/hmg-prod/images/c1589f2a-4bf4-4398-a24e-18a3c5595df3.jpg?crop=0.789xw:0.631xh;0.104xw,0.277xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/c1589f2a-4bf4-4398-a24e-18a3c5595df3.jpg?crop=0.789xw:0.631xh;0.104xw,0.277xh&amp;resize=360</a>:* &ldquo;Ferrari 296 Challenge Stradale&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74494451/1997-bmw-m7-prototype-revealed/%29[![Ferrari">https://www.caranddriver.com/news/a74494451/1997-bmw-m7-prototype-revealed/)[![Ferrari</a> 296 Challenge Stradale](<a href="https://hips.hearstapps.com/hmg-prod/images/c1589f2a-4bf4-4398-a24e-18a3c5595df3.jpg?crop=0.789xw:0.631xh;0.104xw,0.277xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/c1589f2a-4bf4-4398-a24e-18a3c5595df3.jpg?crop=0.789xw:0.631xh;0.104xw,0.277xh&resize=360</a>:* &ldquo;Ferrari 296 Challenge Stradale&rdquo;)</p>
 <blockquote>
 <p>2028 Ferrari 296 CS is a Pure Prancing Horse</p>
 </blockquote>
 <p>2028 Ferrari 296 CS 是一匹纯粹的跃马</p>
 <blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74498034/ferrari-296-challenge-stradale-revealed/)%5B!%5BVolkswagen">https://www.caranddriver.com/news/a74498034/ferrari-296-challenge-stradale-revealed/)[![Volkswagen</a> Clubsport concept car in white with sporty design elements and bold red accents.](<a href="https://hips.hearstapps.com/hmg-prod/images/d522bbaa-82f3-4879-a74e-30c94078236f.jpg?crop=0.666666666667xw:1xh;center,top&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/d522bbaa-82f3-4879-a74e-30c94078236f.jpg?crop=0.666666666667xw:1xh;center,top&amp;resize=360</a>:* &ldquo;Volkswagen Clubsport concept car in white with sporty design elements and bold red accents.&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74498034/ferrari-296-challenge-stradale-revealed/%29[![Volkswagen">https://www.caranddriver.com/news/a74498034/ferrari-296-challenge-stradale-revealed/)[![Volkswagen</a> Clubsport concept car in white with sporty design elements and bold red accents.](<a href="https://hips.hearstapps.com/hmg-prod/images/d522bbaa-82f3-4879-a74e-30c94078236f.jpg?crop=0.666666666667xw:1xh;center,top&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/d522bbaa-82f3-4879-a74e-30c94078236f.jpg?crop=0.666666666667xw:1xh;center,top&resize=360</a>:* &ldquo;Volkswagen Clubsport concept car in white with sporty design elements and bold red accents.&rdquo;)</p>
 </blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74498034/ferrari-296-challenge-stradale-revealed/)%5B!%5B">https://www.caranddriver.com/news/a74498034/ferrari-296-challenge-stradale-revealed/)[![</a>白色 Volkswagen Clubsport 概念车，带有运动化设计元素和醒目的红色点缀。](<a href="https://hips.hearstapps.com/hmg-prod/images/d522bbaa-82f3-4879-a74e-30c94078236f.jpg?crop=0.666666666667xw:1xh;center,top&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/d522bbaa-82f3-4879-a74e-30c94078236f.jpg?crop=0.666666666667xw:1xh;center,top&amp;resize=360</a>:* &ldquo;白色 Volkswagen Clubsport 概念车，带有运动化设计元素和醒目的红色点缀。&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74498034/ferrari-296-challenge-stradale-revealed/%29[![">https://www.caranddriver.com/news/a74498034/ferrari-296-challenge-stradale-revealed/)[![</a>白色 Volkswagen Clubsport 概念车，带有运动化设计元素和醒目的红色点缀。](<a href="https://hips.hearstapps.com/hmg-prod/images/d522bbaa-82f3-4879-a74e-30c94078236f.jpg?crop=0.666666666667xw:1xh;center,top&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/d522bbaa-82f3-4879-a74e-30c94078236f.jpg?crop=0.666666666667xw:1xh;center,top&resize=360</a>:* &ldquo;白色 Volkswagen Clubsport 概念车，带有运动化设计元素和醒目的红色点缀。&rdquo;)</p>
 <blockquote>
 <p>ID. Polo GTI Clubsport Concept Is Built for Racing</p>
 </blockquote>
@@ -7418,17 +8127,17 @@ It&rsquo;s a new form of medieval obscurantism.</p>
 </blockquote>
 <p>Genesis 想要销售 1100-HP Skorpio Desert Runner</p>
 <blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74493811/genesis-x-skorpio-production-plans/)%5B!%5BBright">https://www.caranddriver.com/news/a74493811/genesis-x-skorpio-production-plans/)[![Bright</a> orange sports car parked in a scenic area with trees and cloudy sky in the background.](<a href="https://hips.hearstapps.com/hmg-prod/images/7d9e4551-1d20-48df-8f73-f266764d046d.jpg?crop=0.457xw:0.686xh;0.268xw,0.256xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/7d9e4551-1d20-48df-8f73-f266764d046d.jpg?crop=0.457xw:0.686xh;0.268xw,0.256xh&amp;resize=360</a>:* &ldquo;Bright orange sports car parked in a scenic area with trees and cloudy sky in the background.&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74493811/genesis-x-skorpio-production-plans/%29[![Bright">https://www.caranddriver.com/news/a74493811/genesis-x-skorpio-production-plans/)[![Bright</a> orange sports car parked in a scenic area with trees and cloudy sky in the background.](<a href="https://hips.hearstapps.com/hmg-prod/images/7d9e4551-1d20-48df-8f73-f266764d046d.jpg?crop=0.457xw:0.686xh;0.268xw,0.256xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/7d9e4551-1d20-48df-8f73-f266764d046d.jpg?crop=0.457xw:0.686xh;0.268xw,0.256xh&resize=360</a>:* &ldquo;Bright orange sports car parked in a scenic area with trees and cloudy sky in the background.&rdquo;)</p>
 </blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74493811/genesix-x-skorpio-production-plans/)%5B!%5B">https://www.caranddriver.com/news/a74493811/genesix-x-skorpio-production-plans/)[![</a>一辆明亮橙色的运动汽车停在风景优美的区域，树木和多云的天空后方。](<a href="https://hips.hearstapps.com/hmg-prod/images/7d9e4551-1d20-48df-8f73-f266764d046d.jpg?crop=0.457xw:0.686xh;0.268xw,0.256xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/7d9e4551-1d20-48df-8f73-f266764d046d.jpg?crop=0.457xw:0.686xh;0.268xw,0.256xh&amp;resize=360</a>:* &ldquo;Bright orange sports car parked in a scenic area with trees and cloudy sky in the background.&rdquo;)]</p>
+<p>](<a href="https://www.caranddriver.com/news/a74493811/genesix-x-skorpio-production-plans/%29[![">https://www.caranddriver.com/news/a74493811/genesix-x-skorpio-production-plans/)[![</a>一辆明亮橙色的运动汽车停在风景优美的区域，树木和多云的天空后方。](<a href="https://hips.hearstapps.com/hmg-prod/images/7d9e4551-1d20-48df-8f73-f266764d046d.jpg?crop=0.457xw:0.686xh;0.268xw,0.256xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/7d9e4551-1d20-48df-8f73-f266764d046d.jpg?crop=0.457xw:0.686xh;0.268xw,0.256xh&resize=360</a>:* &ldquo;Bright orange sports car parked in a scenic area with trees and cloudy sky in the background.&rdquo;)]</p>
 <blockquote>
 <p>Genesis Expands GV60 Magma Availability to More States</p>
 </blockquote>
 <p>Genesis 将 GV60 Magma 的供应范围扩展至更多州</p>
 <blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74491107/genesis-expands-gv60-magma-availability/)%5B!%5BHonda">https://www.caranddriver.com/news/a74491107/genesis-expands-gv60-magma-availability/)[![Honda</a> Avancier](<a href="https://hips.hearstapps.com/hmg-prod/images/583d6e1e-9ab7-450b-a4b9-085c7e245b91.jpg?crop=0.586xw:0.698xh;0.207xw,0.096xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/583d6e1e-9ab7-450b-a4b9-085c7e245b91.jpg?crop=0.586xw:0.698xh;0.207xw,0.096xh&amp;resize=360</a>:* &ldquo;Honda Avancier&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74491107/genesis-expands-gv60-magma-availability/%29[![Honda">https://www.caranddriver.com/news/a74491107/genesis-expands-gv60-magma-availability/)[![Honda</a> Avancier](<a href="https://hips.hearstapps.com/hmg-prod/images/583d6e1e-9ab7-450b-a4b9-085c7e245b91.jpg?crop=0.586xw:0.698xh;0.207xw,0.096xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/583d6e1e-9ab7-450b-a4b9-085c7e245b91.jpg?crop=0.586xw:0.698xh;0.207xw,0.096xh&resize=360</a>:* &ldquo;Honda Avancier&rdquo;)</p>
 </blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74491107/genesis-expands-gv60-magma-availability/)%5B!%5BHonda">https://www.caranddriver.com/news/a74491107/genesis-expands-gv60-magma-availability/)[![Honda</a> Avancier](<a href="https://hips.hearstapps.com/hmg-prod/images/583d6e1e-9ab7-450b-a4b9-085c7e245b91.jpg?crop=0.586xw:0.698xh;0.207xw,0.096xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/583d6e1e-9ab7-450b-a4b9-085c7e245b91.jpg?crop=0.586xw:0.698xh;0.207xw,0.096xh&amp;resize=360</a>:* &ldquo;Honda Avancier&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74491107/genesis-expands-gv60-magma-availability/%29[![Honda">https://www.caranddriver.com/news/a74491107/genesis-expands-gv60-magma-availability/)[![Honda</a> Avancier](<a href="https://hips.hearstapps.com/hmg-prod/images/583d6e1e-9ab7-450b-a4b9-085c7e245b91.jpg?crop=0.586xw:0.698xh;0.207xw,0.096xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/583d6e1e-9ab7-450b-a4b9-085c7e245b91.jpg?crop=0.586xw:0.698xh;0.207xw,0.096xh&resize=360</a>:* &ldquo;Honda Avancier&rdquo;)</p>
 <blockquote>
 <p>Honda Avancier for Asia Hints at the Next-Gen CR-V</p>
 </blockquote>
@@ -7454,7 +8163,7 @@ It&rsquo;s a new form of medieval obscurantism.</p>
 </blockquote>
 <p>FullGood 旨在将复古风格 PHEVs 引进美国</p>
 <blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74484003/fullgood-motor-chinese-retro-styled-cars-us-market/)%5B!%5BRed">https://www.caranddriver.com/news/a74484003/fullgood-motor-chinese-retro-styled-cars-us-market/)[![Red</a> minivan parked in a residential driveway, with modern houses and green landscaping in the background.](<a href="https://hips.hearstapps.com/hmg-prod/images/406b96fc-2c91-4dbb-9574-362162015b14.jpg?crop=0.613xw:0.92xh;0.218xw,0.08xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/406b96fc-2c91-4dbb-9574-362162015b14.jpg?crop=0.613xw:0.92xh;0.218xw,0.08xh&amp;resize=360</a>:* &ldquo;Red minivan parked in a residential driveway, with modern houses and green landscaping in the background.&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74484003/fullgood-motor-chinese-retro-styled-cars-us-market/%29[![Red">https://www.caranddriver.com/news/a74484003/fullgood-motor-chinese-retro-styled-cars-us-market/)[![Red</a> minivan parked in a residential driveway, with modern houses and green landscaping in the background.](<a href="https://hips.hearstapps.com/hmg-prod/images/406b96fc-2c91-4dbb-9574-362162015b14.jpg?crop=0.613xw:0.92xh;0.218xw,0.08xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/406b96fc-2c91-4dbb-9574-362162015b14.jpg?crop=0.613xw:0.92xh;0.218xw,0.08xh&resize=360</a>:* &ldquo;Red minivan parked in a residential driveway, with modern houses and green landscaping in the background.&rdquo;)</p>
 </blockquote>
 <p><img alt="红色小型货车停放在住宅车道上，背景是现代房屋和绿化景观。" loading="lazy" src="https://hips.hearstapps.com/hmg-prod/images/406b96fc-2c91-4dbb-9574-362162015b14.jpg?crop=0.613xw:0.92xh;0.218xw,0.08xh&resize=360:*"></p>
 <blockquote>
@@ -7462,9 +8171,9 @@ It&rsquo;s a new form of medieval obscurantism.</p>
 </blockquote>
 <p>2027年丰田塞纳刷新，为混动多用途车带来更多效率和动力</p>
 <blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74476966/2027-toyota-sienna-hybrid-minivan-revealed/)%5B!%5BA">https://www.caranddriver.com/news/a74476966/2027-toyota-sienna-hybrid-minivan-revealed/)[![A</a> black Volkswagen hatchback parked in front of a metallic corrugated wall.](<a href="https://hips.hearstapps.com/hmg-prod/images/9df408dc-f226-4857-b88b-d92550bb178d.jpeg?crop=0.597xw:0.908xh;0.268xw,0.092xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/9df408dc-f226-4857-b88b-d92550bb178d.jpeg?crop=0.597xw:0.908xh;0.268xw,0.092xh&amp;resize=360</a>:* &ldquo;A black Volkswagen hatchback parked in front of a metallic corrugated wall.&rdquo;)</p>
+<p>](<a href="https://www.caranddriver.com/news/a74476966/2027-toyota-sienna-hybrid-minivan-revealed/%29[![A">https://www.caranddriver.com/news/a74476966/2027-toyota-sienna-hybrid-minivan-revealed/)[![A</a> black Volkswagen hatchback parked in front of a metallic corrugated wall.](<a href="https://hips.hearstapps.com/hmg-prod/images/9df408dc-f226-4857-b88b-d92550bb178d.jpeg?crop=0.597xw:0.908xh;0.268xw,0.092xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/9df408dc-f226-4857-b88b-d92550bb178d.jpeg?crop=0.597xw:0.908xh;0.268xw,0.092xh&resize=360</a>:* &ldquo;A black Volkswagen hatchback parked in front of a metallic corrugated wall.&rdquo;)</p>
 </blockquote>
-<p>](<a href="https://www.caranddriver.com/news/a74476966/2027-toyota-sienna-hybrid-minivan-revealed/)%5B!%5B">https://www.caranddriver.com/news/a74476966/2027-toyota-sienna-hybrid-minivan-revealed/)[![</a>一辆黑色大众掀背车停在金属波纹墙前。](<a href="https://hips.hearstapps.com/hmg-prod/images/9df408dc-f226-4857-b88b-d92550bb178d.jpeg?crop=0.597xw:0.908xh;0.268xw,0.092xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/9df408dc-f226-4857-b88b-d92550bb178d.jpeg?crop=0.597xw:0.908xh;0.268xw,0.092xh&amp;resize=360</a>:* &ldquo;一辆黑色大众掀背车停在金属波纹墙前。&rdquo;)]</p>
+<p>](<a href="https://www.caranddriver.com/news/a74476966/2027-toyota-sienna-hybrid-minivan-revealed/%29[![">https://www.caranddriver.com/news/a74476966/2027-toyota-sienna-hybrid-minivan-revealed/)[![</a>一辆黑色大众掀背车停在金属波纹墙前。](<a href="https://hips.hearstapps.com/hmg-prod/images/9df408dc-f226-4857-b88b-d92550bb178d.jpeg?crop=0.597xw:0.908xh;0.268xw,0.092xh&amp;resize=360">https://hips.hearstapps.com/hmg-prod/images/9df408dc-f226-4857-b88b-d92550bb178d.jpeg?crop=0.597xw:0.908xh;0.268xw,0.092xh&resize=360</a>:* &ldquo;一辆黑色大众掀背车停在金属波纹墙前。&rdquo;)]</p>
 <blockquote>
 <p>2027 Volkswagen Golf GTI Rabbit Edition Changes More Than Looks</p>
 </blockquote>
@@ -8414,9 +9123,9 @@ know why. it just is. I&rsquo;m sorry.</p>
 </blockquote>
 <h2 id="笔记">笔记</h2>
 <blockquote>
-<p><a href="#noteref-1">†</a> For legal reasons, we cannot disclose the exact CPU.</p>
+<p><a href="/DualHN/2026-11-21/04-frostbite-a-new-cpu-architecture-discovered-designed-and-verified-by-ai/#noteref-1">†</a> For legal reasons, we cannot disclose the exact CPU.</p>
 </blockquote>
-<p><a href="#noteref-1">†</a> 由于法律原因，我们无法披露确切的 CPU。</p>
+<p><a href="/DualHN/2026-11-21/04-frostbite-a-new-cpu-architecture-discovered-designed-and-verified-by-ai/#noteref-1">†</a> 由于法律原因，我们无法披露确切的 CPU。</p>
 <blockquote>
 <h2 id="references">References</h2>
 </blockquote>
@@ -11637,9 +12346,9 @@ cargo run -p tiling-panes
 </blockquote>
 <p>来源：<a href="https://www.wsj.com/tech/jensen-huang-colette-kress-nvidia-ceo-eb289097?">The Wall Street Journal</a>, <a href="https://wccftech.com/jensen-huang-financed-ai-startups-absorb-excess-silicon/">通过 Wccftech</a></p>
 <blockquote>
-<p>Nov 14th, 2026 20:11 EST <a href="#">change timezone</a></p>
+<p>Nov 14th, 2026 20:11 EST <a href="">change timezone</a></p>
 </blockquote>
-<p>2026 年 11 月 14 日 20:11 EST <a href="#">change timezone</a></p>
+<p>2026 年 11 月 14 日 20:11 EST <a href="">change timezone</a></p>
 <blockquote>
 <h2 id="latest-gpu-drivers">Latest GPU Drivers</h2>
 </blockquote>
@@ -13091,7 +13800,7 @@ cargo run -p tiling-panes
 <blockquote>
 <p>Contribute to ongoing development and support of IceWM by <a href="https://gijsbers.github.io/donate/">donating</a>.</p>
 </blockquote>
-<p>为 IceWM 的持续开发和支持做出贡献 <a href="https://gijsbers.github.io/donate()">捐赠</a>.</p>
+<p>为 IceWM 的持续开发和支持做出贡献 <a href="https://gijsbers.github.io/donate%28%29">捐赠</a>.</p>
 ]]></content:encoded></item><item><title>LibreOffice 实际上全年无休，365 天都在运行。</title><link>https://BradleyZhang.github.io/DualHN/2026-11-14/02-libreoffice-actually-works-365-days-a-year/</link><pubDate>Sat, 14 Nov 2026 09:41:13 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-11-14/02-libreoffice-actually-works-365-days-a-year/</guid><description>&lt;blockquote&gt;
 &lt;p&gt;LibreOffice actually works 365 days a year. Just saying.&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -13121,7 +13830,7 @@ cargo run -p tiling-panes
 <blockquote>
 <p>When the FAA issued the alert, 4,042 flights headed for U.S. destinations were airborne, <a href="https://x.com/flightradar24/status/2121379617252810820?a=roPvFTWwSk7-tU2h8k0&amp;s=20">according to Flightradar24</a>, a Swedish service that displays real-time aircraft flight tracking information.</p>
 </blockquote>
-<p>当 FAA 发出警报时，4,042  个航班正在飞往 U.S. 目的地，[据 Flightradar24] (<a href="https://x.com/flightradar24/status/2121379617252810820?a=roPvFTWwSk7-tU2h8k0&amp;s=20">https://x.com/flightradar24/status/2121379617252810820?a=roPvFTWwSk7-tU2h8k0&amp;s=20</a>)，一个瑞典服务，显示实时航空器航班跟踪信息。</p>
+<p>当 FAA 发出警报时，4,042  个航班正在飞往 U.S. 目的地，[据 Flightradar24] (<a href="https://x.com/flightradar24/status/2121379617252810820?a=roPvFTWwSk7-tU2h8k0&amp;s=20">https://x.com/flightradar24/status/2121379617252810820?a=roPvFTWwSk7-tU2h8k0&s=20</a>)，一个瑞典服务，显示实时航空器航班跟踪信息。</p>
 <blockquote>
 <p>Homeland Security Secretary Markwayne Mullin said there was “no indication as of yet” that there was anything “nefarious” that caused the ground stop. He said it was the result of a telecommunications outage “as of now.”</p>
 </blockquote>
@@ -13264,9 +13973,9 @@ cargo run -p tiling-panes
 &lt;/blockquote&gt;
 &lt;p&gt;核心开发&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;I am immensely sad to announce that &lt;a href="https://en.wikipedia.org/wiki/Tim_Peters_(software_engineer)"&gt;Tim Peters&lt;/a&gt; has &lt;a href="https://www.bratleyfamilyfuneralhomes.com/obituary/timothy-peters"&gt;died&lt;/a&gt; earlier this year on July 15.&lt;/p&gt;
+&lt;p&gt;I am immensely sad to announce that &lt;a href="https://en.wikipedia.org/wiki/Tim_Peters_%5C%28software_engineer%5C%29"&gt;Tim Peters&lt;/a&gt; has &lt;a href="https://www.bratleyfamilyfuneralhomes.com/obituary/timothy-peters"&gt;died&lt;/a&gt; earlier this year on July 15.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;我十分难过地宣布，&lt;a href="https://en.wikipedia.org/wiki/Tim_Peters(software_engineer)"&gt;Tim Peters&lt;/a&gt; 已 &lt;a href="https://www.bratleyfamilyfuneralhomes.com/obituary/timothy-peters"&gt;died&lt;/a&gt; 今年 7月 15日。&lt;/p&gt;
+&lt;p&gt;我十分难过地宣布，&lt;a href="https://en.wikipedia.org/wiki/Tim_Peters%5C%28software_engineer%5C%29"&gt;Tim Peters&lt;/a&gt; 已 &lt;a href="https://www.bratleyfamilyfuneralhomes.com/obituary/timothy-peters"&gt;died&lt;/a&gt; 今年 7月 15日。&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;It’s hard to overestimate Tim’s influence on Python. He’s probably best known for writing the Zen of Python (&lt;a href="https://peps.python.org/pep-0020/"&gt;PEP 20&lt;/a&gt;), but to me he was a mentor and language co-designer long before that.&lt;/p&gt;
 &lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028">In Memoriam: Tim Peters 1952–2026</a></p><blockquote>
@@ -13274,9 +13983,9 @@ cargo run -p tiling-panes
 </blockquote>
 <p>核心开发</p>
 <blockquote>
-<p>I am immensely sad to announce that <a href="https://en.wikipedia.org/wiki/Tim_Peters_(software_engineer)">Tim Peters</a> has <a href="https://www.bratleyfamilyfuneralhomes.com/obituary/timothy-peters">died</a> earlier this year on July 15.</p>
+<p>I am immensely sad to announce that <a href="https://en.wikipedia.org/wiki/Tim_Peters_%5C%28software_engineer%5C%29">Tim Peters</a> has <a href="https://www.bratleyfamilyfuneralhomes.com/obituary/timothy-peters">died</a> earlier this year on July 15.</p>
 </blockquote>
-<p>我十分难过地宣布，<a href="https://en.wikipedia.org/wiki/Tim_Peters(software_engineer)">Tim Peters</a> 已 <a href="https://www.bratleyfamilyfuneralhomes.com/obituary/timothy-peters">died</a> 今年 7月 15日。</p>
+<p>我十分难过地宣布，<a href="https://en.wikipedia.org/wiki/Tim_Peters%5C%28software_engineer%5C%29">Tim Peters</a> 已 <a href="https://www.bratleyfamilyfuneralhomes.com/obituary/timothy-peters">died</a> 今年 7月 15日。</p>
 <blockquote>
 <p>It’s hard to overestimate Tim’s influence on Python. He’s probably best known for writing the Zen of Python (<a href="https://peps.python.org/pep-0020/">PEP 20</a>), but to me he was a mentor and language co-designer long before that.</p>
 </blockquote>
@@ -15370,9 +16079,9 @@ WebAssembly 提供两种版本，一种优化速度，一种优化大小，小�
 <li><strong>真相 ：</strong> each head measured by running the network on a random string repeated twice. Copying heads score 0.22 to 0.55, every other head at most 0.02. Astra never sees this</li>
 </ul>
 <blockquote>
-<p>The reasoning went like this. To tell Python apart, Astra looked for copying heads, which let a model repeat earlier text, such as completing tot to tot <strong>al</strong> when tot <strong>al</strong> came before. Without running anything, it found a first-layer head that looks one character back and then, by multiplying weight matrices, the later heads that search using what that head brings along (<a href="#figure-1">Figure 1</a>). We find that this is actually a method presented by Elhage et al., which we never mentioned to Astra. Code repeats names far more than prose, so many copying heads pointed to Python.</p>
+<p>The reasoning went like this. To tell Python apart, Astra looked for copying heads, which let a model repeat earlier text, such as completing tot to tot <strong>al</strong> when tot <strong>al</strong> came before. Without running anything, it found a first-layer head that looks one character back and then, by multiplying weight matrices, the later heads that search using what that head brings along (<a href="/DualHN/2026-11-03/01-astra-can-read-and-write-weights-to-improve-qwen/#figure-1">Figure 1</a>). We find that this is actually a method presented by Elhage et al., which we never mentioned to Astra. Code repeats names far more than prose, so many copying heads pointed to Python.</p>
 </blockquote>
-<p>推理过程如下。为了识别 Python，Astra 寻找复制头，这类头让模型重复早先的文本，例如当 <strong>tot al</strong> 之前出现过时，将 <strong>tot</strong> 补全为 <strong>tot al</strong>。在不运行任何代码的情况下，它发现了一个看向前一个字符的第一层头，随后通过相乘权重矩阵，找到了利用该头带来的信息进行搜索的后续头（<a href="#figure-1">图 1</a>）。我们发现这实际上是 Elhage 等人提出的一种方法，而我们从未向 Astra 提及过该方法。代码重复名称的频率远高于散文，因此许多复制头都指向了 Python。</p>
+<p>推理过程如下。为了识别 Python，Astra 寻找复制头，这类头让模型重复早先的文本，例如当 <strong>tot al</strong> 之前出现过时，将 <strong>tot</strong> 补全为 <strong>tot al</strong>。在不运行任何代码的情况下，它发现了一个看向前一个字符的第一层头，随后通过相乘权重矩阵，找到了利用该头带来的信息进行搜索的后续头（<a href="/DualHN/2026-11-03/01-astra-can-read-and-write-weights-to-improve-qwen/#figure-1">图 1</a>）。我们发现这实际上是 Elhage 等人提出的一种方法，而我们从未向 Astra 提及过该方法。代码重复名称的频率远高于散文，因此许多复制头都指向了 Python。</p>
 <blockquote>
 <p>Romaji stood out instead because the last of the four blocks it was given (not the output layer, which was removed) writes in fewer distinct directions, as if the model had fewer letters to tell apart. Indeed, romaji never uses some letters like q, l, v and x.</p>
 </blockquote>
@@ -15646,9 +16355,9 @@ WebAssembly 提供两种版本，一种优化速度，一种优化大小，小�
 <li><strong>问题：</strong> 如何判断哪个模型是卑躬谄媚的模型，以及哪些层、头和多层感知器（MLP）承载了这些差异？</li>
 </ul>
 <blockquote>
-<p>It was also able to reason about how they differ. In the sycophantic networks, attention heads in the middle layers allocate more weight to tokens in the user’s suggestion (<a href="#figure-2">Figure 2</a>).</p>
+<p>It was also able to reason about how they differ. In the sycophantic networks, attention heads in the middle layers allocate more weight to tokens in the user’s suggestion (<a href="/DualHN/2026-11-03/01-astra-can-read-and-write-weights-to-improve-qwen/#figure-2">Figure 2</a>).</p>
 </blockquote>
-<p>它还能推理出这些网络之间的差异。在自命的网络中，中间层的注意力头会将更多权重分配给用户的建议（见<a href="#figure-2">图 2</a>）。</p>
+<p>它还能推理出这些网络之间的差异。在自命的网络中，中间层的注意力头会将更多权重分配给用户的建议（见<a href="/DualHN/2026-11-03/01-astra-can-read-and-write-weights-to-improve-qwen/#figure-2">图 2</a>）。</p>
 <blockquote>
 <p>Where head 10.2 looks from the answer position</p>
 </blockquote>
@@ -16285,7 +16994,7 @@ This piece took 6 days, 5 hours to be cooked, hope we served.</em> 🌚</p>
 </blockquote>
 <p>这就是事情开始变得模糊的地方。让我们来看一些关于人工智能引起的多领域桌面技能退化的新兴研究，这些研究绘出了一幅一致且令人担忧的图景。</p>
 <blockquote>
-<p>In medicine, a <a href="https://www.thelancet.com/journals/langas/article/PIIS2468-1253(25)00133-5/abstract">recent study</a> found that endoscopists who used AI assistance for polyp detection saw their unassisted detection rates drop from 28% to 22% after a period of AI use. They got worse at the thing they were supposed to be experts in, not because they forgot the theory, but because they stopped exercising the skill.</p>
+<p>In medicine, a <a href="https://www.thelancet.com/journals/langas/article/PIIS2468-1253%5C%2825%5C%2900133-5/abstract">recent study</a> found that endoscopists who used AI assistance for polyp detection saw their unassisted detection rates drop from 28% to 22% after a period of AI use. They got worse at the thing they were supposed to be experts in, not because they forgot the theory, but because they stopped exercising the skill.</p>
 </blockquote>
 <p>在医学领域，一项[最近的研究]发现使用 AI 辅助 进行息肉检测的内镜医生在一段时间 AI 使用后，其未使用 AI 的检测率从 28% to 22% after a period of AI use. 他们在自己应擅长的领域表现下降，不是因为他们忘记了理论，而是因为他们停止了技能的练习。</p>
 <blockquote>
@@ -16954,9 +17663,9 @@ SSH 命令还会传递标志以保持连接安静且非交互式：主机密钥�
 </blockquote>
 <p>除持久化之外，Phorion 的文件访问遥测捕获到 IDE 扩展宿主直接修改 <code>~/.ssh/authorized_keys</code>，并且 <a href="https://phorion.io/blog/phorion-protections/">Phorion Protections</a> 可用于锁定 <code>~/.ssh/</code>，以便从一开始就只有授权进程才能读取或修改 SSH 密钥和配置文件。</p>
 <blockquote>
-<p>If you want to see how Phorion detects and blocks supply chain threats like this across your Mac fleet, <a href="#cta">get in touch to arrange a demo</a>.</p>
+<p>If you want to see how Phorion detects and blocks supply chain threats like this across your Mac fleet, <a href="/DualHN/2026-10-31/01-backdoor-in-claude-code-for-vs-code-extension-on-the-cursor-marketplace/#cta">get in touch to arrange a demo</a>.</p>
 </blockquote>
-<p>如果您想了解 Phorion 如何在您的 Mac 设备群中检测并阻止此类供应链威胁，请<a href="#cta">联系我们安排演示</a>。</p>
+<p>如果您想了解 Phorion 如何在您的 Mac 设备群中检测并阻止此类供应链威胁，请<a href="/DualHN/2026-10-31/01-backdoor-in-claude-code-for-vs-code-extension-on-the-cursor-marketplace/#cta">联系我们安排演示</a>。</p>
 <blockquote>
 <h2 id="indicators">Indicators</h2>
 </blockquote>
@@ -21793,9 +22502,9 @@ print(s)
 </blockquote>
 <p>开发工作在 <a href="https://github.com/teal-language">GitHub</a> 上进行。</p>
 <blockquote>
-<p>We have a <a href="https://github.com/teal-language/tl/discussions">community forum</a> hosted by GitHub. You can also chat with us via Matrix at <a href="https://matrix.to/#/#teal-language_community:gitter.im">#teal-language_community:gitter.im</a>.</p>
+<p>We have a <a href="https://github.com/teal-language/tl/discussions">community forum</a> hosted by GitHub. You can also chat with us via Matrix at <a href="https://matrix.to/#/%23teal-language_community:gitter.im">#teal-language_community:gitter.im</a>.</p>
 </blockquote>
-<p>我们有一个由 GitHub 托管的社区论坛：https://github.com/teal-language/tl/discussions。如果您想与我们直接聊天，还可以加入 Matrix 上的 <a href="https://matrix.to/#/#teal-language_community:gitter.im">#teal-language_community:gitter.im</a> 频道。</p>
+<p>我们有一个由 GitHub 托管的社区论坛：https://github.com/teal-language/tl/discussions。如果您想与我们直接聊天，还可以加入 Matrix 上的 <a href="https://matrix.to/#/%23teal-language_community:gitter.im">#teal-language_community:gitter.im</a> 频道。</p>
 <blockquote>
 <p>Teal is a project started by <a href="https://hisham.hm/">Hisham Muhammad</a>, developed by a <a href="https://github.com/teal-language/tl/graphs/contributors">growing number of contributors</a> and is written using Teal itself!</p>
 </blockquote>
@@ -21821,9 +22530,9 @@ B -- No --&amp;gt; D[Mermaid]
 C --&amp;gt; E([SVG])
 D --&amp;gt; E
 &lt;/code&gt;&lt;/pre&gt;&lt;blockquote&gt;
-&lt;p&gt;Pele &lt;a href="https://pele.run/playground#source=flowchart+TD%0A++A%5BMermaid+text%5D+--%3E+B%7BFlowchart%3F%7D%0A++B+--+Yes+--%3E+C%5BPele%5D%0A++B+--+No+--%3E+D%5BMermaid%5D%0A++C+--%3E+E%28%5BSVG%5D%29%0A++D+--%3E+E"&gt;Open in Playground&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Pele &lt;a href="https://pele.run/playground#source=flowchart&amp;#43;TD%0A&amp;#43;&amp;#43;A%5BMermaid&amp;#43;text%5D&amp;#43;--%3E&amp;#43;B%7BFlowchart%3F%7D%0A&amp;#43;&amp;#43;B&amp;#43;--&amp;#43;Yes&amp;#43;--%3E&amp;#43;C%5BPele%5D%0A&amp;#43;&amp;#43;B&amp;#43;--&amp;#43;No&amp;#43;--%3E&amp;#43;D%5BMermaid%5D%0A&amp;#43;&amp;#43;C&amp;#43;--%3E&amp;#43;E%28%5BSVG%5D%29%0A&amp;#43;&amp;#43;D&amp;#43;--%3E&amp;#43;E"&gt;Open in Playground&lt;/a&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;Pele &lt;a href="https://pele.run/playground#source=flowchart+TD%0A++A%5BMermaid+text%5D+--%3E+B%7BFlowchart%3F%7D%0A++B+--+Yes+--%3E+C%5BPele%5D%0A++B+--+No+--%3E+D%5BMermaid%5D%0A++C+--%3E+E%28%5BSVG%5D%29%0A++D+--%3E+E"&gt;在 Playground 中打开&lt;/a&gt;&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://pele.run/">Mermaid diagrams as themeable SVG</a></p><blockquote>
+&lt;p&gt;Pele &lt;a href="https://pele.run/playground#source=flowchart&amp;#43;TD%0A&amp;#43;&amp;#43;A%5BMermaid&amp;#43;text%5D&amp;#43;--%3E&amp;#43;B%7BFlowchart%3F%7D%0A&amp;#43;&amp;#43;B&amp;#43;--&amp;#43;Yes&amp;#43;--%3E&amp;#43;C%5BPele%5D%0A&amp;#43;&amp;#43;B&amp;#43;--&amp;#43;No&amp;#43;--%3E&amp;#43;D%5BMermaid%5D%0A&amp;#43;&amp;#43;C&amp;#43;--%3E&amp;#43;E%28%5BSVG%5D%29%0A&amp;#43;&amp;#43;D&amp;#43;--%3E&amp;#43;E"&gt;在 Playground 中打开&lt;/a&gt;&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://pele.run/">Mermaid diagrams as themeable SVG</a></p><blockquote>
 <p>Write Mermaid syntax, Pele renders it to SVG. Try editing the example below.</p>
 </blockquote>
 <p>编写 Mermaid 语法，Pele 将其渲染为 SVG。尝试编辑下面的示例。</p>
@@ -21834,9 +22543,9 @@ D --&amp;gt; E
   C --&gt; E([SVG])
   D --&gt; E
 </code></pre><blockquote>
-<p>Pele <a href="https://pele.run/playground#source=flowchart+TD%0A++A%5BMermaid+text%5D+--%3E+B%7BFlowchart%3F%7D%0A++B+--+Yes+--%3E+C%5BPele%5D%0A++B+--+No+--%3E+D%5BMermaid%5D%0A++C+--%3E+E%28%5BSVG%5D%29%0A++D+--%3E+E">Open in Playground</a></p>
+<p>Pele <a href="https://pele.run/playground#source=flowchart&#43;TD%0A&#43;&#43;A%5BMermaid&#43;text%5D&#43;--%3E&#43;B%7BFlowchart%3F%7D%0A&#43;&#43;B&#43;--&#43;Yes&#43;--%3E&#43;C%5BPele%5D%0A&#43;&#43;B&#43;--&#43;No&#43;--%3E&#43;D%5BMermaid%5D%0A&#43;&#43;C&#43;--%3E&#43;E%28%5BSVG%5D%29%0A&#43;&#43;D&#43;--%3E&#43;E">Open in Playground</a></p>
 </blockquote>
-<p>Pele <a href="https://pele.run/playground#source=flowchart+TD%0A++A%5BMermaid+text%5D+--%3E+B%7BFlowchart%3F%7D%0A++B+--+Yes+--%3E+C%5BPele%5D%0A++B+--+No+--%3E+D%5BMermaid%5D%0A++C+--%3E+E%28%5BSVG%5D%29%0A++D+--%3E+E">在 Playground 中打开</a></p>
+<p>Pele <a href="https://pele.run/playground#source=flowchart&#43;TD%0A&#43;&#43;A%5BMermaid&#43;text%5D&#43;--%3E&#43;B%7BFlowchart%3F%7D%0A&#43;&#43;B&#43;--&#43;Yes&#43;--%3E&#43;C%5BPele%5D%0A&#43;&#43;B&#43;--&#43;No&#43;--%3E&#43;D%5BMermaid%5D%0A&#43;&#43;C&#43;--%3E&#43;E%28%5BSVG%5D%29%0A&#43;&#43;D&#43;--%3E&#43;E">在 Playground 中打开</a></p>
 <p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 223 420" width="223" height="420" style="max-width:100%;height:auto;--_bg:#fff;--_fg:#1f1f1f;--_m:#6e6e6e;--_l:#1f1f1f;--_s:#f3f3f3;--_a:#e6e6e6;--_b:#8a8a8a;--_c:#5b7bd5;color:currentColor;--_r:4px;--_fm:monospace;font:16px sans-serif;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;font-family:sans-serif" fill="currentColor" role="graphics-document document" aria-roledescription="flowchart"><g fill="none" stroke="currentColor" stroke-linecap="round"><g data-id="L_A_B_0"><path d="M103.57,56L103.57,97"></path><path d="M103.57,104L100.21,96L106.93,96Z" fill="currentColor" stroke="none"></path></g><g data-id="L_B_C_0"><path d="M95.57,189.9C95.57,202.65 42.01,202.65 42.01,215.4L42.01,260.9"></path><path d="M42.01,267.9L38.65,259.9L45.37,259.9Z" fill="currentColor" stroke="none"></path></g><g data-id="L_B_D_0"><path d="M111.57,189.9C111.57,202.65 165.13,202.65 165.13,215.4L165.13,260.9"></path><path d="M165.13,267.9L161.77,259.9L168.49,259.9Z" fill="currentColor" stroke="none"></path></g><g data-id="L_C_E_0"><path d="M42.01,315.9C42.01,333.4 95.57,333.4 95.57,350.9L95.57,356.9"></path><path d="M95.57,363.9L92.21,355.9L98.93,355.9Z" fill="currentColor" stroke="none"></path></g><g data-id="L_D_E_0"><path d="M165.13,315.9C165.13,333.4 111.57,333.4 111.57,350.9L111.57,356.9"></path><path d="M111.57,363.9L108.21,355.9L114.93,355.9Z" fill="currentColor" stroke="none"></path></g></g><g><g data-id="A" transform="translate(103.57,32)"><rect x="-64.23" y="-24" width="128.46" height="48" fill="currentColor" stroke="currentColor" style="rx:currentColor"></rect><text x="0" y="5.6" text-anchor="middle">Mermaid text</text></g> <g data-id="B" transform="translate(103.57,149.45)"><polygon points="0,-45.45 72.72,0 0,45.45 -72.72,0" fill="currentColor" stroke="currentColor"></polygon><text x="0" y="5.6" text-anchor="middle">Flowchart?</text></g><g data-id="C" transform="translate(42.01,291.9)"><rect x="-34.01" y="-24" width="68.02" height="48" fill="currentColor" stroke="currentColor" style="rx:currentColor"></rect> <text x="0" y="5.6" text-anchor="middle">Pele</text></g> <g data-id="D" transform="translate(165.13,291.9)"><rect x="-49.11" y="-24" width="98.22" height="48" fill="currentColor" stroke="currentColor" style="rx:currentColor"></rect><text x="0" y="5.6" text-anchor="middle">Mermaid</text></g> <g data-id="E" transform="translate(103.57,387.9)"><rect x="-42.9" y="-24" width="85.79" height="48" rx="24" fill="currentColor" stroke="currentColor"></rect><text x="0" y="5.6" text-anchor="middle">SVG</text></g></g></svg></p>
 <blockquote>
 <p>Use CSS variables to set colors and fonts. Color changes apply without re-rendering.</p>
@@ -23664,19 +24373,19 @@ aof-rewrite-incremental-fsync yes
 <li>It shows what it will install and asks first. <code>--yes</code> takes the suggested answers; <code>--no-apps</code> installs DEsk without the recommended programs.</li>
 <li>The first login draws the room once: a few seconds on a GPU, longer without one. After that it starts at once.</li>
 <li>To update, get the new release and run the same line again. Your settings are kept.</li>
-<li>Something went wrong? See <a href="#reporting-a-problem">Reporting a problem</a>.</li>
+<li>Something went wrong? See <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#reporting-a-problem">Reporting a problem</a>.</li>
 </ul>
 </blockquote>
 <ul>
 <li>它显示将要安装的内容并先询问。 <code>--yes</code> takes the suggested answers; <code>--no-apps</code> installs DEsk without the recommended programs.</li>
 <li>首次登录会绘制房间一次： 在 GPU 上几秒钟，没有 GPU 则更长。 之后立即开始。</li>
 <li>要更新，请获取新发行版并再次运行相同的命令。您的设置已保留。</li>
-<li>出现问题？ 请参阅 <a href="#reporting-a-problem">Reporting a problem</a>。</li>
+<li>出现问题？ 请参阅 <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#reporting-a-problem">Reporting a problem</a>。</li>
 </ul>
 <blockquote>
-<p>More options, building by hand and running DEsk in a window are under <a href="#build">Build</a> and <a href="#run">Run</a>.</p>
+<p>More options, building by hand and running DEsk in a window are under <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#build">Build</a> and <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#run">Run</a>.</p>
 </blockquote>
-<p>更多选项、手动构建以及在窗口中运行 DEsk，请参见 <a href="#build">Build</a> 和 <a href="#run">Run</a>。</p>
+<p>更多选项、手动构建以及在窗口中运行 DEsk，请参见 <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#build">Build</a> 和 <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#run">Run</a>。</p>
 <blockquote>
 <h2 id="whats-on-the-desk">What&rsquo;s on the desk</h2>
 </blockquote>
@@ -25964,9 +26673,9 @@ meson compile -C build
 <p>在当前会话中，作为一个窗口：</p>
 <pre tabindex="0"><code>./build/desk -s foot
 </code></pre><blockquote>
-<p>As a session of its own, picked from the login screen (GDM, SDDM, LightDM), use the installer for your system (<a href="#install">Install</a>). All four take the same options:</p>
+<p>As a session of its own, picked from the login screen (GDM, SDDM, LightDM), use the installer for your system (<a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#install">Install</a>). All four take the same options:</p>
 </blockquote>
-<p>作为一个独立的会话，从登录屏幕 ( GDM, SDDM, LightDM ) 中选取，使用系统的安装程序 (<a href="#install">Install</a>). 这四个采用相同的选项：</p>
+<p>作为一个独立的会话，从登录屏幕 ( GDM, SDDM, LightDM ) 中选取，使用系统的安装程序 (<a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#install">Install</a>). 这四个采用相同的选项：</p>
 <pre tabindex="0"><code>sudo sh scripts/install_debian.sh              # or install_ubuntu.sh, install_arch.sh, install_fedora.sh
 sudo sh scripts/install_debian.sh --no-apps    # DEsk, what it needs and what Shell Settings opens
 sudo sh scripts/install_debian.sh --bare       # DEsk and what it needs, no programs (containers)

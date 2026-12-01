@@ -283,7 +283,7 @@ This piece took 6 days, 5 hours to be cooked, hope we served.</em> 🌚</p>
 </blockquote>
 <p>这就是事情开始变得模糊的地方。让我们来看一些关于人工智能引起的多领域桌面技能退化的新兴研究，这些研究绘出了一幅一致且令人担忧的图景。</p>
 <blockquote>
-<p>In medicine, a <a href="https://www.thelancet.com/journals/langas/article/PIIS2468-1253(25)00133-5/abstract">recent study</a> found that endoscopists who used AI assistance for polyp detection saw their unassisted detection rates drop from 28% to 22% after a period of AI use. They got worse at the thing they were supposed to be experts in, not because they forgot the theory, but because they stopped exercising the skill.</p>
+<p>In medicine, a <a href="https://www.thelancet.com/journals/langas/article/PIIS2468-1253%5C%2825%5C%2900133-5/abstract">recent study</a> found that endoscopists who used AI assistance for polyp detection saw their unassisted detection rates drop from 28% to 22% after a period of AI use. They got worse at the thing they were supposed to be experts in, not because they forgot the theory, but because they stopped exercising the skill.</p>
 </blockquote>
 <p>在医学领域，一项[最近的研究]发现使用 AI 辅助 进行息肉检测的内镜医生在一段时间 AI 使用后，其未使用 AI 的检测率从 28% to 22% after a period of AI use. 他们在自己应擅长的领域表现下降，不是因为他们忘记了理论，而是因为他们停止了技能的练习。</p>
 <blockquote>
@@ -952,9 +952,9 @@ SSH 命令还会传递标志以保持连接安静且非交互式：主机密钥�
 </blockquote>
 <p>除持久化之外，Phorion 的文件访问遥测捕获到 IDE 扩展宿主直接修改 <code>~/.ssh/authorized_keys</code>，并且 <a href="https://phorion.io/blog/phorion-protections/">Phorion Protections</a> 可用于锁定 <code>~/.ssh/</code>，以便从一开始就只有授权进程才能读取或修改 SSH 密钥和配置文件。</p>
 <blockquote>
-<p>If you want to see how Phorion detects and blocks supply chain threats like this across your Mac fleet, <a href="#cta">get in touch to arrange a demo</a>.</p>
+<p>If you want to see how Phorion detects and blocks supply chain threats like this across your Mac fleet, <a href="/DualHN/2026-10-31/01-backdoor-in-claude-code-for-vs-code-extension-on-the-cursor-marketplace/#cta">get in touch to arrange a demo</a>.</p>
 </blockquote>
-<p>如果您想了解 Phorion 如何在您的 Mac 设备群中检测并阻止此类供应链威胁，请<a href="#cta">联系我们安排演示</a>。</p>
+<p>如果您想了解 Phorion 如何在您的 Mac 设备群中检测并阻止此类供应链威胁，请<a href="/DualHN/2026-10-31/01-backdoor-in-claude-code-for-vs-code-extension-on-the-cursor-marketplace/#cta">联系我们安排演示</a>。</p>
 <blockquote>
 <h2 id="indicators">Indicators</h2>
 </blockquote>

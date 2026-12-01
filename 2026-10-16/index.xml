@@ -84,19 +84,19 @@
 <li>It shows what it will install and asks first. <code>--yes</code> takes the suggested answers; <code>--no-apps</code> installs DEsk without the recommended programs.</li>
 <li>The first login draws the room once: a few seconds on a GPU, longer without one. After that it starts at once.</li>
 <li>To update, get the new release and run the same line again. Your settings are kept.</li>
-<li>Something went wrong? See <a href="#reporting-a-problem">Reporting a problem</a>.</li>
+<li>Something went wrong? See <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#reporting-a-problem">Reporting a problem</a>.</li>
 </ul>
 </blockquote>
 <ul>
 <li>它显示将要安装的内容并先询问。 <code>--yes</code> takes the suggested answers; <code>--no-apps</code> installs DEsk without the recommended programs.</li>
 <li>首次登录会绘制房间一次： 在 GPU 上几秒钟，没有 GPU 则更长。 之后立即开始。</li>
 <li>要更新，请获取新发行版并再次运行相同的命令。您的设置已保留。</li>
-<li>出现问题？ 请参阅 <a href="#reporting-a-problem">Reporting a problem</a>。</li>
+<li>出现问题？ 请参阅 <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#reporting-a-problem">Reporting a problem</a>。</li>
 </ul>
 <blockquote>
-<p>More options, building by hand and running DEsk in a window are under <a href="#build">Build</a> and <a href="#run">Run</a>.</p>
+<p>More options, building by hand and running DEsk in a window are under <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#build">Build</a> and <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#run">Run</a>.</p>
 </blockquote>
-<p>更多选项、手动构建以及在窗口中运行 DEsk，请参见 <a href="#build">Build</a> 和 <a href="#run">Run</a>。</p>
+<p>更多选项、手动构建以及在窗口中运行 DEsk，请参见 <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#build">Build</a> 和 <a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#run">Run</a>。</p>
 <blockquote>
 <h2 id="whats-on-the-desk">What&rsquo;s on the desk</h2>
 </blockquote>
@@ -2384,9 +2384,9 @@ meson compile -C build
 <p>在当前会话中，作为一个窗口：</p>
 <pre tabindex="0"><code>./build/desk -s foot
 </code></pre><blockquote>
-<p>As a session of its own, picked from the login screen (GDM, SDDM, LightDM), use the installer for your system (<a href="#install">Install</a>). All four take the same options:</p>
+<p>As a session of its own, picked from the login screen (GDM, SDDM, LightDM), use the installer for your system (<a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#install">Install</a>). All four take the same options:</p>
 </blockquote>
-<p>作为一个独立的会话，从登录屏幕 ( GDM, SDDM, LightDM ) 中选取，使用系统的安装程序 (<a href="#install">Install</a>). 这四个采用相同的选项：</p>
+<p>作为一个独立的会话，从登录屏幕 ( GDM, SDDM, LightDM ) 中选取，使用系统的安装程序 (<a href="/DualHN/2026-10-16/01-wayland-desktop-for-linux-with-skeuomorphic-design/#install">Install</a>). 这四个采用相同的选项：</p>
 <pre tabindex="0"><code>sudo sh scripts/install_debian.sh              # or install_ubuntu.sh, install_arch.sh, install_fedora.sh
 sudo sh scripts/install_debian.sh --no-apps    # DEsk, what it needs and what Shell Settings opens
 sudo sh scripts/install_debian.sh --bare       # DEsk and what it needs, no programs (containers)
