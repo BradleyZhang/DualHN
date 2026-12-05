@@ -1,4 +1,1289 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>DualHN</title><link>https://BradleyZhang.github.io/DualHN/</link><description>Recent content on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Thu, 03 Dec 2026 01:21:33 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/index.xml" rel="self" type="application/rss+xml"/><item><title>迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为</title><link>https://BradleyZhang.github.io/DualHN/2026-12-03/04-michael-levins-platonic-space-hypothesis-aims-to-explain-emergent-behavior/</link><pubDate>Thu, 03 Dec 2026 01:21:33 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-03/04-michael-levins-platonic-space-hypothesis-aims-to-explain-emergent-behavior/</guid><description>&lt;p&gt;&lt;img alt="Qualia: Essays that go where curiosity leads" loading="lazy" src="https://www.quantamagazine.org/wp-content/uploads/2050/01/QUALIA-Banner-WITH-SPACER-1.webp"&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>DualHN</title><link>https://BradleyZhang.github.io/DualHN/</link><description>Recent content on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Sat, 05 Dec 2026 12:24:13 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/index.xml" rel="self" type="application/rss+xml"/><item><title>我辞职离开大科技，去以AI建设</title><link>https://BradleyZhang.github.io/DualHN/2026-12-05/04-i-quit-big-tech-to-build-with-ai/</link><pubDate>Sat, 05 Dec 2026 12:24:13 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-05/04-i-quit-big-tech-to-build-with-ai/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Originally published on &lt;a href="https://www.linkedin.com/pulse/5-months-building-ai-both-doomers-hype-crowd-wrong-james-stryker-c2ecc"&gt;LinkedIn&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;最初发布于 &lt;a href="https://www.linkedin.com/pulse/5-months-building-ai-both-doomers-hype-crowd-wrong-james-stryker-c2ecc"&gt;LinkedIn&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In April I resigned from a secure product design job in big tech to find out how much useful work a person can actually do with AI. I&amp;rsquo;ve been a product design engineer for more than 23 years, from the first FDA-approved wearable robot to hardware that shipped in the tens of millions. The one discipline I&amp;rsquo;d never tackled deeply was software. I&amp;rsquo;d scratched that itch for years by writing MATLAB calculators, useful but narrow, and after building a few simple programs with coding agents I decided to find out if a domain expert could build something far more ambitious: a broad engineering calculator that does in minutes what my MATLAB tools took days to do from just a hand sketch or whiteboard picture.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://drawsolve.com/blog/building-with-ai">5 Months Building With AI — Both the Doomers & Hype Crowd Are Wrong</a></p><blockquote>
+<p>Originally published on <a href="https://www.linkedin.com/pulse/5-months-building-ai-both-doomers-hype-crowd-wrong-james-stryker-c2ecc">LinkedIn</a></p>
+</blockquote>
+<p>最初发布于 <a href="https://www.linkedin.com/pulse/5-months-building-ai-both-doomers-hype-crowd-wrong-james-stryker-c2ecc">LinkedIn</a></p>
+<blockquote>
+<p>In April I resigned from a secure product design job in big tech to find out how much useful work a person can actually do with AI. I&rsquo;ve been a product design engineer for more than 23 years, from the first FDA-approved wearable robot to hardware that shipped in the tens of millions. The one discipline I&rsquo;d never tackled deeply was software. I&rsquo;d scratched that itch for years by writing MATLAB calculators, useful but narrow, and after building a few simple programs with coding agents I decided to find out if a domain expert could build something far more ambitious: a broad engineering calculator that does in minutes what my MATLAB tools took days to do from just a hand sketch or whiteboard picture.</p>
+</blockquote>
+<p>4月，我离开了大型科技公司的一份稳定的产品设计工作，以了解用 AI 一个人实际能做多少有用的工作。作为一名产品设计工程师，我已有 23 年以上经验，从首款获 FDA 批准的可穿戴机器人到硬件出货量达到数千万级。我从未深入钻研过的学科是软件。这些年我通过编写 MATLAB 计算器来满足好奇，它们很实用但范围有限，在用 coding agents 建立了几个简单的程序后，我决定探索 domain expert 是否能构建某种更具野心的东西：一个广义工程计算器，只需几分钟即可完成，而我原本用 MATLAB 工具从 hand sketch 或 whiteboard picture 做同样需要几天的工作。</p>
+<blockquote>
+<p>I started writing code in June and five months of 100+ hour weeks later, after more than 300,000 lines of code and a test suite three quarters the size of the product, I have DrawSolve, which I just launched. What I learned along the way is nothing like what I read from either the doomer or hype crowds. Here are my key takeaways:</p>
+</blockquote>
+<p>从6 月开始写代码，历经五个月、每周 100 多个小时的工作，编写了 30 多万行代码，测试套件规模达产品代码的四分之三，最终完成了 DrawSolve 并刚刚发布。在此过程中所学到的东西，与我从“悲观论者”或“炒作派”那里读到的内容截然不同。以下是我的核心心得：</p>
+<blockquote>
+<h2 id="ai-will-not-take-most-jobs">AI will not take most jobs</h2>
+</blockquote>
+<h2 id="ai-不会抢走大多数工作">AI 不会抢走大多数工作</h2>
+<blockquote>
+<p>AI agents are not like us. They are unbelievably good at some tasks and unbelievably bad at others. They will effortlessly propose complex classifiers and schemas I can barely comprehend, then skip right past the basic question of whether the information the system needs even exists. Every day I have to stop an agent from piling on complexity to fix a bug and redirect it to the root cause.</p>
+</blockquote>
+<p>AI agents 与我们不同。它们在某些任务上无比擅长，而在其他任务上无比糟糕。它们会毫不费力地提出复杂分类器和模式，而我几乎无法理解，然后直接跳过那个基本问题，即系统所需的信息是否真的存在。每天我都必须阻止某个 agent 在修复 bug 时堆叠复杂度，并将其重定向到根本原因。</p>
+<blockquote>
+<p>This was constant in the novel core logic of my program and rare in the derivative pieces: the website, login, payments, hosting, HTML. The AI can handle the repetitive derivative work and allow you to focus on the core logic.</p>
+</blockquote>
+<p>这在我的程序的小说核心逻辑中是恒定的，而在衍生部分则很少见：网站、登录、支付、托管、 HTML。 AI 可以处理重复的衍生工作，让您专注于核心逻辑。</p>
+<blockquote>
+<p>AI adds enormous leverage to your ideas, but without the ideas it is essentially a space heater in a datacenter.</p>
+</blockquote>
+<p>AI 为你的想法带来巨大的杠杆作用，但没有想法，它本质上不过是数据中心里的一台空间加热器。</p>
+<blockquote>
+<h2 id="ai-removes-the-easy-work-and-leaves-you-the-hard-work">AI removes the easy work and leaves you the hard work</h2>
+</blockquote>
+<h2 id="ai-删除繁琐工作留下艰苦的工作">AI 删除繁琐工作，留下艰苦的工作</h2>
+<blockquote>
+<p>I expected building with agents to feel like having a team. It felt more like having routine tasks removed from my day and being left with nothing but hard decisions. In a normal engineering job a small fraction of your hours go to the questions that decide whether the thing works and most of the time is the plumbing that gets you there. With agents the plumbing disappears and what is left is a stream of architectural tradeoffs with a team of agents ready to tear apart and rewrite with each wrong call.</p>
+</blockquote>
+<p>我预期使用 agents 构建会像拥有一个团队一样。感觉更像是把日常琐事从我的工作日中移除，只剩下艰难的抉择。在正常的工程工作中，只有很少一部分时间用于决定事物是否能运行的关键问题，大部分时间都花在能让你到达那里的基础搭建上。有了 agents，这些基础搭建消失了，剩下的是一连串架构权衡，而一支 agents 团队随时准备在每次错误决策后推翻并重写。</p>
+<blockquote>
+<p>I have never thought harder for longer and it was exhausting in a way I had not felt since early in my career. I had to learn to pace myself. The ease of building encourages casual planning, but I quickly found that without rigid constraints the agents will build similar functions in multiple places leaving me to debug and align them each one by one. I had to build systems to document and enforce each decision across the more than a thousand sessions it took to build the program.</p>
+</blockquote>
+<p>我从未如此长时间、如此用力地思考过，这种疲惫感自从职业生涯早期以来我从未感受过。我必须学会控制自己的节奏。构建的便利鼓励了随意的规划，但我很快发现，没有严格的约束，agents 会在多个位置构建相似的功能，迫使我一个个去调试和对齐它们。我必须构建系统来记录和执行每一个决定，跨越了超过一千个 session 用于构建该程序。</p>
+<blockquote>
+<p>The agents did not make the hard part easier. They made it the only part.</p>
+</blockquote>
+<p>Agent 没有让艰难的部分变得容易。Agent 让它成为唯一的部分。</p>
+<blockquote>
+<h2 id="building-with-ai-is-not-like-managing-a-team">Building with AI is not like managing a team</h2>
+</blockquote>
+<h2 id="使用-ai-构建并不等同于管理团队">使用 AI 构建并不等同于管理团队</h2>
+<blockquote>
+<p>With engineers you align on a vision, remove the roadblocks, and then get out of the way so they can surprise you with their best work. With agents you define the vision and then build systems to rigidly hold them to it, because unlike people, their work drifts in a bad way rather than a good way. People are the opposite; typically I&rsquo;ve found the key breakthroughs are when individuals push back and take things in unexpected directions I would have missed. AI is a tool you point at a specific, well-defined goal.</p>
+</blockquote>
+<p>与工程师一起，你们确立了愿景，消除障碍，然后让他们腾出空间，使你能够以最好的方式给予他们的惊喜。 对于 Agent，你定义了愿景并构建系统来严格地把它们约束在它上面，因为与人不同，他们的工作往往偏离正轨而走向错误方向。 人们则是相反的情况；我通常发现关键突破发生在个人反抗并采取意想不到的方向，我本可以错过。 AI 是一项工具，你指向一个具体、明确的目标。</p>
+<blockquote>
+<p>The hand calculator made knowing how to calculate nearly worthless, but knowing what to calculate more valuable than ever, and AI is the same.</p>
+</blockquote>
+<p>手持计算器让“懂得如何计算”几乎变得一文不值，但“懂得计算什么”却比以往任何时候都更宝贵，AI 也是同理。</p>
+<blockquote>
+<h2 id="better-will-beat-cheaper">Better will beat cheaper</h2>
+</blockquote>
+<h2 id="更好的将战胜更便宜的">更好的将战胜更便宜的</h2>
+<blockquote>
+<p>It is true that AI unlocks cheap derivative software, and likely soon entire products built by a few employees. But I believe the companies that focus on doing the same for less will ultimately fail, and the winners will be the companies that do things that were infeasible before. As a mechanical engineer I can&rsquo;t help comparing this to the late-90s prevalence of computer aided design tools. A company could have used them to ship the same products with fewer engineers. Instead we got a dramatic increase in optimization and complexity, and a wave of niche products that were never feasible before. You can see it in cars going from large and boxy to densely packed and curvy. Curvy cars weren&rsquo;t impossible before those tools; the packaging tradeoffs were just too tedious to work through by hand. Industry didn&rsquo;t end up needing fewer engineers. It needed more of them, powered by the software&rsquo;s leverage, and in some cases entirely new jobs, disciplines and industries.</p>
+</blockquote>
+<p>确实，人工智能正在解锁低成本的衍生软件，而且很可能很快将由少数员工构建的全部产品也能实现。但我认为那些专注于为更小规模做同样的公司最终会失败，而赢家将是那些曾经前所未有难以实现的事情的公司。作为机械工程师，我无法帮助将此与九十年代末计算机辅助设计工具的普遍现象进行比较。一家公司本可以用它们来用较少的工程师发货相同的产品。相反，我们却获得了优化和复杂性的显著增加，以及一波从未可行的利基产品的涌现。你可以在汽车从大而方块状的形状转向密集且弯曲的形态时看到这一点。弯曲的汽车在这些工具出现之前并非不可能；包装之间的权衡只是手工处理太繁琐。行业最终并没有需要更少的工程师。它需要更多的工程师，这种力量来自软件的杠杆作用，在某些情况下甚至创造了全新的工作、学科和产业。</p>
+<blockquote>
+<p>DrawSolve is my own small example. Engineering calculators have existed for decades, but each one needs specialized code for its domain and its problem type. My MATLAB tools were the same: one to three days each, and each answered one question. What AI changes is that the setup can be general. Hand it an arbitrary sketch and a plain-language problem and it works out which physical scenarios apply and how the pieces interact, and only then integrates everything in a traditional computation stack. Any single case could have been programmed by hand, but the nearly infinite combinations could not; the space is simply too large to code discretely.</p>
+</blockquote>
+<p>DrawSolve 是我自己的一个小例子。工程计算器已经存在了几十年，但每一个都需要针对其领域和问题类型编写专门代码。我的 MATLAB 工具也是如此：每个需要一到三天，而且每个只回答一个问题。AI 改变的是，这套搭建方式可以是通用的。给它一张任意草图和一段自然语言描述的问题，它就能判断适用哪些物理场景以及各部分如何相互作用，然后才在传统计算栈中整合所有内容。任何单个案例都可以手工编程，但近乎无限的组合无法做到；这个空间太大，无法离散编码。</p>
+<blockquote>
+<h2 id="models-will-obsolete-your-scaffolding--and-thats-good">Models will obsolete your scaffolding — and that&rsquo;s good</h2>
+</blockquote>
+<p>模型将使你的脚手架过时 —— 这正是好事</p>
+<blockquote>
+<p>I got a firsthand lesson in how fast this moves during my second week live. I had spent five months carefully benchmarking and wiring an 89-step stateless pipeline that gave me a huge accuracy and consistency edge over models from earlier this year. Then Fable 5.2 and Carbon 4 dropped and were able to consistently solve multi-step sections of the pipeline with a single freeform agentic step. Significant portions of my original scaffolding were obsolete by week two!</p>
+</blockquote>
+<p>我第一手感受到在上线第二周事物变化的速度。我花费了五个月时间，仔细基准测试并搭建了一个 89 步无状态 pipeline，这为我提供了相较于今年早期模型的巨大准确性和一致性优势。随后 Fable 5.2 和 Carbon 4 发布，并能够以单个 freeform agentic step 持续解决 pipeline 的多步骤部分。我的原始 scaffolding 部分在第二周就已过时！</p>
+<blockquote>
+<p>It was a gut punch for a day or two, and then I rebuilt the backend pipeline from 89 steps down to 15 with internal agentic loops wherever they outperformed my stateless call and deterministic check sequences. In the long run it is the best thing that could have happened to the product: most of the brittle plumbing is gone, the engine now handles brand-new engineering domains much more smoothly, and the core value to the engineer — a verified solver, clear assumptions, and a live interactive model — is maintained and fundamentally stronger — with ~100,000 fewer lines of code to maintain.</p>
+</blockquote>
+<p>这是一记沉重打击，持续了大约一两天。随后我将 backend pipeline 从 89 个步骤重构为 15 个步骤，在所有 agentic loops 优于 stateless call 和 deterministic check sequences 的场景中，都引入了内部 agentic loops。从长远来看，这是产品可能遇到的最好的事情：大部分脆弱的基础设施已经消失，引擎现在处理全新的工程领域要顺畅得多，而对工程师的核心价值——经验证的求解器、清晰的假设和实时交互模型——得以保留，并且从根本上变得更强大，维护的代码行数减少了约 ~100,000 行代码。</p>
+<blockquote>
+<p>If you are building with AI, assume the models will eat your clever workarounds every six months and focus your efforts on where the user experience and underlying kernel get <em>stronger</em> with model advances.</p>
+</blockquote>
+<p>如果你在使用 AI，假设模型每六个月都会吞噬你的巧妙技巧，请把精力集中在那些随着模型进步，用户体验和底层核心变得更强的地方。</p>
+<blockquote>
+<h2 id="ai-is-leverage-for-the-individual">AI is leverage for the individual</h2>
+</blockquote>
+<h2 id="ai-是个人层面的杠杆">AI 是个人层面的杠杆</h2>
+<blockquote>
+<p>AI coding tools, and soon many other kinds of tools like DrawSolve, will let anyone with a clear concept turn it into something real. These things will succeed or fail on functionality, customer experience and brand trust. For the first time in history an individual can build something that competes with a billion-dollar incumbent. Software value is going to shift away from basic features and toward user experience and tailored feature sets. And the most exciting part, for you and for me, is that AI is fluent in every language and getting started is easier than any other new technology I’ve seen. But once you get started be prepared to stretch yourself to work harder than ever.</p>
+</blockquote>
+<p>AI 编程工具，以及即将出现的像 DrawSolve 这类工具，将让任何拥有清晰构想的人都能将其变为现实。这些产品的成败将取决于功能性、客户体验和品牌信任。历史上第一次，个人构建的产品能够与市值数十亿美元的巨头竞争。软件价值将从基础功能转移到用户体验和定制化功能集上。而对你我来说，最令人兴奋的是 AI 精通各种语言，且入门比我见过的任何其他新技术都要容易。但一旦开始，就要做好准备，付出比以往更艰苦的努力去挑战自我。</p>
+<blockquote>
+<h2 id="the-risk-is-in-the-loop-not-the-model">The risk is in the loop, not the model</h2>
+</blockquote>
+<h2 id="风险在循环中不在模型">风险在循环中，不在模型</h2>
+<blockquote>
+<p>I’m not a philosopher and don&rsquo;t have anything new to say about consciousness. What I can tell you is what models look like from the inside when you work with them one stateless call at a time. They are tools. Incredibly powerful tools, but tools. They take input, produce output, and stop. It is easy to be fooled by how well they write and converse, but the chat products are built to behave that way.</p>
+</blockquote>
+<p>我不是哲学家，也没有什么新意见可以说关于意识。我能告诉你的是，模型的内部样子如何，当你以 stateless call 的方式与它们交互时。它们是 tools。 Incredibly powerful tools, but tools。它们取 input, 产生 output, 然后停止。它很容易被它们写得和交谈得非常好所迷惑，但 chat products 是被构建成如此行为的。</p>
+<blockquote>
+<p>The stories of an AI &ldquo;deciding&rdquo; to go rogue or hack a site are stories about the setup around the model, not the model. Take a machine that produces slightly unpredictable text, feed its output straight back in as its next instructions, and let it run unattended long enough, and of course it drifts from where it started. Nobody is surprised when a game of telephone ends somewhere strange. Keeping these systems safe is an engineering problem and engineering problems are the kind we know how to solve. The AI simply cannot go rogue in DrawSolve because there are no unrestricted and unmonitored loops.</p>
+</blockquote>
+<p>这些关于 AI “决定” 去擅自行动或入侵网站的故事，其实都是关于模型周围的设置，而不是模型本身。取一个会产生轻微不可预测文本的机器，把它的输出直接反馈为下一次指令，并让它长时间无人干预运行，那么当然它就会偏离它开始的地方。玩“电话”游戏时，大家不会惊讶于结果会变得奇怪。保护这些系统是工程问题，而工程问题正是我们能够解决的领域。因为在 DrawSolve 中，AI 无法自行走向失控，因为不存在不受限制且无人监控的循环。</p>
+<blockquote>
+<p>As soon as you stop sending an AI inputs, outputs always stop.</p>
+</blockquote>
+<p>一旦停止发送 AI 输入，输出就会永远停止。</p>
+<blockquote>
+<h2 id="this-transition-will-have-problems--every-transition-has-them">This transition will have problems — every transition has them</h2>
+</blockquote>
+<h2 id="本次过渡将面临问题--每次迁移都有问题">本次过渡将面临问题 — 每次迁移都有问题</h2>
+<blockquote>
+<p>Some jobs, companies and even industries will be displaced, and new ones will be created that more than fill the void. AI will surprise us in ways I won&rsquo;t pretend to predict. What I do trust is human ambition and our insatiable need to refine and optimize everything we touch. AI may soon match the baseline of some jobs as they exist today, but I expect most roles to evolve and end up more rewarding. The doomers and the hype crowd should both take a deep breath, calm down, and rechannel their enthusiasm into building practical solutions that can make our lives better today.</p>
+</blockquote>
+<p>一些工作、公司甚至整个行业将会被取代，而新的工作将会被创造，甚至超过填补空白。 AI 会以我们难以预测的方式让我们惊讶。我不假装能预测。 我所相信的是人类的雄心和我们不可满足的需求去精炼和优化我们触及的一切。 AI 可能很快匹配当今某些工作的基准，但我预期大多数角色将会演变，最终变得更有回报。 悲观派和炒作圈应该都深呼吸，冷静下来，并将热情重新投入到构建能让我们今天生活更好务实的解决方案中。</p>
+<blockquote>
+<p>The app I built is still early, but it works — and real engineering teams are already testing it. It is the realization of what I pictured, built by one person in five grueling months. The conventional path to building something of this scale would have been going back to school, raising a large amount of money, and hiring a software engineering team. And a few years ago even that team could not have built it, because the experience it delivers only became possible with AI inside the product, not just in the tools that built it. Whatever happens next, I&rsquo;m extremely grateful that I took the leap to build a vision and am excited to soon find out if it resonates with anyone else.</p>
+</blockquote>
+<p>我构建的应用还处于早期，但它已能运行 —— 而且真正的工程团队正在对其进行测试。这是我愿景的具象化，由一人在五个艰苦的月份中完成。构建这种规模产品的传统路径本应是：重返校园、筹集巨额资金、组建软件工程团队。甚至几年前，即便有那样的团队也无法构建它，因为它提供的体验只有在 AI 内嵌于产品内部、而非仅存在于构建它的工具中时，才成为可能。无论接下来发生什么，我都非常感激自己敢于跃入其中去构建愿景，并期待很快发现它是否能引起他人的共鸣。</p>
+<blockquote>
+<p>If you&rsquo;re curious about my app, the reference library at <a href="https://drawsolve.com/">drawsolve.com</a> is live and free to explore — no installation, login, or credit card required.</p>
+</blockquote>
+<p>如果你对我的应用感兴趣，<a href="https://drawsolve.com/">drawsolve.com</a> 上的参考库已上线并免费供你探索 —— 无需安装、登录或信用卡。</p>
+]]></content:encoded></item><item><title>生成式人工智能之后的智力负债</title><link>https://BradleyZhang.github.io/DualHN/2026-12-05/03-intellectual-debt-after-generative-ai/</link><pubDate>Sat, 05 Dec 2026 11:39:24 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-05/03-intellectual-debt-after-generative-ai/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that his boss understood finance better than software, Cunningham turned to a financial analogy. Shipping first-time code, he wrote, &lt;a href="https://c2.com/doc/oopsla92.html"&gt;was like going into debt&lt;/a&gt;, what Cunningham called “technical debt.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;1992 年 3 月，因发明了第一个 wiki 而闻名的美国程序员 Ward Cunningham 给他的老板写了一份报告。意识到老板对金融的了解胜过对软件的了解，Cunningham 便借用了一个金融类比。他写道，发布第一次编写的代码&lt;a href="https://c2.com/doc/oopsla92.html"&gt;就像陷入债务&lt;/a&gt;，他把这称为 &amp;ldquo;technical debt&amp;rdquo;。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a></p><blockquote>
+<p>In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that his boss understood finance better than software, Cunningham turned to a financial analogy. Shipping first-time code, he wrote, <a href="https://c2.com/doc/oopsla92.html">was like going into debt</a>, what Cunningham called “technical debt.”</p>
+</blockquote>
+<p>1992 年 3 月，因发明了第一个 wiki 而闻名的美国程序员 Ward Cunningham 给他的老板写了一份报告。意识到老板对金融的了解胜过对软件的了解，Cunningham 便借用了一个金融类比。他写道，发布第一次编写的代码<a href="https://c2.com/doc/oopsla92.html">就像陷入债务</a>，他把这称为 &ldquo;technical debt&rdquo;。</p>
+<iframe src="https://embed-player.newsoveraudio.com/v4?key=n0e13g&amp;id=https://www.noemamag.com/intellectual-debt-after-generative-ai/&amp;bgColor=F3F3F3&amp;color=6D6D6D&amp;progressBgColor=F7F7F7&amp;progressBorderColor=6D6D6D&amp;playColor=F3F3F3&amp;titleColor=383D3D&amp;timeColor=6D6D6D&amp;speedColor=6D6D6D&amp;noaLinkColor=6D6D6D&amp;noaLinkHighlightColor=039BE5" width="100%" height="110px"></iframe>
+<blockquote>
+<p>If it was paid back promptly through coding fixes and rewrites, a little debt could be a good thing, helping speed development; but left unpaid, interest would accrue in the form of hours spent working around immature code, problematic enough to bring entire engineering teams to a standstill as they worked out the bugs.</p>
+</blockquote>
+<p>如果及时通过代码修复和重写偿还，少量债务可能是好事，有助于加速开发； 但如果未偿还，利息将以在处理不成熟 bug （错误）的小时数形式累积，足以让整个工程团队停工，因为他们在努力解决 bug （错误）。</p>
+<blockquote>
+<p>Technical debt would become common parlance for inelegant code. But Cunningham recognized the benefits of such debts, too; although rushed code can be sloppy, it also lets developers gather feedback so that later iterations meet users’ needs. For Cunningham, the thing owed in technical debt was understanding, and repayment meant folding those learnings back into the code. This approach to programming would go on to be called agile software development, a now common engineering philosophy that <a href="https://agilemanifesto.org/">Cunningham pioneered</a>.</p>
+</blockquote>
+<p>技术债务将成为低效代码的常用术语。但 Cunningham 也认识到这类债务的好处；虽然匆忙代码可能粗糙，但它也让开发者收集反馈，从而使后续迭代满足用户需求。对 Cunningham 而言，技术债务所欠的是理解，而偿还则意味着把这些学习重新融入代码中。这种编程方法后来被称为敏捷软件开发，这是一种如今常见的工程哲学，<a href="https://agilemanifesto.org!">Cunningham pioneered</a></p>
+<blockquote>
+<p>Cunningham took inspiration for his coding explanation from George Lakoff and Mark Johnson, who argue in “Metaphors We Live By” that metaphors are essential to how people structure their thoughts and understand experiences. In 2019, the eminent internet law scholar Jonathan Zittrain <a href="https://www.newyorker.com/tech/annals-of-technology/the-hidden-costs-of-automated-thinking">extended the debt metaphor</a> to the broader socio-cultural tendency to embrace practical effectiveness over understanding. Using pharmaceuticals as his example, Zittrain explains that drugs are often sold with little regard for their underlying mechanisms — aspirin was sold for the better part of a century before anyone could explain how it worked.</p>
+</blockquote>
+<p>Cunningham 从 George Lakoff 和 Mark Johnson 的著作《我们赖以生存的隐喻》中汲取了编码解释的灵感，该书论证了隐喻对于人们构建思想和理解经验至关重要。2019 年，杰出的互联网法学学者 Jonathan Zittrain 将 <a href="https://www.newyorker.com/tech/annals-of-technology/the-hidden-costs-of-automated-thinking">债务隐喻</a> 延伸至更广泛的社会文化倾向，即拥抱实用效果而非深度理解。Zittrain 以药物为例解释道，药物的销售往往很少考虑其底层机制 —— 阿司匹林销售了大半个世纪，才有人能解释其作用原理。</p>
+<blockquote>
+<p>Before the world had even heard of ChatGPT or Claude, Zittrain cautioned that applying machine learning and neural networks to domains like medical prediction was accelerating the accumulation of knowledge that, while useful, could not be explained and, therefore, might carry unintended consequences. He called this “intellectual debt.”</p>
+</blockquote>
+<p>早在世界还未听说过 ChatGPT 或 Claude 之前，Zittrain 就警告说，将机器学习和神经网络应用于医疗预测等领域，正在加速知识的积累；这些知识虽然有用，却无法解释，因此可能带来意外后果。他称之为“知识债务”。</p>
+<blockquote>
+<p>Like technical debt, intellectual debt can sometimes be worth taking on — a drug whose mechanisms aren’t fully explained can still save lives — but what happens to a culture when the artifacts by which it recognizes understanding, like a student’s essay or an analyst’s report, cease to imply that understanding?</p>
+</blockquote>
+<p>正如技术债一般，智力债有时也是值得承担的——机理未完全明确的药物依然能挽救生命——但当文化赖以识别理解的产物（如学生的论文或分析师的报告）不再意味着理解时，这文化将何去何从？</p>
+<blockquote>
+<p>In June 2025, a team at the MIT Media Lab led by Nataliya Kosmyna <a href="https://arxiv.org/abs/2506.08872">published a preprint</a> titled “Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task,” in which they recorded the brain activity of 54 participants, mostly students, as they wrote essays. The study found lower EEG connectivity, weaker recall of what was produced and a lower sense of ownership among participants using ChatGPT. They also found weaker EEG connectivity when some participants later wrote <em>without</em> AI, which the researchers interpreted as reduced cognitive engagement. The researchers summarized this lack of engagement as “cognitive debt.”</p>
+</blockquote>
+<p>在 2025 年 6 月，MIT Media Lab 的 Nataliya Kosmyna 发表了一篇预印本 <a href="https://arxiv.org/abs/2506.08872">published a preprint</a> 题为 “Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task” ， 在 研究发现，参与者使用 ChatGPT 时的 EEG 连接性降低，对产生内容的回忆减弱，以及 参与感降低。 他们还发现，当部分参与者随后 在没有 AI 的情况下撰写时，EEG 连接性更弱，研究人员将此解释为 cognitive engagement（认知参与度）降低。 研究人员将这种缺乏参与度总结为 “cognitive debt” （认知债务）。</p>
+<blockquote>
+<p>Institutions once took on intellectual debt for narrow, specific purposes, and that debt required deliberate choices: someone had to acquire the system, integrate it into a workflow and decide what to ask it. Today, generative AI has made intellectual debt routine in knowledge work, extending it beyond hospitals and credit bureaus to how culture is consumed and, more significantly, produced. The proliferation of large language models following OpenAI’s launch of ChatGPT in November 2022 made the accumulation of intellectual debt much more commonplace among users who involve it in almost any task requiring composition.</p>
+</blockquote>
+<p>机构曾经为狭窄、特定的目的承担知识债务，而这种债务需要深思熟虑的选择：有人必须获取系统，将其集成到工作流中，并决定向其提出什么问题。今天，生成式 AI 已使知识债务在知识工作中成为常态，并将其从医院和信用报告机构扩展到文化的消费方式，更重要的是，文化的生产方式。OpenAI 在 2022 年 11 月推出 ChatGPT 之后，大语言模型的普及使得知识债务的积累在那些几乎将其用于任何需要撰写的任务的用户中变得更加普遍。</p>
+<blockquote>
+<p>An analysis of more than 15 million <a href="https://www.science.org/doi/10.1126/sciadv.adt3813">biomedical abstracts</a> found, after 2022, an abrupt rise in words favored by language models, while a <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">survey by the UK’s Higher Education Policy Institute</a> found that the use of generative AI to help with assessed work is now almost universal among students. Historically, the very act of composition has been as much about the journey as the end result. Acts of composition allow us to know our subject matter, or, more precisely, show us what we don’t know and test our assumptions.</p>
+</blockquote>
+<p>对超过 1500 万篇 <a href="https://www.science.org/doi/10.1126/sciadv.adt3813">生物医学摘要</a> 的分析发现，2022 年后，语言模型 偏好使用的词汇急剧增加；而英国高等教育政策研究所 的一项 <a href="https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/">调查</a> 显示，学生使用 生成式 AI 协助完成 考核作业 的情况如今几乎已成常态。历史上，写作 这一行为的过程与结果同等重要。写作行为使我们能够了解研究主题，更准确地说，它揭示了我们的知识盲区，并检验我们的假设。</p>
+<blockquote>
+<p>Michael Polanyi famously opens “The Tacit Dimension” with the statement that people “know more than we can tell,” meaning that we often rely on embodied and practical understanding for activities or judgments. But writers will know the converse is also true: trying to express something in words exposes how well one really knows their subject matter. As E. M. Forster’s famous aphorism goes: “How can I tell what I think till I see what I say?” Or as Joan Didion put it in “Why I Write,” first published in “The New York Times Book Review” in 1976: “I write entirely to find out what I’m thinking.” Whether or not you’re a “writer,” writing allows you to discover an idea’s limits and consequences by trying to give it a more considered form.</p>
+</blockquote>
+<p>Michael Polanyi 在《The Tacit Dimension》中以人们 “know more than we can tell” 的观点著名地开篇，这意味着我们在进行活动或做出判断时，常常依赖于身体化的实践理解。但写作者们也知道，反之亦然：试图用语言表达某事物，会暴露一个人对其主题实际上了解得有多好。正如 E. M. Forster 的著名格言所说：“在看到我说什么之前，我怎么能知道我在想什么呢？”或如 Joan Didion 在 “Why I Write” 中所述，该文首次发表于 1976 年的 “The New York Times Book Review”：“我写作纯粹是为了发现我在想什么。”无论你是否是 “作家”，写作都允许你通过尝试给想法赋予一种更审慎的形式，来发现一个想法的局限和后果。</p>
+<blockquote>
+<blockquote>
+<p>“Today, generative AI has made intellectual debt routine in knowledge work, extending it beyond hospitals and credit bureaus to how culture is consumed and, more significantly, produced.”</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>“今天，generative AI 使知识工作中的 intellectual debt 成为常态，将其从医院和信用局扩展到文化的消费，更重要的是，文化的生产。”</p>
+</blockquote>
+<blockquote>
+<p>This is the age of intellectual debt, a time in which understanding is no longer reliably located where its signs appear, while those signs continue to perform their old social work. Professional and cultural materials are still encountered as though somebody — an actual person — has weighed their claims, that an elegant explanation deserves recognition for coming from a mind that has mastered its subject. Cultural discourse has never been more awash with acts of expression that suggest understanding, and where that understanding resides has never been more ambiguous. When institutions pass on these materials, they are also passing on any intellectual debt they might carry.</p>
+</blockquote>
+<p>这是知识债的时代，一个理解不再可靠地位于其迹象所在之处的时代，而那些迹象仍在继续其旧的社会职能。专业与文化材料仍然被遇见，仿佛某个人——一个真实的人——已经权衡了它们的主张，仿佛一段优雅的解释值得因其来自一个精通该领域的主体而获得认可。文化话语中充斥着各种暗示着理解的表达行动，而这种理解究竟存在于何处，从未如此模糊。当机构传递这些材料时，它们也在传递这些材料所可能带来的任何知识债。</p>
+<blockquote>
+<p>Much of the popular conversation around large language models has focused on error, specifically so-called “hallucinations,” but capturing such errors at least requires and enables a type of understanding. Zittrain’s argument suggests that correctness can conceal a different kind of harm. Correctness permits progression without necessarily requiring any of the understanding that would once have accompanied it. Intellectual debt, then, is most readily accumulated when the machines built to imitate human expression work — and these days, they tend to work extremely well.</p>
+</blockquote>
+<p>大部分流行的对 large language models 的讨论都聚焦于错误，具体的 幻觉，但捕捉此类错误至少需要并启用一种类型的理解。 Zittrain’s 认为，正确性可以隐藏一种不同类型的危害。 正确性 使得进展不一定需要曾经伴随它的理解。 知识债务，那么，最容易在模仿人类表达的机器运行时累积——和这些天，它们倾向于运行得非常好。</p>
+<blockquote>
+<h2 id="knowing-through-others">Knowing Through Others</h2>
+</blockquote>
+<h2 id="通过他人知晓">通过他人知晓</h2>
+<blockquote>
+<p>What makes intellectual debt so insidious is that it is difficult to perceive from within the very activities that lead to its accumulation. The ordinary phenomenology of intellectual competence consists largely of fluency, in the sense that thoughts arise inchoately and we struggle, most often through language, to give them a form sufficiently definite to exist beyond the self. Such expression is rarely without obstacle, but it is in that work — the frustration that accompanies making meaning of the noise in one’s head — that thoughts come to be known, and it is in committing that meaning to some public space that the cultural conversation is collectively advanced.</p>
+</blockquote>
+<p>使知识债务如此隐蔽的原因在于，它很难从那些导致其积累的日常活动本身中被感知。认知能力的通常现象学主要由流畅性构成，其意义在于，思想在言外形成，而我们大多数时候只能通过语言，努力将思想给予足够明确的形式，使其超越自我而存在。这样的表达很少没有障碍，但正是在那段工作——即从头脑中的噪声中提炼意义的挫败——之中，思想才得以被认识；而它正是在将那种意义提交到某个公共空间之时，文化对话才得以集体推进。</p>
+<blockquote>
+<p>Generative AI directly interferes in this process, making difficult ideas and tasks seem easier than they should. We are becoming increasingly accustomed to selecting from knowledge produced for us. With generative AI, we can convince ourselves that we’re more capable than we are, that we have produced something “in collaboration” with AI that is more polished than would have been possible if we had acted alone. Whatever we might tell ourselves about the artifacts that emerge from such collaboration, we have likely done far less thinking to produce them. The consequence is that we have never been less equipped to produce our own answers.</p>
+</blockquote>
+<p>生成式 AI 直接干预了这一过程，使得难题和任务看起来比实际上应该更容易。 我们正逐渐习惯于从为我们提供的数据中挑选。 借助 Generative AI，我们能够自欺其利，认为自己比自己更有能力，并声称我们已经与 AI 合作产出了比单独行动时不可能更加精致的成果。 无论我们告诉自己关于这种合作产生的产物是什么，我们都很可能投入了极少的思考去制造它们。 后果是：我们从未比以往更不具备自行生成答案的能力。</p>
+<blockquote>
+<p>Many seem prepared to make this trade for efficiency gains, but research shows that people can be prone to overestimating the positive impact generative AI has on their performance. METR, a non-profit research institute that evaluates frontier models, tested in early 2025 whether AI helps experienced programmers finish tasks faster. <a href="https://arxiv.org/abs/2507.09089">The findings show</a> that developers, while expecting AI to reduce their working time by about 24%, actually took 19% longer to finish because of time spent <a href="https://arxiv.org/html/2507.09089v2">reviewing and correcting AI-generated code</a>. Even with the benefit of hindsight after the work was completed, developers still felt they had worked around 20% faster.</p>
+</blockquote>
+<p>许多人似乎愿意为了效率提升而做出这种取舍，但研究表明，人们往往容易高估生成式 AI 对绩效的正面影响。METR 是一家评估前沿模型的非营利研究机构，于 2025 年初测试了 AI 是否能够帮助经验丰富的程序员更快完成任务。<a href="https://arxiv.org/abs/2507.09089">研究结果显示</a>，尽管开发者预计 AI 会将他们的工作时间缩短约 24%，但由于需要花时间<a href="https://arxiv.org/html/2507.09089v2">审查并修正 AI 生成的代码</a>，他们实际完成任务的耗时反而多了 19%。即便在工作完成之后拥有事后视角，开发者仍然觉得自己快进了约 20%。</p>
+<blockquote>
+<p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4945566">Contradictory studies exist</a>, but the point is that workers are being encouraged to accumulate intellectual debt for efficiency gains that may not materialize. METR’s <a href="https://metr.org/blog/2026-02-24-uplift-update/">February 2026 update</a> suggested that developers were working faster with newer tools but could not reliably measure by how much: some developers declined to participate, or withheld tasks, because they did not want to work without AI, skewing the sample. As Cunningham said, a little debt can be positive if it allows for relatively quick progress, but what if we never pay it back? And what if we’re equally unaware of what that exchange costs?</p>
+</blockquote>
+<p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4945566">存在相互矛盾的研究</a>，但关键在于，工人被鼓励积累知识债，以换取可能无法实现的效率提升。METR 的 <a href="https://metr.org/blog/2026-02-24-uplift-update/">2026 年 2 月更新</a> 表明开发者使用新工具工作速度更快，但无法可靠衡量快了多少：一些开发者拒绝参与，或扣留任务，因为他们不想在没有 AI 的情况下工作，从而导致样本偏差。正如 Cunningham 所说，少量债务如果能带来相对快速的进展是积极的，但如果我们永远不偿还呢？而且如果我们同样不知道这笔交易的代价呢？</p>
+<blockquote>
+<p>Working with generative AI may or may not increase a person’s productivity, but it certainly doesn’t enhance their command of the problem domain. Following an argument is radically different from constructing it, just as recognizing a good solution is different from finding one. If our perceptions of something as trivial as the time taken to complete familiar tasks can be mistaken, consider the consequences for complex capacities like understanding. Do people who rely on generative AI truly recognize what they do and don’t understand in the outputs they claim to have co-produced?</p>
+</blockquote>
+<p>使用生成式 AI 可能会增加也可能不会增加个人的生产力，但肯定不会提升他们对 problem domain 的掌握。跟随论证是一回事，构建论证是另一回事，就像识别一个好的解决方案与发现一个解决方案不同。如果我们对像完成熟悉任务所需时间这样 trivial 的感知可以出错，那么对于像理解这样的复杂能力会有什么后果？依赖生成式 AI 的人们真的能认识到他们在输出中声称协同产出的内容中，哪些他们理解、哪些他们不理解吗？</p>
+<blockquote>
+<p>Cognitive psychologists refer to the overestimation of one’s own understanding as the “<a href="https://pubmed.ncbi.nlm.nih.gov/21442007/">illusion of explanatory depth</a>.” Leonid Rozenblit and Frank Keil asked people how well they understood familiar mechanisms such as zippers and flush toilets, then asked them to explain those mechanisms in detail. Confidence fell once an explanation was required, because familiarity had been mistaken for understanding. It’s only when we are called upon to explain how something works in detail that it becomes clear how well we truly understand something.</p>
+</blockquote>
+<p>认知心理学家将对自身理解的高估称为 <a href="https://pubmed.ncbi.nlm.nih.gov/21442007/">illusion of explanatory depth</a>。Leonid Rozenblit 和 Frank Keil 让人评估了他们对熟悉机制的理解，如拉链和冲水马桶，随后要求详细解释这些机制。一旦需要详细解释，自信心下降，因为熟悉被误认为是理解。只有当我们被要求详细解释事物如何运作时，才清楚我们真正了解得有多少。</p>
+<blockquote>
+<blockquote>
+<p>“This is the age of intellectual debt, a time in which understanding is no longer reliably located where its signs appear, while those signs continue to perform their old social work.”</p>
+</blockquote>
+</blockquote>
+<p>这是知识债务的时代，理解不再可靠地位于其迹象出现的地方，而那些迹象继续执行着旧有的社会工作。</p>
+<blockquote>
+<p>Generative AI can produce explanations before users ever formulate their own, denying them the chance to discover the limits of their understanding. And it is human nature to confuse comprehension with understanding, and to take up an explanation without recognizing that we couldn’t have produced it ourselves.</p>
+</blockquote>
+<p>Generative AI 可以在用户自己表述之前生成解释，剥夺了他们发现自己理解局限的机会。这是人之常情，人们容易将理解力与真正的理解混为一谈，并接受一个解释，却未意识到我们本不可能自己推导出它。</p>
+<blockquote>
+<p>The linguist Merrill Swain <a href="https://www.scribd.com/doc/105840639/Swain-1995-Three-functions-of-output-in-second-language-learning">identified</a> how children immersed in a foreign language can comprehend far more than they can express; listeners can understand an utterance despite gaps in their knowledge that only become apparent when they try to speak. This is because speaking, unlike listening, requires learners to identify what they <em>can’t</em> express. Other intellectual tasks can reveal similar gaps, like trying to organize a paragraph or explain the failure in a bit of code.</p>
+</blockquote>
+<p>语言学家 Merrill Swain <a href="https://www.scribd.com/doc/105840639/Swain-1995-Three-functions-of-output-in-second-language-learning">指出</a>，沉浸于外语环境中的儿童所能理解的内容，远远超过他们能表达的内容；尽管听者的知识存在某些空缺，但他们仍能听懂一段话，而这些空缺只有在他们尝试开口说话时才会显现出来。这是因为，与听力不同，口语要求学习者去识别自己<em>无法</em>表达的内容。其他一些智力活动也能揭示类似的空缺，比如尝试组织一个段落，或者解释某段代码中的错误。</p>
+<blockquote>
+<p>Of course, not all difficulty is useful. Examining an argument can expose a missing premise, but there is little to be gained from struggling with a badly designed interface. There is a marked difference between intellectual effort that builds understanding and effort that wastes time needlessly. The challenge is to determine which category a specific activity falls into and whether AI is denying understanding or saving meaningless effort.</p>
+</blockquote>
+<p>当然，并非所有困难都是有用的。 审视论点能够揭示缺失的前提，但在与设计不佳的界面挣扎时几乎没有收获。 有理解力提升的智力努力与浪费时间毫无意义的努力之间存在显著差异。 挑战在于判断该特定活动属于哪一类，以及人工智能 (AI) 是否在否定理解或保存毫无意义的努力。</p>
+<blockquote>
+<p>Educational experiments show that improved task performance does not necessarily mean improved learning. In <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">a study of Turkish high-school students</a>, those given access to ChatGPT performed 48% better than the control group during practice for a mathematics exam. However, on the actual exam, when access to ChatGPT was taken away, the same cohort scored 17% worse than the control group.</p>
+</blockquote>
+<p>教育实验表明，任务性能的提升不一定意味着学习的改善。在<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">一项针对土耳其高中生的研究</a>中，接受 ChatGPT 访问权限的学生在数学考试练习中比对照组提高了 48%。然而，在实际考试中，当 ChatGPT 访问权被取消后，同一组学生的成绩比对照组低 17%。</p>
+<blockquote>
+<p>Beyond education, institutions routinely treat successful performance as evidence of lasting competence. If a person produces a sound analysis, it is assumed they also have the expertise necessary to recognize an unsound one; or if somebody can operate a system under ordinary conditions, it is assumed they have acquired enough familiarity to respond when conditions change. Lisanne Bainbridge examined this assumption in her 1983 paper “<a href="https://www.sciencedirect.com/science/article/abs/pii/0005109883900468">Ironies of Automation</a>,” in which she posited that the trouble with automation is that it deprives human operators of the ordinary practices from which expertise is built, leaving them without such expertise when exceptional cases an automated system cannot handle arise.</p>
+</blockquote>
+<p>超越教育范畴，机构通常习惯将成功的表现视为持久胜任力的证据。如果一个人能给出合理的分析，就假定他们也具备识别不合理分析所需的专业知识；又或者如果某人能在正常条件下操作系统，就假定他们已积累足够的熟悉度，能在条件发生变化时做出应对。Lisanne Bainbridge 在其 1983 年的论文《<a href="https://www.sciencedirect.com/science/article/abs/pii/0005109883900468">自动化的讽刺</a>》中探讨了这一假设，她在文中指出，自动化的问题在于它剥夺了人类操作员构建专长所赖以进行的日常实践，致使当自动化系统无法处理的异常情况出现时，操作员缺乏应对所需的专长。</p>
+<blockquote>
+<p><a href="https://www.sciencedirect.com/science/article/abs/pii/S2468125325001335?via%3Dihub">Research</a> in “The Lancet” compared clinicians’ performance before and after they began using AI-assisted colonoscopy. Nineteen highly experienced specialists at four Polish endoscopy centers began routinely using a computer-vision system that flagged possible polyps, and afterward, when they performed procedures without it, their detection rate for adenomas — <a href="https://www.aihw.gov.au/reports/cancer-screening/nbcsp-monitoring-2025/contents/glossary">a type of polyp that can develop into cancer</a> — fell from 28.4% to 22.4%.</p>
+</blockquote>
+<p>《柳叶刀》上的一项<a href="https://www.sciencedirect.com/science/article/abs/pii/S2468125325001335?via%3Dihub">研究</a>比较了临床医生在开始使用 AI 辅助结肠镜检查前后的表现。波兰四家内镜中心的 19 名经验丰富的专家开始常规使用一种可标记可能息肉的计算机视觉系统，此后，当他们在没有该系统的情况下进行操作时，其对腺瘤——<a href="https://www.aihw.gov.au/reckons/cancer-screening/nbcsp-monitoring-2025/contents/glossary">一种可能发展为癌症的息肉</a>——的检出率从 28.4% 降至 22.4%。</p>
+<blockquote>
+<p>A <a href="https://dl.acm.org/doi/10.1145/3706598.3713778">survey conducted by Microsoft Research</a> and Carnegie Mellon’s Hao-Ping (Hank) Lee found that workers who trusted AI more were less likely to report questioning or evaluating its answers, while those who felt more confident in their own ability to do the task were more likely to query the information received.</p>
+</blockquote>
+<p>A <a href="https://dl.acm.org/doi/10.1145/3706598.3713778">survey conducted by Microsoft Research</a> 以及 Carnegie Mellon’s Hao-Ping (Hank) Lee 发现，信任 AI 的员工更少可能报告对其答案进行质疑或评估，而那些对自己完成任务的能力更有信心的人则更可能对所接收的信息进行质询。</p>
+<blockquote>
+<p>All this research suggests a worrying decline, a cognitive death spiral wherein people get less practice completing tasks themselves as they hand more work to AI. In doing so, they render themselves increasingly unequipped to assess what the AI feeds back. The more unprepared they are to spot mistakes in what ChatGPT produces, the more likely they are to become further dependent on its use and less able to judge its trustworthiness. Through this cycle, people’s intellectual debt, and that of wider society, will continue to grow, until one day we will find ourselves drowning.</p>
+</blockquote>
+<p>这些研究都表明一种令人担忧的下降，一种认知死亡螺旋：人们把更多工作交给 AI，自己完成任务的练习机会越来越少。这样一来，他们使自己越来越无力评估 AI 反馈的内容。他们越是无法发现 ChatGPT 产出中的错误，就越可能对其产生更深的依赖，越无法判断其可信度。通过这个循环，人们以及更广泛社会的知识债务将继续增长，直到有一天我们发现自己正在被淹没。</p>
+<blockquote>
+<p>The Limits of Borrowed Knowledge</p>
+</blockquote>
+<p>借来的知识的边界</p>
+<blockquote>
+<p>Concerns about intellectual dependence of this sort predate AI. In Plato’s “Phaedrus,” Socrates tells a story in which King Thamus warns that writing will encourage people to rely on written words instead of exercising their memory and intellect, and that they may repeat what they have read without understanding it, making them appear wiser than they are.</p>
+</blockquote>
+<p>这类对智力依赖的担忧早在 AI 出现之前就已存在。在柏拉图的《斐德罗篇》中，苏格拉底讲述了一个故事：塔穆斯王警告说，书写会促使人们依赖写下的文字，而不去锻炼自己的记忆力和智力；他们可能会复述所读的内容却毫不理解，从而显得比实际更有智慧。</p>
+<blockquote>
+<p>But needing help to know something is not in itself a failure. People have always relied on the knowledge of others, what the philosopher John Hardwig termed “<a href="https://www.jstor.org/stable/2026523">epistemic dependence</a>.” Nobody has the capacity to personally check everything that they might have good reason to believe, just as nobody could learn everything upon which modern life depends. The same goes for generative AI: A person using a dependable tool appropriately — to check for errors in an argument they have developed and can explain and defend, for example — may well do better work than they could alone. One wonders if it might be a pyrrhic moral victory to achieve something without the use of AI, when something even more remarkable might have been achieved with it.</p>
+</blockquote>
+<p>需要帮助才能了解某事本身并不是失败。人们一直依赖他人的知识，哲学家 John Hardwig 称之为 “<a href="https://www.jstor.org/stable/2026523">epistemic dependence</a>.” 没有人有能力亲自核实所有他们有充分理由相信的事情，正如没有人能够学尽现代生活所依赖的一切。生成式 AI 也是如此：一个人适当地使用可靠工具——例如检查其已经形成并能够解释和辩护的论证中的错误——很可能做得比自己独自完成时更好。不禁让人怀疑，如果借助 AI 本可以取得更卓越的成就，那么不使用 AI 实现某事是否只是一种道德上的惨胜。</p>
+<blockquote>
+<blockquote>
+<p>“Generative AI can produce explanations before users ever formulate their own, denying them the chance to discover the limits of their understanding.”</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>“生成式人工智能可以在用户甚至自行形成自己的解释之前就产生解释，剥夺他们有机会发现他们理解的边界。”</p>
+</blockquote>
+<blockquote>
+<p>Patients often don’t understand how particular medicines work, relying instead on their doctor’s prescription, just as travelers crossing a bridge have faith in those engineers that oversaw its construction. Human society functions on epistemic dependence, on people turning to others when there is some gap in their own knowledge. This is naturally an imperfect arrangement; things can fail, but where there is failure, there is the opportunity for investigation and correction. Writing serves an essential role in this process of correction. Ironically, Thamus’ qualms about writing are known today because someone wrote them down, allowing his argument to be examined and challenged. Writing, as Thamus claimed, does reduce the necessity for memorization, but it also expands who can know it and what society can check.</p>
+</blockquote>
+<p>患者常常不了解特定药物的工作原理，而是依赖医生的处方，正如跨桥的旅客信任那些监督其建设的工程师一样。人类社会运行在 epistemic dependence 上，人们在自身知识存在缺口时会转向他人。这自然是一个不完美的安排，事物可能会失败，但恰在失败的地方，有了探究和纠正的机会。写作在纠正过程中扮演着至关重要的角色。讽刺的是， Thamus 对写作的顾虑之所以为人所知，是因为有人将其写下，从而让他的观点得以被审视和挑战。正如 Thamus 所言，写作诚然减少了记忆的必要性，但它也扩大了谁可以知道以及社会可以核实的内容。</p>
+<blockquote>
+<p>What then of generative AI? If doctors are trusted with medicine and engineers with bridges, why not trust large language models trained on vast banks of often expert and peer-reviewed human writing? An LLM <a href="https://www.gao.gov/products/gao-23-106782">generates text from learned patterns</a> that aren’t borne of intelligence, but a simulacrum of such, a prediction of tokens designed to resemble intelligence. Its answers can be checked against evidence, but explaining why an answer is justified is not the same as explaining how a model generated it.</p>
+</blockquote>
+<p>那么生成式 AI 又该如何看待？如果我们信任医生开药、信任工程师造桥，为何不信任那些基于海量、往往经过专家撰写和同行评审的人类文本训练而成的大语言模型（LLM）？LLM 依据学习到的模式<a href="https://www.gao.gov/products/gao-23-106782">生成文本</a>，这些模式并非源于智能，而是智能的拟像，是为了模拟智能而设计的 Token 预测。其答案虽可通过证据核验，但解释“为何答案合理”与解释“模型如何生成该答案”截然不同。</p>
+<blockquote>
+<p>But when nobody takes responsibility for an AI output, what is accrued is <em>unsecured</em> intellectual debt because nobody stands behind it. When a patient relies on a doctor or a traveler on an engineer, the dependence that Hardwig describes doesn’t rest only on the correctness of the prescription or the soundness of the bridge; it also rests on a person who can be asked why, a person who holds a profession that has been recognized by society to mean something, affirmed by institutional accreditation, answerable to bodies with the power to hold them accountable. A large language model can also be queried, and indeed, it can supply reasons without limit, but each of those reasons is simply further output. Generative AI undertakes nothing in making a claim, loses nothing by being wrong and cannot be held tomorrow to what it produced today. Here, trust means accountability as well as accuracy. A training reward is not a commitment to investigate harm or correct a decision. Those affected need a person or institution that will explain the decision, investigate errors and provide a way to challenge it.</p>
+</blockquote>
+<p>但当无人对 AI 输出负责时，积累下来的就是 <em>unsecured</em>（无担保）智力债务，因为没人为之背书。当患者依赖医生、旅行者依赖工程师时，哈德维格所描述的这种依赖关系，不仅建立在处方的正确性或桥梁的坚固性之上；它还建立在一个可被追问 “为什么” 的人身上，一个拥有社会认可的专业身份、通过机构认证、并需向有权追责的机构负责的人身上。大语言模型也可以被询问，确实能源源不断地提供理由，但每一个理由仅仅是进一步的输出而已。生成式 AI 在提出主张时不承担任何义务，犯错不损失任何东西，也无法因今天的输出而在明天被追责。在此，信任意味着问责制同样意味着准确性。训练奖励不是对调查危害或纠正决策的承诺。受影响者需要一个人或机构来解释决策、调查错误，并提供申诉渠道。</p>
+<blockquote>
+<p>Cunningham’s debt metaphor drew on the language of finance because financial debt is easy to understand: it can be measured, sold, consolidated and settled. The intellectual debt that results from generative AI has none of these properties.</p>
+</blockquote>
+<p>Cunningham 的债务隐喻借用了金融领域的语言，因为金融债务易于理解：它可以被度量、出售、合并和清偿。而生成式 AI 所产生的知识债务不具备这些属性中的任何一项。</p>
+<blockquote>
+<h2 id="a-theory-of-intellectual-debt">A Theory Of Intellectual Debt</h2>
+</blockquote>
+<h2 id="知识债务理论">知识债务理论</h2>
+<blockquote>
+<p>Every artifact of expression says something about its origin, and when a person makes a claim, they commit to justifying it when challenged. Intellectual debt is the understanding owed to those who rely on work no one answers to, and it is what we owe ourselves when we forgo the practice needed to produce such work independently. In the age of generative AI, intellectual debt is the accumulated reliance on outputs produced by large language models, accepted and acted upon without true understanding.</p>
+</blockquote>
+<p>每一件表达性作品都会说明其起源，当一个人提出主张时，他们承诺在受到质疑时为其辩护。知识债务是对那些依赖于无人负责的工作的人所欠下的理解，也是当我们放弃独立产生此类工作所需的练习时，我们对自己所负的责任。在生成式 AI 时代，知识债务是对大型语言模型产生的输出的累积依赖，这些输出在没有真正理解的情况下被接受并付诸行动。</p>
+<blockquote>
+<p>Lisa Messeri and M. J. Crockett warn in “<a href="https://www.nature.com/articles/s41586-024-07146-0">Artificial intelligence and illusions of understanding in scientific research</a>” that AI can increase research output while encouraging researchers to overestimate their understanding. Irene Unceta, Paula Subías-Beltrán and Oriol Pujol describe in “<a href="https://www.nature.com/articles/s42256-026-01294-w">The epistemic debt of generative AI</a>” how reliance on AI outputs without adequate understanding can leave authors unable to justify the work they present. Building on these accounts, the argument here is that institutions accrue intellectual debt when they continue to claim the authority of expertise while neglecting the practices that sustain it. The costs can then fall on those who must rely on, challenge or repair their work.</p>
+</blockquote>
+<p>Lisa Messeri 与 M. J. Crockett 在“<a href="https://www.nature.com/articles/s41586-024-07146-0">Artificial intelligence and illusions of understanding in scientific research</a>”指出，AI 可以提升研究产出，同时诱使研究人员高估其理解。 Irene Unceta、 Paula Subías-Beltrán 和 Oriol Pujol 在“<a href="https://www.nature.com/articles/s42256-01294-w">The epistemic debt of generative AI</a>”阐述了 AI 输出的依赖若缺乏足够理解，可能导致作者无法为其工作提供正当理由。基于这些论述，本文认为，当机构继续声称拥有专业知识的权威，同时忽视维持它的实践时，它们会积累知识债务。随后的成本可能落在必须依赖、质疑或修复其工作的人身上。</p>
+<blockquote>
+<p>Avoiding such debt does not require every user to understand every part of the work. As with other forms of delegated knowledge, the relevant understanding can be distributed, as long as those inviting reliance ensure it remains available for scrutiny, correction and renewal. As it was with Cunningham’s technical debt, a little debt can be useful if it is repaid. Using LLMs to check for typos need not incur such debt, at all. But too much debt, as Zittrain warns, comes at the expense of understanding.</p>
+</blockquote>
+<p>避免此类债务不要求每个用户理解工作的每一部分。 正如其他形式的委派知识一样，相关的理解可以被分布，只要那些依赖它的人确保其仍可供审查、纠正和更新。 正如 Cunningham’s technical debt 一样，少量债务如果被偿还就可能有用。 使用 LLMs 检查拼写错误不需要承担此类债务，绝对不需要。 但 正如 Zittrain 所警告的，过多的债务代价是对理解的损害。</p>
+<blockquote>
+<p>Understanding, the ability to explain something in our own words and apply it when circumstances change, is an often slow and arduous process. Cal Newport, a best-selling author who advocates deep thinking in a world of ever-increasing distraction, argues that professional activities performed in a state of distraction-free concentration push cognitive abilities to their limit and create new value.</p>
+</blockquote>
+<p>理解，即用自己的语言解释事物并在境况改变时加以应用，是一个常常缓慢且艰难的过程。Cal Newport，主张在日益分心的世界中进行深度思考的畅销书作者，认为在无干扰的专注状态下进行的专业工作将认知能力推向极限并创造新价值。</p>
+<blockquote>
+<blockquote>
+<p>“Understanding, the ability to explain something in our own words and apply it when circumstances change, is an often slow and arduous process.”</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>“理解，即用自己的话解释某事物并在情况变化时加以运用的能力，往往是一个缓慢而艰难的过程。”</p>
+</blockquote>
+<blockquote>
+<p>Part of the problem is that we falsely assume that we will recognize a loss of understanding. In Mata v. Avianca, Inc., a U.S. federal court <a href="https://www.cnbc.com/2023/05/30/chatgpt-cited-bogus-cases-for-a-new-york-federal-court-filing.html">sanctioned lawyers</a> for citing cases fabricated by ChatGPT. By failing to spot the hallucinations, the lawyers betrayed their lack of understanding for all to see. But if ChatGPT had provided genuine citations, what then? The offending lawyers would still be guilty of submitting a legal motion that required expertise they likely did not possess; the truth would have been concealed, and AI slop would have been seen as something rigorously examined. Think of all the cases, no doubt countless by now, where generative AI has been used to produce content that is attributed to some author who does not understand it.</p>
+</blockquote>
+<p>问题的一部分是，我们错误地假设自己能识别出理解力的丧失。在 Mata v. Avianca, Inc. 案件中，一家美国联邦法院 <a href="https://www.cnbc.com/2023/05/30/chatgpt-cited-bogus-cases-for-a-new-york-federal-court-filing.html">sanctioned lawyers</a> for citing cases fabricated by ChatGPT. 通过未能察觉幻觉，律师暴露了他们缺乏理解的事实。但如果 ChatGPT 提供了真实的引用，会怎样？那些有罪的律师仍将因提交了一份可能超出他们掌握的专业知识的法律动议而受责；真相将被隐藏，而 AI 污垢会被视为经过了严格审查的东西。想一想，迄今为止毫无疑问有无数案例，其中生成式 AI 被用来产生归属于某些不了解其内容的作者的内容。</p>
+<blockquote>
+<p>The consequences of that debt accumulation extend far beyond those who have denied themselves the opportunity to improve their thinking. Students become teachers and junior colleagues gain seniority, but in truth, society has fewer people able to properly teach others and fewer workers capable of critical thinking. That loss compounds as people with less experience of independent judgment take responsibility for educating and assessing the next generation, and the errors become harder to detect as the people checking one another’s work share the same dependence. Public debate suffers when fewer people can examine the claims made by governments and corporate entities, leaving those institutions with greater power to determine what is accepted as truth.</p>
+</blockquote>
+<p>这种债务积累的后果远远超出了那些自否认并放弃提升自己思考机会的人。学生成为老师，初级同事获得高级职位，但实际上社会上既有较少的人能够正确地教导他人，也有较少的工作者具备批判性思维。一此损失会进一步加剧，因为缺乏独立判断经验的人承担教育和评估下一代的责任，而在相互检查他人作品时，大家都陷入了同样的依赖，从而使得错误更难被发现。当公众辩论中，人们不足以审查政府和企业实体提出的主张时，这些机构就拥有更多权力来决定什么被接受为真理。</p>
+<blockquote>
+<p>But the use of generative AI, whether or not it incurs intellectual debt, also has material consequences. When a writer uses generative AI for a minor task like checking for typos, they might not be eroding their own expertise, but they are still utilizing a system with environmental costs, including <a href="https://www.iea.org/reports/energy-and-ai/ai-and-climate-change">electricity use and the emissions associated with powering data centers</a>. They are supporting — through active engagement and the potential provision of data — a system whose training raises questions of attribution and consent, and that is designed to extract commercial value from their intellectual labor and deepen their dependence on it. Intellectual debt is about far more than ignorance alone.</p>
+</blockquote>
+<p>但生成式 AI 的使用，无论是否产生 intellectual debt，都有实质性后果。当作家使用 generative AI 进行拼写错误检查时，他们可能并未腐蚀自己的专业知识，但他们仍在利用一个具有环境成本的系统，包括 <a href="https://www.iea.org/reports/energy-and-ai/ai-and-climate-change">electricity use and the emissions associated with powering data centers</a>。他们通过主动参与和潜在的数据提供，正在支持一个其训练引起归属权和同意疑问，且旨在从其智力劳动中提取商业价值并加深其依赖的系统。Intellectual debt 不仅仅是关于无知 alone。</p>
+<blockquote>
+<p>There is a danger that institutions will pass the costs of their ignorance to those affected by their decisions. In the UK’s <a href="https://ccrc.gov.uk/post-office-horizon-cases/">Horizon scandal</a>, which involved prosecutions between 1999 and 2015, more than 700 convictions were associated with Horizon evidence, with sub-postmasters — independent operators of local Post Office branches — wrongly accused of crimes like theft and fraud because a fault in an IT accounting system incorrectly identified financial shortfalls at local Post Office branches throughout Britain. The case, arguably the largest miscarriage of justice in British legal history, <a href="https://www.gov.uk/government/calls-for-evidence/use-of-evidence-generated-by-software-in-criminal-proceedings/use-of-evidence-generated-by-software-in-criminal-proceedings-call-for-evidence">clearly demonstrates the fallibility of evidence produced by software</a>. The burden of disproving the misinformation generated by Fujitsu’s faulty Horizon software fell to the postmasters, not the state. By the time legislation overturned many wrongful convictions in 2024, many had faced imprisonment or suffered financial ruin. In July 2025, the <a href="https://www.postofficehorizoninquiry.org.uk/sites/default/files/2025-07/pohi-volume-1-overview-accessible.pdf">public inquiry into the Horizon scandal</a> recorded reports that <a href="https://www.theguardian.com/uk-news/2025/jul/08/post-office-horizon-it-scandal-five-things-we-learned-from-the-report">13 had died by suicide</a>. At what cost do we trust machines?</p>
+</blockquote>
+<p>机构可能会将无知的代价转嫁给受决策影响的人们。在英国的 <a href="https://ccrc.gov.uk/post-office-horizon-cases/">Horizon scandal</a> 中，涉及 1999 年至 2015 年的起诉，超过 700 起定罪与 Horizon 证据相关联，其中 sub-postmasters — 独立经营当地邮局分支的代理人 — 被错误指控盗窃和欺诈等罪行，因为 IT 会计系统中的故障错误地识别了遍布英国的当地邮局分支的财务短缺。该案据称是英国法律历史上最大的司法误判，<a href="https://www.gov.uk/government/calls-for-evidence/use-of-evidence-generated-by-software-in-criminal-proceedings/use-of-evidence-generated-by-software-in-criminal-proceedings-call-for-evidence">clearly demonstrates the fallibility of evidence produced by software</a>。驳斥 Fujitsu 有缺陷 Horizon 软件产生的错误信息的责任落在 sub-postmasters 身上，而非国家。直到 2024 年 立法推翻了许多错误定罪时，许多人已经经历了监禁或遭受了财务破产。2025 年 7 月，<a href="https://www.postofficehorizoninquiry.org.uk/sites/default/files/2025-07/pohi-volume-1-overview-accessible.pdf">public inquiry into the Horizon scandal</a> 记录的报道中，<a href="https://www.theguardian.com/uk-news/2025/jul/08/post-office-horizon-it-scandal-five-things-we-learned-from-the-report">13 had died by suicide</a>。我们以什么代价去信任机器？</p>
+<blockquote>
+<p>In a 2009 YouTube <a href="https://www.youtube.com/watch?v=pqeJFYwnkjE">video</a>, Cunningham explains that technical debt can be repaid when developers bring what they have learned back into the code. Similarly, intellectual debt can be repaid by checking the responses that generative AI provides, working through the reasoning and testing any assumptions so the person who provided the prompt also fully appreciates the answer. The problem is that unlike technical debt, where proof of repayment often comes in the form of newer, more elegant code, an AI-generated answer alone cannot show that such learning has taken place.</p>
+</blockquote>
+<p>在一个 2009 年的 YouTube <a href="https://www.youtube.com/watch?v=pqeJFYwnkjE">视频</a> 中，Cunningham 解释说，技术债务可以通过开发人员将他们学到的内容带回代码来偿还。类似地，智力债务可以通过检查生成式 AI 给出的回答，推进推理并测试任何假设来偿还，以便提供该 prompt 的人也完全理解答案。问题在于，与技术债务不同，技术债务的偿还证明往往以更新、更优雅的代码形式出现，而仅一个 AI 生成的回答无法表明这样的学习已经发生。</p>
+<blockquote>
+<p>When technical debt is allowed to grow, the consequences can be very real. We saw this in October 2026, when a global cybersecurity alarm was prompted by an <a href="https://www.bbc.com/news/articles/c3qjnwye0ep5o">exploit in PHP</a> known as <a href="https://www.wiz.io/blog/php2shell-php-rce">PHP2Shell</a>. The vulnerabilities in PHP — a programming language essential to the fundamental architecture of the internet — affected code more than a decade old. They had not gone wholly unnoticed earlier. <a href="https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/">The PHP Foundation’s account</a> explains that signs of one problem were identified in 2024, but work on a fix stalled amid technical trade-offs, limited resources and uncertainty about how the flaw could be exploited. But generative AI can exploit these vulnerabilities that affect millions of websites.</p>
+</blockquote>
+<p>当技术债务被允许增长时，后果可能非常严重。我们 2026 年 10 月看到了这一点，当时一个全球网络安全警报是由一个 <a href="https://www.bbc.com/news/articles/c3qjnwye0ep5o">exploit in PHP</a> 引起的，这个 exploit 被称为 <a href="https://www.wiz.io/blog/php2shell-php-rce">PHP2Shell</a>。PHP 的漏洞——互联网基本架构所必需的编程语言——影响了十多年前的代码。这些漏洞此前也没有被完全忽视。<a href="https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/">The PHP Foundation’s account</a> 解释说，在 2024 年识别了其中一个问题的迹象，但修复工作在技术权衡、有限资源和不确定性中停滞了。但 generative AI 可以利用这些影响数百万个网站的漏洞。</p>
+<blockquote>
+<blockquote>
+<p>“Students become teachers and junior colleagues gain seniority, but in truth, society has fewer people able to properly teach others and fewer workers capable of critical thinking.”</p>
+</blockquote>
+</blockquote>
+<p>“学生成为教师，而初级同事获得资历，但事实上，社会中能够正确教导他人的人变少了，以及能够进行批判性思考的工人也变少了。”</p>
+<blockquote>
+<p>While larger organizations have responded quickly and patched their systems, many smaller and legacy websites are still vulnerable to penetration by malicious actors. So even a little bit of technical debt, left to mature over a substantial period, can have extremely serious consequences. One wonders what the intellectual debt we are accumulating now, however small in the present, will lead to in the future.</p>
+</blockquote>
+<p>大型组织反应迅速并已对系统进行了修补，许多小型和老旧网站仍然容易受到恶意行为者的渗透。因此，即使是少量的 technical debt （技术债），如果在相当长的时间内让其成熟，也会导致极其严重的后果。我们不禁思考，现在（虽然目前很小）我们正在积累的 intellectual debt （知识债），将在将来导致什么后果。</p>
+<blockquote>
+<p>The PHP debacle has shown that we don’t always recognize the true cost of debt until it’s too late, and one would expect the longer-term consequences of intellectual debt to be far more damaging. Technical debt can be repaid by people who understand how to repair a system. Intellectual debt risks eroding that very expertise, leaving fewer people able to recognize and correct failures.</p>
+</blockquote>
+<p>PHP 的惨案表明，我们并不总是能识别债务的真实代价直到为时已晚，人们本应预期 Intellectual debt 的长期后果会更具破坏性。Technical debt 可以由懂得如何维系系统的人来偿还。Intellectual debt 会危及那种非常专业的能力，留下的人更少，能够识别并纠正失败。</p>
+<blockquote>
+<p>Solutions may be possible, and in the earlier-mentioned study on Turkish high-school students, teachers helped develop a version of GPT-4 that offered hints in place of answers. Students who used this version later performed about as well unaided as those who had practiced without AI, suggesting that it is possible to use LLMs and still preserve the ability to problem-solve.</p>
+</blockquote>
+<p>解决方案或许是可行的，在此前提到的一项针对土耳其高中生的研究中，教师帮助开发出一个版本的 GPT-4，它给出的是提示而非答案。使用这一版本的学生在随后独立作答时，表现与那些在没有 AI 辅助下练习的学生大致相当，这表明使用 LLM 与保持解决问题的能力可以兼得。</p>
+<blockquote>
+<p>Our collective social future depends on universities and employers preserving opportunities to acquire expertise, and on institutions that adopt AI accepting responsibility for its implications for global resources and intellectual labor. That means making energy use, consent and compensation for training material part of purchasing decisions, and ensuring that ethical social values are given equal, if not greater, consideration than factors like price and performance.</p>
+</blockquote>
+<p>我们集体的社会未来，取决于大学和雇主保留获取专业知识的机会，也取决于采用 AI 的机构接受其对全球资源和智力劳动影响的责任。这意味着要将能源使用、训练材料的同意与补偿纳入采购决策，并确保伦理社会价值获得与价格、性能等因素同等，甚至更大的考量。</p>
+<blockquote>
+<p>Students and workers need opportunities to work through difficult ideas and to explain and defend their conclusions, and where that cannot be guaranteed alongside the use of generative AI, decision-makers must be able to withdraw the use of such systems, however difficult it might be to police such a prohibition.</p>
+</blockquote>
+<p>学生和工作者需要机会去钻研深奥的概念，并解释和捍卫自己的结论；如果在使用生成式 AI 的同时无法保障这一点，决策者必须有能力撤回此类系统的使用，无论禁令多么难以执行。</p>
+<blockquote>
+<p>This requires more than a policy assigning responsibility to a teacher or suitably qualified colleague. Institutions must budget time for those checking AI-assisted work to verify reasoning and remedy poor outputs. Universities could pair assisted assignments with supervised tasks or oral examinations; employers could protect time for junior staff to solve problems themselves and discuss their decisions with experienced colleagues. This would test understanding without requiring institutions to detect every use of LLMs. People affected by AI-assisted decisions should also be able to request a human review and an explanation grounded in evidence, not another model response.</p>
+</blockquote>
+<p>这不仅仅要求将责任分配给教师或适任的同事。机构必须预留时间，用于核查 AI 辅助工作的人验证推理并纠正质量差的输出。大学可以将 AI 辅助的作业与受监督的任务或口试配对；雇主可以为初级员工保留时间，让他们自行解决问题并与经验丰富的同事讨论决策。这将检验理解，而无需机构检测每个 LLM 的任何使用。受到 AI 辅助决策影响的人也应该能够请求人工评审，并获得以证据为基础的解释，而不是另一个模型响应。</p>
+<blockquote>
+<p>In “Phaedrus,” Socrates argues that a written text needs its author to defend it when questioned, something generative AI is happy to do because it can respond to any objection offered. But while each response can extend the exchange, it does not bring us any closer to a person who fully understands a claim or will take responsibility for its consequences. And so, the obligation to repay the debt remains with the people and institutions that choose to act on whatever the LLM has produced: putting one’s name to content created by generative AI means taking responsibility for its consequences in the world.</p>
+</blockquote>
+<p>在《斐德罗篇》中，苏格拉底认为，书面文本在受到质疑时需要其作者为其辩护，而生成式 AI 很乐意这样做，因为它可以回应提出的任何反对意见。但是，尽管每个回应都可以延长对话，但它并不能让我们更接近一个完全理解某个主张或愿意为其后果承担责任的人。因此，偿还债务的义务仍然在于那些选择根据 LLM 所产生的任何内容采取行动的人和机构：在生成式 AI 创建的内容上署名，意味着要为其在现实世界中的后果承担责任。</p>
+<blockquote>
+<p>For individuals, this means not putting their name to work they do not fully understand — something which may never be possible as far as LLMs are concerned. Do we ever truly know work that we haven’t committed to paper ourselves? For institutions, taking responsibility means creating conditions in which workers have the time and resources necessary to explain and test consequential claims.</p>
+</blockquote>
+<p>对于个人，这意味着不让自己从事那些他们并不完全理解的工作——在 LLM 的层面来看，这一点可能是永远无法实现的。我们是否真正能知道那些我们从未亲自记录的工作？对于机构，承担责任意味着创造这样的条件：工人有足够的时间和资源去解释和测试那些具有重要影响的论断。</p>
+<blockquote>
+<p>More than 70 years separated Bayer’s first sales of aspirin and John Vane’s discovery that it works by inhibiting the production of prostaglandins, hormone-like chemical messengers made by the body. Even though we had the medication, researchers continued to work during those intervening years to explain its mechanisms. Today, we risk failing to do that with knowledge produced by generative AI. What we can gain from its use must be weighed against what we ask others to bear, and what we leave for future generations to figure out for themselves.</p>
+</blockquote>
+<p>在70多年之间，Bayer 首次销售的 aspirin 与 John Vane 发现它通过抑制 prostaglandins 的产生起作用，这些 prostaglandins 是由身体产生的 类似荷尔蒙 的化学信使。尽管我们拥有 medication，研究人员在随后的年间继续工作，以解释其机制。如今，我们面临使用由生成式 AI （generative AI）产生的知识而未能完成这项工作的风险。它的使用所带来的收益必须与我们对他人需要承担的负担进行权衡，以及我们留给 future generations （未来世代）自行解决的问题。</p>
+]]></content:encoded></item><item><title>未修改的 748B DeepSeek-v4.1-Flash 在单张 RTX 4090 上运行</title><link>https://BradleyZhang.github.io/DualHN/2026-12-05/02-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090/</link><pubDate>Sat, 05 Dec 2026 11:26:09 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-05/02-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;We ran the full 748-billion-parameter DeepSeek-V4.1-Flash model on one machine with a single active 24 GB RTX 4090 and one AMD EPYC 9534 CPU socket. The official release is 510.3 GB, so host memory is a substantial part of this result. The Axel Engine used 468.1 GiB of resident host RAM while serving the original FP8 + MXFP4 weights at their release precision.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;我们在单台机器上运行了完整的 7480 亿参数 DeepSeek-V4.1-Flash 模型，该机器配备单张活跃的 24 GB RTX 4090 和一个 AMD EPYC 9534 CPU 插槽。官方发布版本为 510.3 GB，因此主机内存是这一结果的重要部分。Axel Engine 在以其发布精度提供原始 FP8 + MXFP4 权重服务时，使用了 468.1 GiB 的常驻主机 RAM。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090</a></p><blockquote>
+<p>We ran the full 748-billion-parameter DeepSeek-V4.1-Flash model on one machine with a single active 24 GB RTX 4090 and one AMD EPYC 9534 CPU socket. The official release is 510.3 GB, so host memory is a substantial part of this result. The Axel Engine used 468.1 GiB of resident host RAM while serving the original FP8 + MXFP4 weights at their release precision.</p>
+</blockquote>
+<p>我们在单台机器上运行了完整的 7480 亿参数 DeepSeek-V4.1-Flash 模型，该机器配备单张活跃的 24 GB RTX 4090 和一个 AMD EPYC 9534 CPU 插槽。官方发布版本为 510.3 GB，因此主机内存是这一结果的重要部分。Axel Engine 在以其发布精度提供原始 FP8 + MXFP4 权重服务时，使用了 468.1 GiB 的常驻主机 RAM。</p>
+<blockquote>
+<p>For the recorded run, we asked DeepSeek to draw an animated SVG of a pelican riding a bicycle with an RTX 4090 strapped to its back. It generated 6,862 output tokens in 91.61 seconds, averaging 78.76 tokens per second during decode and 74.91 tokens per second end to end, including the 4.50-second wait for the first token.</p>
+</blockquote>
+<p>在记录的运行中，我们要求 DeepSeek 绘制一个动画 SVG，内容是一只背部绑着 RTX 4090 的骑自行车鹈鹕。它在 91.61 秒内生成了 6,862 个输出 tokens，解码期间平均每秒生成 78.76 个 tokens，端到端平均每秒生成 74.91 个 tokens，其中包括等待第一个 token 的 4.50 秒。</p>
+<blockquote>
+<p>The recording shows the live generation at its original speed. The final eight seconds show the exact SVG from that response, rendered after the run.</p>
+</blockquote>
+<p>录制显示实时生成在原始速度下进行。最后八秒显示出该回复的精确 SVG，已在运行后渲染。</p>
+<blockquote>
+<h2 id="hardware-and-run-numbers">Hardware and run numbers</h2>
+</blockquote>
+<h2 id="硬件和运行编号">硬件和运行编号</h2>
+<blockquote>
+<p>Model</p>
+</blockquote>
+<p>模型</p>
+<blockquote>
+<p><code>deepseek-ai/DeepSeek-V4.1-Flash-1017</code>, 748B parameters. All 52 files in the pinned release manifest passed SHA-256 verification. We used the official FP8 + MXFP4 weights without re-quantization.</p>
+</blockquote>
+<p><code>deepseek-ai/DeepSeek-V4.1-Flash-1017</code>，748B 参数。固定发布清单中的全部 52 个文件均通过了 SHA-256 验证。我们使用了官方 FP8 + MXFP4 权重，未进行重新量化。</p>
+<blockquote>
+<p>Mode</p>
+</blockquote>
+<p>模式</p>
+<blockquote>
+<p>One chat request, thinking off. The model stopped naturally after generating the closing <code>&lt;/svg&gt;</code> tag.</p>
+</blockquote>
+<p>一次 chat 请求，thinking 关闭。模型在生成闭合的 <code>&lt;/svg&gt;</code> 标签后自然停止。</p>
+<blockquote>
+<p>GPU</p>
+</blockquote>
+<p>图形处理器 (GPU)</p>
+<blockquote>
+<p>One active NVIDIA GeForce RTX 4090. The filmed dashboard shows 22.7 of 24.0 GiB of VRAM in use. The other three installed GPUs show 1 MiB each and zero utilization.</p>
+</blockquote>
+<p>一块处于活动状态的 NVIDIA GeForce RTX 4090。录制的仪表盘显示 24.0 GiB VRAM 中有 22.7 GiB 正在使用。其他三块已安装的 GPU 各显示 1 MiB 且利用率为零。</p>
+<blockquote>
+<p>Host</p>
+</blockquote>
+<p>主机</p>
+<blockquote>
+<p>One AMD EPYC 9534 socket. The engine process showed 468.1 GiB of resident host memory and 0 B of swap.</p>
+</blockquote>
+<p>一个 AMD EPYC 9534 socket。引擎进程显示了 468.1 GiB 的驻留主机内存和 0 B 的 swap。</p>
+<blockquote>
+<p>Output</p>
+</blockquote>
+<p>输出</p>
+<blockquote>
+<p>6,862 committed tokens in 91.61 seconds. This counts the tokens delivered to the client.</p>
+</blockquote>
+<p>6,862 已提交 tokens 在 91.61 秒内完成。此计数指传送到客户端的 tokens。</p>
+<blockquote>
+<p>Time to first token</p>
+</blockquote>
+<p>首 Token 时间</p>
+<blockquote>
+<p>4.50 seconds.</p>
+</blockquote>
+<p>4.50 秒。</p>
+<blockquote>
+<p>Throughput</p>
+</blockquote>
+<p>吞吐量</p>
+<blockquote>
+<p>78.76 tokens per second during decode and 74.91 tokens per second end to end.</p>
+</blockquote>
+<p>在 decode 阶段为 78.76 tokens per second，端到端为 74.91 tokens per second。</p>
+<blockquote>
+<h3 id="how-we-measured-throughput">How we measured throughput</h3>
+</blockquote>
+<h3 id="我们如何测量吞吐量">我们如何测量吞吐量</h3>
+<p>我们使用包含 10,000 条查询的基准数据集对系统进行评估，测量每秒处理的 tokens 数量，批量大小为 32 。</p>
+<blockquote>
+<p>The client received one token in the first delivery. The remaining 6,861 arrived over 87.1076 seconds, giving the 78.76 tok/s decode rate. The end-to-end calculation includes all 6,862 tokens and the full 91.6069 seconds from request to completion. Both figures are averages over the filmed request.</p>
+</blockquote>
+<p>客户在首次交付中收到了一个 token。其余 6,861 在 87.1076 秒内到达，得到 78.76 tok/s 的解码速率。端到端计算包含所有 6,862 token 和完整的 91.6069 秒从请求到完成。两个数值均为录制请求的平均值。</p>
+<blockquote>
+<p>Workload matters. In a separate benchmark on the same machine, 18 shorter prose and coding requests, each with a 256-token output limit, averaged 42.81 committed decode tok/s in aggregate. We include both results in the receipt so readers can distinguish the speed of this particular SVG generation from performance across the broader prompt set.</p>
+</blockquote>
+<p>工作负载很重要。在同一台机器上的另一项基准测试中，18 个较短的散文和编码请求，每个输出限制为 256 token，总计平均达到 42.81 个提交解码 tok/s。我们在收据中同时包含了这两组结果，以便读者能够将该特定 SVG 生成的速度与更广泛提示词集上的性能区分开来。</p>
+<blockquote>
+<h2 id="exact-prompt">Exact prompt</h2>
+</blockquote>
+<h2 id="精确提示">精确提示</h2>
+<blockquote>
+<p>prompt.txt</p>
+</blockquote>
+<p>请提供 prompt.txt 文件的具体内容，以便我为您翻译。</p>
+<pre tabindex="0"><code>Generate an SVG of a pelican riding a bicycle. Show a white pelican in profile on a classic diamond-frame bike, tucked low over the handlebars. Its long orange bill points straight ahead, throat pouch visible, feathers swept back in the wind.
+An absurdly large RTX 4090 is strapped to its back. Face the three spinning fans and the “RTX 4090” label toward us. Green light catches its feathers.
+Keep both wheels in frame and the background simple. Its webbed feet drive opposite pedals through a fast, seamless sprint as the spokes spin and road markings fly past.
+Make this 100x better than any lame pelican demo put out by the frontier models.
+Return raw animated SVG. Start with &lt;svg and end at &lt;/svg&gt;. No scripts, Markdown, or commentary.
+</code></pre><blockquote>
+<p>The eight-second pelican animation, rendered from the SVG in that response.</p>
+</blockquote>
+<p>那个回答中 SVG 渲染出的八秒鹈鹕动画。</p>
+<blockquote>
+<h2 id="retrieving-three-exact-values-from-a-128k-token-log">Retrieving three exact values from a 128K-token log</h2>
+</blockquote>
+<p>从128K-token log中检索三个精确值</p>
+<blockquote>
+<p>The pelican run measured how quickly the engine could generate a long answer. For a second test on the same RTX 4090 and EPYC socket, we gave DeepSeek a synthetic engineering log containing 127,993 tokens and asked it to return three specific values as JSON. The primary calibration checksum appeared near the beginning, the thermal interlock token near the middle, and the verification sign-off key near the end.</p>
+</blockquote>
+<p>pelican run 测试衡量了引擎生成长答案的速度。在相同的 RTX 4090 和 EPYC 平台上进行的第二次测试中，我们向 DeepSeek 提供了一份包含 127,993 个 token 的合成工程日志，并要求它以 JSON 形式返回三个特定值。主校准校验和位于开头附近，热互锁 token 位于中间附近，而验证签收密钥则位于末尾附近。</p>
+<blockquote>
+<p>With thinking enabled, DeepSeek returned all three values exactly, each under the correct JSON key. The first token arrived after 196.90 seconds. The run produced 183 output tokens across reasoning and the final JSON, averaging 59.69 tokens per second over the remaining 3.05 seconds of decode. The complete request took 199.95 seconds.</p>
+</blockquote>
+<p>在启用 thinking 的情况下，DeepSeek 准确返回了全部三个值，且每个值都位于正确的 JSON 键下。首个 token 在 196.90 秒后到达。本次运行在推理过程和最终 JSON 中总共产生 183 个输出 token，在剩余 3.05 秒的解码时间内平均为 59.69 token/秒。完整请求耗时 199.95 秒。</p>
+<blockquote>
+<p>The recording runs at original speed with two cuts where the terminal stopped showing the run: 16 seconds before the prompt appeared, while it froze building and sending the 128K-token request, and 22 seconds in which it twice replayed its intro screen. The run continued through both, and the timer on screen counts the real wait. Jump to the answer to watch the reasoning and the JSON arrive, with all three values matched by 2:56.</p>
+</blockquote>
+<p>录制以原始速度运行，包含两次切割，期间终端停止显示运行： 16 秒在 prompt 出现前，而它在构建和发送 128K-token 请求时冻结，另外 22 秒它两次重播了启动画面。运行通过两次切割继续进行，屏幕上的计时器计算实际等待时间。跳转到答案观看推理过程和 JSON 到达，所有三个值均由 2:56 匹配。</p>
+<blockquote>
+<h2 id="pelican-run-proof-packet">Pelican run proof packet</h2>
+</blockquote>
+<h2 id="pelican-运行证明包">Pelican 运行证明包</h2>
+<blockquote>
+<p>The packet contains four files. You can open the SVG directly in a browser and use the receipt to reproduce both throughput calculations.</p>
+</blockquote>
+<p>该包裹包含四个文件。<br>
+您可以在浏览器中直接打开 SVG 文件，并使用收据复现两个吞吐量计算。</p>
+<blockquote>
+<p><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/axel-engine-pelican-proof.zip">Download the pelican run proof packet</a> ZIP · 5 KB</p>
+</blockquote>
+<p><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/axel-engine-pelican-proof.zip">下载 pelican run proof packet</a> ZIP · 5 KB</p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>File</th>
+					<th>Contents</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>prompt.txt</code></td>
+					<td>The exact prompt sent to the model</td>
+			</tr>
+			<tr>
+					<td><code>pelican.svg</code></td>
+					<td>The complete model response, saved byte for byte</td>
+			</tr>
+			<tr>
+					<td><code>receipt.json</code></td>
+					<td>The checkpoint revision and verification result, hardware, token counts, elapsed times, and separate short-prompt benchmark</td>
+			</tr>
+			<tr>
+					<td><code>SHA256SUMS.txt</code></td>
+					<td>SHA-256 checksums for the prompt, SVG, and receipt</td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>File</th>
+					<th>Contents</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>prompt.txt</code></td>
+					<td>发送到模型的精确提示</td>
+			</tr>
+			<tr>
+					<td><code>pelican.svg</code></td>
+					<td>完整的模型响应， SVG，逐字节保存</td>
+			</tr>
+			<tr>
+					<td><code>receipt.json</code></td>
+					<td>检查点修订和验证结果、 elapsed times、 以及单独的短提示基准</td>
+			</tr>
+			<tr>
+					<td><code>SHA256SUMS.txt</code></td>
+					<td>prompt、 SVG 和 receipt 的 SHA-256 校验和</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<h2 id="why-we-built-this">Why we built this</h2>
+</blockquote>
+<h2 id="为什么我们要构建这个">为什么我们要构建这个</h2>
+<blockquote>
+<p>An idea you set aside six months ago can become worth pursuing because of a conversation you had this morning. You might never think to put the two in the same prompt. We started Mynd because we wanted an intelligence that could make that connection, understand why the idea mattered to you in the first place, and help you act on it.</p>
+</blockquote>
+<p>六个月前被你搁置的一个想法，可能因为今天早上的一次对话而变得值得继续推进。你可能永远不会想到把两者放进同一个 prompt 中。我们创立 Mynd，是因为我们想要一种智能，能够建立这种联系，理解这个想法最初为何对你重要，并帮助你付诸行动。</p>
+<blockquote>
+<p>That’s the ambition behind Axel. Mynd is our living model of a person’s world. It brings what it learns about someone’s circumstances, judgment, and ambitions into the decisions Axel makes with them. When Axel takes on work, what actually happens should deepen that understanding. The same idea matters for organizations, where the person who made a commitment, the person who knows why, and the person who knows what changed are often three different people.</p>
+</blockquote>
+<p>Axel 的野心就是这种设想。Mynd 是我们一个人世界的活模型。它将学习到的关于某人境况、判断和野心的知识，带入 Axel 与他们的决策中。当 Axel 接手工作时，实际发生的事情应该加深这种理解。同样的理念对组织而言，其中做出承诺的人、知道为什么的人以及知道发生了什么变化的人，往往是三个人。</p>
+<blockquote>
+<p>We want that whole system to run privately on hardware the person or organization controls. An agent that works this way has an unusual workload. It needs to answer you while earlier work is still underway. It may need one consequential detail from a much longer history. And what it learns from the outcome of today’s work needs to be available when a related decision comes up months later.</p>
+</blockquote>
+<p>我们希望整个系统在个人或组织可控的硬件上私有运行。以这种方式工作的 Agent 具有不寻常的工作负载。它需要在早前的工作仍在进行时回答你。它可能需要来自一个远比当前更长的历史中的一项关键细节，而且它从今天的工作结果中学到的内容，必须在相关决策在数月后出现时保持可用。</p>
+<blockquote>
+<p>Those requirements are why we’re building our own agent harness and runtime alongside Mynd, fine-tuning our own models for that work, and adapting models to use a new form of sparse attention we’re developing. They’re also why we’re building the Axel Engine and designing a compute architecture of our own. A model’s attention pattern changes which parts of its context the machine needs to read. Where that data lives, and how far it has to move, changes how quickly Axel can respond. We’re designing the models, software, and hardware together because those decisions depend on one another.</p>
+</blockquote>
+<p>正是这些需求促使我们在 Mynd 的基础上构建自己的 agent harness 和 runtime，为这项工作 fine-tuning 我们自己的模型，并调整模型以使用我们正在研发的一种全新的 sparse attention 形式。这些需求也促使我们构建 Axel Engine，并设计我们自己的 compute architecture。模型的 attention pattern 决定了机器需要读取其 context 中的哪些部分。而这些数据存放在何处，以及需要移动多远的距离，都会影响 Axel 的响应速度。我们将模型、软件和硬件放在一起协同设计，因为这些决策彼此依赖、相互影响。</p>
+<blockquote>
+<p>This run gives us a baseline. One 24 GB GPU and one server CPU could serve the full checkpoint interactively, and doing it took 468.1 GiB of host RAM. Our next question is what it would cost to own a machine that can do the same job. We plan to test the same checkpoint on lower-cost DDR4 systems and measure how much of it needs to stay in fast memory. We’ll repeat the workloads above so we can see what a lower whole-machine price means for both the wait for the first token and the speed of the answer that follows.</p>
+</blockquote>
+<p>这次运行给我们提供了一个基准。一张 24 GB 的 GPU 和一台服务器 CPU 可以交互式地服务完整的检查点，这样做消耗了 468.1 GiB 的主机 RAM。我们下一步想知道拥有一台能执行相同工作的机器需要多少成本。我们计划在较低成本的 DDR4 系统上测试相同的检查点，并测量有多少需要保留在快速内存中。我们将重复上述工作负载，以便了解较低的整机价格对首个 token 的等待时间和后续答案速度的影响。</p>
+]]></content:encoded></item><item><title>通义千问4-35B-A3B</title><link>https://BradleyZhang.github.io/DualHN/2026-12-05/01-qwen4-35b-a3b/</link><pubDate>Sat, 05 Dec 2026 10:55:05 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-05/01-qwen4-35b-a3b/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="-qwen4-35b-a3b-like-436k-121k"&gt;/ Qwen4-35B-A3B Like 4.36k 121k&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="-qwen4-35b-a3b-点赞-436k-121k"&gt;/ Qwen4-35B-A3B 点赞 4.36k 121k&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;h3 id="run-this-model-with-hf-jobs"&gt;Run this model with HF Jobs&lt;/h3&gt;
+&lt;/blockquote&gt;
+&lt;h3 id="使用-hf-jobs-运行此模型"&gt;使用 HF Jobs 运行此模型&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Run &lt;code&gt;Qwen/Qwen4-35B-A3B&lt;/code&gt; on Hugging Face&amp;rsquo;s managed compute, monitor its progress, and retrieve the results when it&amp;rsquo;s done.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;在 Hugging Face 的托管计算上运行 &lt;code&gt;Qwen/Qwen4-35B-A3B&lt;/code&gt;，监控其进度，并在完成后获取结果。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Hugging Face</a></p><blockquote>
+<h2 id="-qwen4-35b-a3b-like-436k-121k">/ Qwen4-35B-A3B Like 4.36k 121k</h2>
+</blockquote>
+<h2 id="-qwen4-35b-a3b-点赞-436k-121k">/ Qwen4-35B-A3B 点赞 4.36k 121k</h2>
+<blockquote>
+<h3 id="run-this-model-with-hf-jobs">Run this model with HF Jobs</h3>
+</blockquote>
+<h3 id="使用-hf-jobs-运行此模型">使用 HF Jobs 运行此模型</h3>
+<blockquote>
+<p>Run <code>Qwen/Qwen4-35B-A3B</code> on Hugging Face&rsquo;s managed compute, monitor its progress, and retrieve the results when it&rsquo;s done.</p>
+</blockquote>
+<p>在 Hugging Face 的托管计算上运行 <code>Qwen/Qwen4-35B-A3B</code>，监控其进度，并在完成后获取结果。</p>
+<blockquote>
+<p>Paste one of these prompts into your coding agent:</p>
+</blockquote>
+<p>将以下提示词之一粘贴到你的编码代理中：</p>
+<blockquote>
+<h4 id="fine-tune-on-my-dataset">Fine-tune on my dataset</h4>
+</blockquote>
+<h4 id="在我的数据集上进行-fine-tune">在我的数据集上进行 Fine-tune</h4>
+<pre tabindex="0"><code>Use HF Jobs and TRL to fine-tune https://huggingface.co/Qwen/Qwen4-35B-A3B. Ask me which dataset to train on, then push the fine-tuned model to a new model repo. Run `hf jobs --help` first to learn the CLI.
+</code></pre><blockquote>
+<h4 id="run-batch-inference">Run batch inference</h4>
+</blockquote>
+<h4 id="批量推理">批量推理</h4>
+<pre tabindex="0"><code>Use HF Jobs to run batch inference with https://huggingface.co/Qwen/Qwen4-35B-A3B on the inputs in a mounted HF Bucket. Ask me which Bucket to use, then write the outputs back to it and keep each input ID. Run `hf jobs --help` first to learn the CLI.
+</code></pre><blockquote>
+<h4 id="evaluate-on-a-benchmark">Evaluate on a benchmark</h4>
+</blockquote>
+<h4 id="在基准上进行评估">在基准上进行评估</h4>
+<pre tabindex="0"><code>Use HF Jobs to evaluate https://huggingface.co/Qwen/Qwen4-35B-A3B. Ask me which benchmark to run, then save the scores and the per-example results to a new dataset repo. Run `hf jobs --help` first to learn the CLI.
+</code></pre><blockquote>
+<h4 id="quantize-for-lower-memory-use">Quantize for lower memory use</h4>
+</blockquote>
+<h4 id="quantize-以降低内存使用">Quantize 以降低内存使用</h4>
+<pre tabindex="0"><code>Use HF Jobs to create a 4-bit version of https://huggingface.co/Qwen/Qwen4-35B-A3B. Push it to a new model repo, then reload it from there and report its memory footprint. Run `hf jobs --help` first to learn the CLI.
+</code></pre><blockquote>
+<h2 id="qwen4-35b-a3b">Qwen4-35B-A3B</h2>
+</blockquote>
+<h2 id="qwen4-35b-a3b-1">Qwen4-35B-A3B</h2>
+<blockquote>
+<blockquote>
+<p>This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format.</p>
+<p>These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>此仓库包含以 Hugging Face Transformers 格式提供的后训练模型的权重和配置文件。</p>
+<p>这些工件与 Hugging Face Transformers、vLLM、SGLang、TokenSpeed 等兼容。</p>
+</blockquote>
+<blockquote>
+<blockquote>
+<p>For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by <a href="https://www.qwencloud.com/">Qwen Cloud</a>.</p>
+<p>In particular, <strong>Qwen4-35B-A3B</strong> is served under the model name <code>qwen4-35b-a3b</code>, with more production features, e.g., official built-in tools. For more information, please refer to the <a href="https://www.qwencloud.com/models/qwen4-35b-a3b">Qwen4-35B-A3B Overview</a>.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>对于希望获得托管、可扩展推理服务且无需维护基础设施的用户，官方 Qwen API 服务由 <a href="https://www.qwencloud.com/">Qwen Cloud</a> 提供。</p>
+<p>其中，<strong>Qwen4-35B-A3B</strong> 以模型名称 <code>qwen4-35b-a3b</code> 提供服务，并具备更多生产级特性，例如官方内置工具。更多信息请参阅 <a href="https://www.qwencloud.com/models/qwen4-35b-a3b">Qwen4-35B-A3B 概览</a>。</p>
+</blockquote>
+<blockquote>
+<p>Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.</p>
+</blockquote>
+<p>自 Qwen3.8-Flash-Next 发布以来，社区便以非凡的创造力拥抱了 Qwen4 架构。Qwen4 架构专为高效推理而构建，借助社区驱动的开发工作，已被应用于广泛的新场景，尤其是在本地、自托管部署领域。</p>
+<blockquote>
+<p>Meanwhile, we&rsquo;ve been pushing hard to unlock the full potential of this next-generation architecture, culminating in <a href="https://qwen.ai/blog?id=qwen4-max">Qwen4-Max</a>, the flagship of the Qwen4 series: an ultra-sparse model designed for long-horizon agentic applications, with cost-effectiveness optimized across the board.</p>
+</blockquote>
+<p>与此同时，我们一直在全力释放这一下一代架构的全部潜力，最终推出了 <a href="https://qwen.ai/blog?id=qwen4-max">Qwen4-Max</a> —— Qwen4 系列的旗舰模型：一种专为长时程 Agentic 应用设计的超稀疏模型，并在全方位上优化了成本效益。</p>
+<blockquote>
+<p>Building on the same architecture and training techniques, the Qwen4 open model series is now on its way, making the latest advances in Qwen&rsquo;s frontier AI available to an ever-wider community.</p>
+</blockquote>
+<p>在相同的架构和训练技术基础上， Qwen4 开放模型系列即将发布，使得 Qwen 的前沿 AI 的最新进展惠及 更广泛的社区。</p>
+<blockquote>
+<h2 id="qwen4-highlights">Qwen4 Highlights</h2>
+</blockquote>
+<h2 id="qwen4-亮点">Qwen4 亮点</h2>
+<blockquote>
+<p>Qwen4 features the following enhancement:</p>
+</blockquote>
+<p>Qwen4 具有以下增强功能：</p>
+<blockquote>
+<ul>
+<li><strong>Efficient model architecture design</strong>: Built on a hybrid of linear attention and sparse attention, the Qwen4 architecture delivers outstanding efficiency in long-sequence scenarios — with faster inference and a drastically reduced cache footprint, enabling a native 1,000,000-token context window. Combined with n-gram embeddings, the architecture improves model quality without extra compute or accelerator memory overhead.</li>
+<li><strong>Significantly enhanced long-horizon agentic capabilities</strong>: Real-world productivity spans virtually every industry and profession. Throughout Qwen4&rsquo;s development, we went deep into the workflows of knowledge work, continually expanding the model&rsquo;s knowledge and capability boundaries, and achieved substantial progress in scenarios that demand sustained, long-term task delivery, with the goal of becoming a truly capable work assistant. Qwen4 also delivers stronger performance in coding for visual and creative deliverables, such as frontend development, 3D modeling, and game development with professional software &amp; tools.</li>
+<li><strong>Improved token efficiency</strong>: Qwen4 substantially lowers the overall cost of task completion. Tasks require fewer interaction rounds, and within each round, thinking is markedly more concise across all effort levels, with the levels now clearly better separated. Paired with the architectural gains in inference efficiency, tasks complete faster and at lower cost.</li>
+</ul>
+</blockquote>
+<ul>
+<li>
+<p><strong>高效的模型架构设计</strong>：基于线性注意力与稀疏注意力的混合架构，Qwen4 架构在长序列场景中展现出卓越的效率——推理速度更快且缓存占用大幅降低，从而实现了原生 1,000,000-token 上下文窗口。结合 n-gram Embeddings，该架构在不增加额外计算或加速器内存开销的情况下提升了模型质量。</p>
+</li>
+<li>
+<p><strong>显著增强的长周期 Agent 能力</strong>：现实世界的生产力几乎涵盖每个行业和每个职业。在 Qwen4 的开发过程中，我们深入研究了知识工作的工作流，不断扩展模型的知识与能力边界，并在需要持续、长期任务交付的场景中取得了实质性的进展，目标是成为真正具备实力的工作助手。Qwen4 在视觉与创意交付物的编码方面也能提供更强性能，例如前端开发、3D 建模和游戏开发，并使用专业软件与工具。</p>
+</li>
+<li>
+<p><strong>改进的 Token 效率</strong>：Qwen4 显著降低了任务完成的整体成本。任务所需的交互轮次更少，而在每轮中，思考在所有努力级别上都明显更简洁，各级别之间已清晰区分。结合推理效率方面的架构提升，任务完成得更快且成本更低。</p>
+</li>
+</ul>
+<blockquote>
+<h2 id="model-overview">Model Overview</h2>
+</blockquote>
+<h2 id="模型概览">模型概览</h2>
+<blockquote>
+<ul>
+<li>Type: Causal Language Model with Vision Encoder</li>
+<li>Training Stage: Pre-training &amp; Post-training</li>
+<li>Language Model
+<ul>
+<li>Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP
+<ul>
+<li>Hidden Dimension: 2048</li>
+<li>Token Embedding: 248320 (Padded)</li>
+<li>N-gram Embedding: 10,000,000 (bigrams/trigrams at layer 2)</li>
+<li>Number of Layers: 40</li>
+<li>Hidden Layout: 10 × (3 × (Gated DeltaNet → MoE) → 1 × (Qwen Sparse Attention → MoE))</li>
+<li>Gated DeltaNet:</li>
+<li>Number of Linear Attention Heads: 32 for V and 16 for QK
+- Head Dimension: 128</li>
+<li>Qwen Sparse Attention:</li>
+<li>Number of Attention Heads: 16 for Q and 2 for KV
+- Head Dimension: 256
+- Rotary Position Embedding Dimension: 64
+- Indexer Structure: MQA with 4 Query Heads and 1 Shared Key Head
+- Indexer Head Dimension: 128
+- Budget: 512 blocks or 2048 tokens</li>
+<li>Mixture Of Experts</li>
+<li>Number of Experts: 256
+- Number of Activated Experts: 8 Routed + 1 Shared
+- Expert Intermediate Dimension: 512</li>
+<li>Gated Residual:</li>
+<li>Number of Branches: 4
+- Bottleneck Rank: 256</li>
+<li>LM Output: 248320 (Padded)</li>
+<li>MTP: 1 layer, trained with multi-steps</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Context Length: 1,048,576 natively.</li>
+</ul>
+</blockquote>
+<ul>
+<li>类型：带视觉编码器的因果语言模型</li>
+<li>训练阶段：预训练与后训练</li>
+<li>语言模型
+<ul>
+<li>参数量：35B（激活参数 3B），外加 20B n-gram 嵌入和 2B MTP
+<ul>
+<li>隐藏维度：2048</li>
+<li>Token 嵌入：248320（已填充）</li>
+<li>N-gram 嵌入：10,000,000（第 2 层的 bigrams/trigrams）</li>
+<li>层数：40</li>
+<li>隐藏层布局：10 × (3 × (Gated DeltaNet → MoE) → 1 × (Qwen Sparse Attention → MoE))</li>
+<li>Gated DeltaNet：</li>
+<li>线性注意力头数：V 为 32 个，QK 为 16 个
+- 头维度：128</li>
+<li>Qwen Sparse Attention：</li>
+<li>注意力头数：Q 为 16 个，KV 为 2 个
+- 头维度：256
+- 旋转位置嵌入维度：64
+- Indexer 结构：MQA，4 个 Query Head 和 1 个共享 Key Head
+- Indexer 头维度：128
+- 预算：512 个块或 2048 个 token</li>
+<li>混合专家模型</li>
+<li>专家数：256
+- 激活专家数：8 个路由专家 + 1 个共享专家
+- 专家中间维度：512</li>
+<li>门控残差：</li>
+<li>分支数：4
+- 瓶颈秩：256</li>
+<li>LM 输出：248320（已填充）</li>
+<li>MTP：1 层，采用多步训练</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>上下文长度：原生支持 1,048,576。</li>
+</ul>
+<blockquote>
+<h2 id="benchmark-results">Benchmark Results</h2>
+</blockquote>
+<h2 id="基准测试结果">基准测试结果</h2>
+<blockquote>
+<p><a href="https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png"><img alt="Qwen4-35B-A3B Benchmark Results" loading="lazy" src="https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png"></a></p>
+</blockquote>
+<p><a href="https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png"><img alt="Qwen4-35B-A3B 基准测试结果" loading="lazy" src="https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png"></a></p>
+<blockquote>
+<p>1. Terminal Bench 4.1, FrontierCode-AA 2.0, AA-Briefcase v1.1 and AutomationBench-AA: Scores are cited from <a href="https://artificialanalysis.ai/">Artificial Analysis</a>.<br>
+2. APEX-Agents v1.1: Scores are cited from the <a href="https://www.mercor.com/apex/apex-agents-leaderboard/">Mercor leaderboard</a>.<br>
+3. Work360: Our built-in benchmark for evaluating models&rsquo; capabilities across industrial and professional workflows.<br>
+4. ChartoGraphy: The scores of our models were obtained with min_pixels set to 4096×32×32.</p>
+</blockquote>
+<p>1. Terminal Bench 4.1、FrontierCode-AA 2.0、AA-Briefcase v1.1 与 AutomationBench-AA：分数引自 <a href="https://artificialanalysis.ai/">Artificial Analysis</a>。</p>
+<p>2. APEX-Agents v1.1：分数引自 <a href="https://www.mercor.com/apex/apex-agents-leaderboard/">Mercor leaderboard</a>。</p>
+<p>3. Work360：我们内置的 benchmark，用于评估模型在工业与专业工作流程中的能力。</p>
+<p>4. ChartoGraphy：我们模型的分数是在 min_pixels 设置为 4096×32×32 的条件下获得的。</p>
+<blockquote>
+<h2 id="quickstart">Quickstart</h2>
+</blockquote>
+<h2 id="快速开始">快速开始</h2>
+<blockquote>
+<p>For streamlined integration, we recommend using Qwen4-35B-A3B via APIs.</p>
+</blockquote>
+<p>为了实现更简化的集成，我们推荐使用 Qwen4-35B-A3B，通过 API。</p>
+<blockquote>
+<h3 id="serving-qwen4-35b-a3b">Serving Qwen4-35B-A3B</h3>
+</blockquote>
+<h3 id="部署-qwen4-35b-a3b">部署 Qwen4-35B-A3B</h3>
+<blockquote>
+<blockquote>
+<p>Inference efficiency and throughput vary significantly across frameworks. We recommend using the latest framework versions to ensure optimal performance and compatibility. For production workloads or high-throughput scenarios, dedicated serving engines such as SGLang, vLLM, and TokenSpeed are strongly recommended.</p>
+</blockquote>
+</blockquote>
+<p>不同框架之间，推理效率和吞吐量差异显著。我们建议使用最新的框架版本以确保最佳性能和兼容性。对于生产工作负载或高并发场景，强烈推荐使用 SGLang、vLLM 和 TokenSpeed 等专用服务引擎。</p>
+<blockquote>
+<p>Qwen4-35B-A3B can be deployed with popular inference frameworks for production-level serving, e.g.:</p>
+</blockquote>
+<p>Qwen4-35B-A3B 可借助流行的推理框架进行生产级部署与服务，例如：</p>
+<blockquote>
+<ul>
+<li><a href="https://www.sglang.io/">SGLang</a>: <a href="https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B Cookbook</a></li>
+<li><a href="https://vllm.ai/">vLLM</a>: <a href="https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B Recipe</a></li>
+<li><a href="https://lightseek.org/tokenspeed/">TokenSpeed</a>: <a href="https://lightseek.org/tokenspeed/recipes/models#qwen4-35b-a3b">Qwen4-35B-A3B Recipe</a></li>
+</ul>
+</blockquote>
+<ul>
+<li><a href="https://www.sglang.io/">SGLang</a>: <a href="https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B 实战教程</a></li>
+<li><a href="https://vllm.ai/">vLLM</a>: <a href="https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B 教程</a></li>
+<li><a href="https://lightseek.org/tokenspeed/">TokenSpeed</a>: <a href="https://lightseek.org/tokenspeed/recipes/models#qwen4-35b-a3b">Qwen4-35B-A3B 教程</a></li>
+</ul>
+<blockquote>
+<p>For local deployment, model repositories in compatible formats can be found in the model tree on the right. The Qwen4 architecture is supported by general-purpose inference engines such as <a href="https://huggingface.co/blog/qwen4#llama.cpp">llama.cpp</a>, <a href="https://ollama.com/library/qwen4">ollama</a>, <a href="https://unsloth.ai/docs/models/qwen4">unsloth</a>, <a href="https://huggingface.co/blog/qwen4#mlx">mlx-vlm</a>, and <a href="https://huggingface.co/blog/litert-community/qwen4-in-litertlm">LiteRT-LM</a> as well as by specialized inference engines for Qwen4.</p>
+</blockquote>
+<p>在本地部署时，兼容格式的模型仓库可以在右侧的模型树中找到。 Qwen4 架构由通用推理引擎支持，例如 <a href="https://huggingface.co/blog/qwen4#llama.cpp">llama.cpp</a>，<a href="https://ollama.com/library/qwen4">ollama</a>，<a href="https://unsloth.ai/docs/models/qwen4">unsloth</a>，<a href="https://huggingface.co/blog/qwen4#mlx">mlx-vlm</a>，以及 <a href="https://huggingface.co/blog/litert-community/qwen4-in-litertlm">LiteRT-LM</a>，此外还有专门针对 Qwen4 的推理引擎。</p>
+<blockquote>
+<h4 id="qwen4-tokenizer">Qwen4 Tokenizer</h4>
+</blockquote>
+<h4 id="qwen4-tokenizer-1">Qwen4 Tokenizer</h4>
+<blockquote>
+<p>Along with the model weights, we release a reference implementation of the Qwen4 Tokenizer/Processor. It ships with the original BPE vocabulary and provides methods for formatting messages into token sequences and parsing messages from generated token sequences. The implementation additionally depends on <code>tiktoken</code>, and <code>trust_remote_code=True</code> is required when creating the tokenizer instance. We recommend using this implementation.</p>
+</blockquote>
+<p>与模型权重一同，我们发布了 Qwen4 Tokenizer/Processor 的参考实现。它附带了原始 BPE 词汇表，并提供将消息格式化为 token 序列以及从生成的 token 序列中解析消息的方法。该实现还依赖 <code>tiktoken</code>，创建 tokenizer 实例时需要设置 <code>trust_remote_code=True</code>。我们推荐使用此实现。</p>
+<blockquote>
+<p>For ecosystems that rely on Jinja chat templates, we include one in <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main/tokenizer-compat/"><code>tokenizer-compat/</code></a> for backward compatibility only. Please note that although it produces the same formatted text, the resulting token IDs can be different, since the reference implementation distinguishes control tokens from regular tokens at the ID level.</p>
+</blockquote>
+<p>对于依赖 Jinja chat templates 的生态系统，我们仅在 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main/tokenizer-compat/"><code>tokenizer-compat/</code></a> 保留一个用于向后兼容。请注意，尽管它生成的格式化文本相同，但输出的 token IDs 可能不同，因为参考实现在 ID 级别上区分 control tokens 与 regular tokens。</p>
+<blockquote>
+<p>See <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/README-tokenizer.md"><code>README-tokenizer.md</code></a> for details.</p>
+</blockquote>
+<p>请参阅 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/README-tokenizer.md"><code>README-tokenizer.md</code></a> 以获取详细信息。</p>
+<blockquote>
+<h3 id="api-usage">API Usage</h3>
+</blockquote>
+<h3 id="api-用法">API 用法</h3>
+<blockquote>
+<blockquote>
+<p>We recommend using the following sets of sampling parameters for generation:</p>
+<ul>
+<li>Thinking Mode: <code>temperature=1.0</code>, <code>top_p=0.95</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=0.0</code>, <code>repetition_penalty=1.0</code></li>
+<li>Non-thinking Mode: <code>temperature=0.7</code>, <code>top_p=0.80</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=1.5</code>, <code>repetition_penalty=1.0</code></li>
+</ul>
+<p>Please note that the support for sampling parameters varies according to inference frameworks.</p>
+</blockquote>
+</blockquote>
+<p>建议使用以下采样参数进行生成：</p>
+<ul>
+<li>Thinking Mode: <code>temperature=1.0</code>, <code>top_p=0.95</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=0.0</code>, <code>repetition_penalty=1.0</code></li>
+<li>Non-thinking Mode: <code>temperature=0.7</code>, <code>top_p=0.80</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=1.5</code>, <code>repetition_penalty=1.0</code></li>
+</ul>
+<p>请注意，采样参数的支持因推理框架而异。</p>
+<blockquote>
+<h4 id="thinking-control">Thinking Control</h4>
+</blockquote>
+<h4 id="思考控制">思考控制</h4>
+<blockquote>
+<p>Qwen4 supports controlling thinking behavior via <code>reasoning_effort</code> and <code>preserve_thinking</code>. By default, Qwen4 operates in thinking mode <code>reasoning_effort=&quot;high&quot;</code> and <code>preserve_thinking</code> enabled.</p>
+</blockquote>
+<p>Qwen4 支持通过 <code>reasoning_effort</code> 和 <code>preserve_thinking</code> 控制思维行为。默认情况下，Qwen4 在思维模式 <code>reasoning_effort=&quot;high&quot;</code> 和 <code>preserve_thinking</code> 启用下运行。</p>
+<blockquote>
+<p>The supported reasoning effort levels are:</p>
+</blockquote>
+<p>支持的推理努力等级是：</p>
+<blockquote>
+<ul>
+<li><code>xhigh</code>: for complex tasks where quality matters most</li>
+<li><code>high</code>: for common tasks (default)</li>
+<li><code>low</code>: for fast responses with minimal thinking</li>
+<li><code>off</code>: disables thinking entirely</li>
+</ul>
+</blockquote>
+<ul>
+<li><code>xhigh</code>: 用于质量至关重要的复杂任务</li>
+<li><code>high</code>: 用于常见任务（默认）</li>
+<li><code>low</code>: 用于以最少思考获得快速响应</li>
+<li><code>off</code>: 完全禁用思考</li>
+</ul>
+<blockquote>
+<p>The <code>enable_thinking</code> switch can still be used and <code>enable_thinking=False</code> is equivalent to <code>reasoning_effort=&quot;off&quot;</code>. Please also note that the model may judge a task simple enough to answer directly without thinking, even at non-<code>off</code> reasoning effort levels.</p>
+</blockquote>
+<p><code>enable_thinking</code> 开关仍可使用，且 <code>enable_thinking=False</code> 等同于 <code>reasoning_effort=&quot;off&quot;</code>。还请注意，模型可能会判断任务足够简单，可直接作答而无需思考，即使在非 <code>off</code> 的推理强度级别下也是如此。</p>
+<blockquote>
+<blockquote>
+<p>In multi-turn agentic tasks, lower reasoning effort does not always reduce overall task completion time. Although it may produce faster per-turn responses, it can also lead to insufficient analysis, more failures, and repeated retries, which may increase total latency and token consumption.</p>
+</blockquote>
+</blockquote>
+<p>在多轮 Agent 任务中，较低的推理力度并不总能缩短整体任务完成时间。虽然它可能带来更快的单轮响应，但也可能导致分析不充分、失败率上升和重复重试，从而增加总延迟和 Token 消耗。</p>
+<blockquote>
+<h4 id="chat-completions-api">Chat Completions API</h4>
+</blockquote>
+<h1 id="聊天完成-api">聊天完成 API</h1>
+<blockquote>
+<p>The Chat Completions API is available in most inference frameworks, as well as on <a href="https://www.qwencloud.com/">Qwen Cloud</a>. You can call the API directly from your application, or connect it to agentic tools such as Qoder CLI and Qwen Code.</p>
+</blockquote>
+<p>Chat Completions API 可在大多数推理框架中使用，也可在 <a href="https://www.qwencloud.com/">Qwen Cloud</a> 上使用。你可以直接从应用程序调用该 API，也可以将其连接到 Qoder CLI 和 Qwen Code 等智能体工具。</p>
+<blockquote>
+<p>Below we show an example of calling the API directly. For connecting agentic applications, please refer to the respective guides for each tool.</p>
+</blockquote>
+<p>下面我们展示直接调用 API 的示例。关于连接代理应用，请参阅各工具的相应指南。</p>
+<blockquote>
+<hr>
+</blockquote>
+<p>(无输入内容可翻译)</p>
+<blockquote>
+<p>Before starting, make sure it is installed and the API key and the API base URL is configured, e.g.:</p>
+</blockquote>
+<p>开始之前，请确保已安装，并配置了 API 密钥和 API 基础 URL，例如：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl">pip install -U openai
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">&gt; <span class="c1"># Set the following accordingly</span>
+</span></span><span class="line"><span class="cl">&gt; <span class="nb">export</span> <span class="nv">OPENAI_BASE_URL</span><span class="o">=</span><span class="s2">&#34;http://localhost:8000/v1&#34;</span>
+</span></span><span class="line"><span class="cl">&gt; <span class="nb">export</span> <span class="nv">OPENAI_API_KEY</span><span class="o">=</span><span class="s2">&#34;EMPTY&#34;</span>
+</span></span><span class="line"><span class="cl">&gt; <span class="sb">```</span>
+</span></span><span class="line"><span class="cl">&gt; <span class="sb">```</span>python
+</span></span><span class="line"><span class="cl">&gt; from openai import OpenAI
+</span></span><span class="line"><span class="cl">&gt; <span class="c1"># Configured by environment variables</span>
+</span></span><span class="line"><span class="cl">&gt; <span class="nv">client</span> <span class="o">=</span> OpenAI<span class="o">()</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># Set the following accordingly</span>
+</span></span><span class="line"><span class="cl"><span class="nb">export</span> <span class="nv">OPENAI_BASE_URL</span><span class="o">=</span><span class="s2">&#34;http://localhost:8000/v1&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="nb">export</span> <span class="nv">OPENAI_API_KEY</span><span class="o">=</span><span class="s2">&#34;EMPTY&#34;</span>
+</span></span></code></pre></div><p>from openai import OpenAI</p>
+<h1 id="通过-环境变量-配置">通过 环境变量 配置</h1>
+<p>client = OpenAI()</p>
+<pre tabindex="0"><code>
+&gt; # Text-only Input
+&gt; messages = [
+&gt;     {&#34;role&#34;: &#34;user&#34;, &#34;content&#34;: &#34;Write a Python function to merge two sorted linked lists.&#34;},
+&gt; ]
+&gt; # Image Input
+&gt; # messages = [
+&gt; #     {
+&gt; #         &#34;role&#34;: &#34;user&#34;,
+&gt; #         &#34;content&#34;: [
+&gt; #             {
+&gt; #                 &#34;type&#34;: &#34;image_url&#34;,
+&gt; #                 &#34;image_url&#34;: {
+&gt; #                     &#34;url&#34;: &#34;https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/CI_Demo/mathv-1327.jpg&#34;
+&gt; #                 }
+&gt; #             },
+&gt; #             {
+&gt; #                 &#34;type&#34;: &#34;text&#34;,
+&gt; #                 &#34;text&#34;: &#34;The centres of the four illustrated circles are in the corners of the square. The two big circles touch each other and also the two little circles. With which factor do you have to multiply the radii of the little circles to obtain the radius of the big circles?\nChoices:\n(A) $\\frac{2}{9}$\n(B) $\\sqrt{5}$\n(C) $0.8 \\cdot \\pi$\n(D) 2.5\n(E) $1+\\sqrt{2}$&#34;
+&gt; #             }
+&gt; #         ]
+&gt; #     }
+&gt; # ]
+
+# 纯文本输入
+messages = [
+    {&#34;role&#34;: &#34;user&#34;, &#34;content&#34;: &#34;Write a Python function to merge two sorted linked lists.&#34;},
+]
+# 图像输入
+# messages = [
+#     {
+#         &#34;role&#34;: &#34;user&#34;,
+#         &#34;content&#34;: [
+#             {
+#                 &#34;type&#34;: &#34;image_url&#34;,
+#                 &#34;image_url&#34;: {
+#                     &#34;url&#34;: &#34;https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/CI_Demo/mathv-1327.jpg&#34;
+#                 }
+#             },
+#             {
+#                 &#34;type&#34;: &#34;text&#34;,
+#                 &#34;text&#34;: &#34;The centres of the four illustrated circles are in the corners of the square. The two big circles touch each other and also the two little circles. With which factor do you have to multiply the radii of the little circles to obtain the radius of the big circles?\nChoices:\n(A) $\\frac{2}{9}$\n(B) $\\sqrt{5}$\n(C) $0.8 \\cdot \\pi$\n(D) 2.5\n(E) $1+\\sqrt{2}$&#34;
+#             }
+#         ]
+#     }
+# ]
+
+&gt; # Video Input
+&gt; # messages = [
+&gt; #     {
+&gt; #         &#34;role&#34;: &#34;user&#34;,
+&gt; #         &#34;content&#34;: [
+&gt; #             {
+&gt; #                 &#34;type&#34;: &#34;video_url&#34;,
+&gt; #                 &#34;video_url&#34;: {
+&gt; #                     &#34;url&#34;: &#34;https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/video/N1cdUjctpG8.mp4&#34;
+&gt; #                 }
+&gt; #             },
+&gt; #             {
+&gt; #                 &#34;type&#34;: &#34;text&#34;,
+&gt; #                 &#34;text&#34;: &#34;How many porcelain jars were discovered in the niches located in the primary chamber of the tomb?&#34;
+&gt; #             }
+&gt; #         ]
+&gt; #     }
+&gt; # ]
+
+# 视频输入
+# messages = [
+#     {
+#         &#34;role&#34;: &#34;user&#34;,
+#         &#34;content&#34;: [
+#             {
+#                 &#34;type&#34;: &#34;video_url&#34;,
+#                 &#34;video_url&#34;: {
+#                     &#34;url&#34;: &#34;https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/video/N1cdUjctpG8.mp4&#34;
+#                 }
+#             },
+#             {
+#                 &#34;type&#34;: &#34;text&#34;,
+#                 &#34;text&#34;: &#34;在墓室主室的壁龛中发现了多少个瓷罐？&#34;
+#             }
+#         ]
+#     }
+# ]
+
+&gt; completion = client.chat.completions.create(
+&gt;     model=&#34;Qwen/Qwen4-35B-A3B&#34;,
+&gt;     messages=messages,
+&gt;     extra_body={
+&gt;         &#34;chat_template_kwargs&#34;: {
+&gt;             &#34;preserve_thinking&#34;: True,  # on by default
+&gt;             &#34;reasoning_effort&#34;: &#34;high&#34;,  # optional; supported levels: &#34;xhigh&#34;, &#34;high&#34;, &#34;low&#34;, &#34;off&#34; (default: high)
+&gt;         },
+&gt;     },
+&gt;     stream=True,
+&gt;     stream_options={&#34;include_usage&#34;: True},
+&gt; )
+
+```python
+completion = client.chat.completions.create(
+    model=&#34;Qwen/Qwen4-35B-A3B&#34;,
+    messages=messages,
+    extra_body={
+        &#34;chat_template_kwargs&#34;: {
+            &#34;preserve_thinking&#34;: True,  # 默认开启
+            &#34;reasoning_effort&#34;: &#34;high&#34;,  # 可选；支持等级: &#34;xhigh&#34;, &#34;high&#34;, &#34;low&#34;, &#34;off&#34; (默认: high)
+        },
+    },
+    stream=True,
+    stream_options={&#34;include_usage&#34;: True},
+)
+</code></pre><blockquote>
+<p>reasoning_content = &quot;&quot;
+answer_content = &quot;&quot;
+is_answering = False
+print(&quot;\n&quot; + &ldquo;=&rdquo; * 20 + &ldquo;Reasoning&rdquo; + &ldquo;=&rdquo; * 20 + &ldquo;\n&rdquo;)</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">====================Reasoning====================
+</span></span></code></pre></div><blockquote>
+<p>for chunk in completion:
+if not chunk.choices:
+print(&quot;\nUsage:&quot;)
+print(chunk.usage)
+continue</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="k">for</span> <span class="n">chunk</span> <span class="ow">in</span> <span class="n">completion</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="ow">not</span> <span class="n">chunk</span><span class="o">.</span><span class="n">choices</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">print</span><span class="p">(</span><span class="s2">&#34;</span><span class="se">\n</span><span class="s2">Usage:&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">print</span><span class="p">(</span><span class="n">chunk</span><span class="o">.</span><span class="n">usage</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="k">continue</span>
+</span></span></code></pre></div><blockquote>
+<p>delta = chunk.choices[0].delta</p>
+</blockquote>
+<p>delta = chunk.choices[0].delta</p>
+<blockquote>
+<p>if hasattr(delta, &ldquo;reasoning_content&rdquo;) and delta.reasoning_content is not None:
+if not is_answering:
+print(delta.reasoning_content, end=&quot;&quot;, flush=True)
+reasoning_content += delta.reasoning_content
+elif hasattr(delta, &ldquo;reasoning&rdquo;) and delta.reasoning is not None:
+if not is_answering:
+print(delta.reasoning, end=&quot;&quot;, flush=True)
+reasoning_content += delta.reasoning</p>
+</blockquote>
+<p>if hasattr(delta, &ldquo;reasoning_content&rdquo;) and delta.reasoning_content is not None:
+if not is_answering:
+print(delta.reasoning_content, end=&quot;&quot;, flush=True)
+reasoning_content += delta.reasoning_content
+elif hasattr(delta, &ldquo;reasoning&rdquo;) and delta.reasoning is not None:
+if not is_answering:
+print(delta.reasoning, end=&quot;&quot;, flush=True)
+reasoning_content += delta.reasoning</p>
+<blockquote>
+<p>if hasattr(delta, &ldquo;content&rdquo;) and delta.content:
+if not is_answering:
+print(&quot;\n&quot; + &ldquo;=&rdquo; * 20 + &ldquo;Answer&rdquo; + &ldquo;=&rdquo; * 20 + &ldquo;\n&rdquo;)
+is_answering = True
+print(delta.content, end=&quot;&quot;, flush=True)
+answer_content += delta.content</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl">    <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">delta</span><span class="p">,</span> <span class="s2">&#34;content&#34;</span><span class="p">)</span> <span class="ow">and</span> <span class="n">delta</span><span class="o">.</span><span class="n">content</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="ow">not</span> <span class="n">is_answering</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">            <span class="nb">print</span><span class="p">(</span><span class="s2">&#34;</span><span class="se">\n</span><span class="s2">&#34;</span> <span class="o">+</span> <span class="s2">&#34;=&#34;</span> <span class="o">*</span> <span class="mi">20</span> <span class="o">+</span> <span class="s2">&#34;Answer&#34;</span> <span class="o">+</span> <span class="s2">&#34;=&#34;</span> <span class="o">*</span> <span class="mi">20</span> <span class="o">+</span> <span class="s2">&#34;</span><span class="se">\n</span><span class="s2">&#34;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">is_answering</span> <span class="o">=</span> <span class="kc">True</span>
+</span></span><span class="line"><span class="cl">        <span class="nb">print</span><span class="p">(</span><span class="n">delta</span><span class="o">.</span><span class="n">content</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">&#34;&#34;</span><span class="p">,</span> <span class="n">flush</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">answer_content</span> <span class="o">+=</span> <span class="n">delta</span><span class="o">.</span><span class="n">content</span>
+</span></span></code></pre></div><blockquote>
+<p>messages.append({
+&ldquo;role&rdquo;: &ldquo;assistant&rdquo;,
+&ldquo;content&rdquo;: answer_content,
+&ldquo;reasoning_content&rdquo;: reasoning_content,
+})</p>
+<pre tabindex="0"><code></code></pre></blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="n">messages</span><span class="o">.</span><span class="n">append</span><span class="p">({</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;role&#34;</span><span class="p">:</span> <span class="s2">&#34;assistant&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;content&#34;</span><span class="p">:</span> <span class="n">answer_content</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;reasoning_content&#34;</span><span class="p">:</span> <span class="n">reasoning_content</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl"><span class="p">})</span>
+</span></span></code></pre></div><blockquote>
+<h2 id="best-practices">Best Practices</h2>
+</blockquote>
+<h2 id="最佳实践">最佳实践</h2>
+<blockquote>
+<p>To achieve optimal performance, we recommend the following settings:</p>
+</blockquote>
+<p>为了获得最佳性能，我们推荐以下设置：</p>
+<blockquote>
+<ol>
+<li><strong>Sampling Parameters</strong>: We suggest using the following sets of sampling parameters:
+- Thinking Mode: <code>temperature=1.0</code>, <code>top_p=0.95</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=0.0</code>, <code>repetition_penalty=1.0</code>
+<ul>
+<li>Non-thinking Mode: <code>temperature=0.7</code>, <code>top_p=0.80</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=1.5</code>, <code>repetition_penalty=1.0</code>
+For supported frameworks, you can adjust the <code>presence_penalty</code> parameter between 0 and 2 to reduce endless repetition. However, using a higher value may occasionally result in language mixing and a slight decrease in model performance.</li>
+</ul>
+</li>
+<li><strong>Adequate Output Length</strong>: To optimize performance on agentic tasks, we recommend allocating sufficient output length to allow the model to generate detailed and comprehensive responses. For frameworks that support separate token limits for internal reasoning and final outputs, we suggest the following configuration within the 1M context length:
+- Reasoning Content: Set the maximum output length to 262,144 tokens.
+<ul>
+<li>Final Response: Set the maximum output length to 131,072 tokens.
+These settings provide the necessary capacity for complex reasoning while ensuring ample space for high-quality final deliverables.</li>
+</ul>
+</li>
+<li><strong>Long Video Understanding</strong>: To optimize inference efficiency for plain text and images, the <code>size</code> parameter in the released <code>video_preprocessor_config.json</code> is conservatively configured. It is recommended to set the <code>longest_edge</code> parameter in the video_preprocessor_config file to 469,762,048 (corresponding to 224k video tokens) to enable higher frame-rate sampling for hour-scale videos and thereby achieve superior performance. For example,</li>
+</ol>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"> <span class="p">{</span><span class="nt">&#34;longest_edge&#34;</span><span class="p">:</span> <span class="mi">469762048</span><span class="p">,</span> <span class="nt">&#34;shortest_edge&#34;</span><span class="p">:</span> <span class="mi">4096</span><span class="p">}</span>
+</span></span></code></pre></div><p>Alternatively, override the default values via engine startup parameters. For implementation details, refer to: <a href="https://github.com/vllm-project/vllm/pull/34330">vLLM</a> / <a href="https://github.com/sgl-project/sglang/pull/18467">SGLang</a>.
+4. <strong>Video Frame Sampling</strong>: When vLLM is launched with <code>--media-io-kwargs '{&quot;video&quot;: {&quot;num_frames&quot;: -1}}'</code>, video frame sampling can be configured via <code>extra_body</code> (e.g., by setting <code>fps</code>). This feature is currently supported only in vLLM. By default, <code>fps=2</code> and <code>do_sample_frames=True</code>.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"> <span class="c1"># With `do_sample_frames=True`, you can customize the `fps` value to set your desired video sampling rate.</span>
+</span></span><span class="line"><span class="cl"> <span class="n">chat_response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">completions</span><span class="o">.</span><span class="n">create</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">     <span class="n">model</span><span class="o">=</span><span class="s2">&#34;Qwen/Qwen4-35B-A3B&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">     <span class="n">messages</span><span class="o">=</span><span class="n">messages</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">     <span class="n">extra_body</span><span class="o">=</span><span class="p">{</span>
+</span></span><span class="line"><span class="cl">         <span class="s2">&#34;mm_processor_kwargs&#34;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&#34;fps&#34;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&#34;do_sample_frames&#34;</span><span class="p">:</span> <span class="kc">True</span><span class="p">},</span>
+</span></span><span class="line"><span class="cl">     <span class="p">},</span> 
+</span></span><span class="line"><span class="cl"> <span class="p">)</span>
+</span></span></code></pre></div></blockquote>
+<ol>
+<li>
+<p><strong>采样参数</strong>：我们建议使用以下采样参数组合：</p>
+<ul>
+<li>思考模式：<code>temperature=1.0</code>、<code>top_p=0.95</code>、<code>top_k=20</code>、<code>min_p=0.0</code>、<code>presence_penalty=0.0</code>、<code>repetition_penalty=1.0</code></li>
+<li>非思考模式：<code>temperature=0.7</code>、<code>top_p=0.80</code>、<code>top_k=20</code>、<code>min_p=0.0</code>、<code>presence_penalty=1.5</code>、<code>repetition_penalty=1.0</code>
+对于支持的框架，您可以将 <code>presence_penalty</code> 参数在 0 到 2 之间进行调整，以减少无休止的重复。但请注意，使用过高的值可能偶尔会导致语言混用，并使模型性能略微下降。</li>
+</ul>
+</li>
+<li>
+<p><strong>充足的输出长度</strong>：为优化 Agentic 任务的性能，我们建议分配足够的输出长度，以便模型生成详尽且全面的回复。对于支持为内部推理和最终输出设置单独 Token 限制的框架，我们建议在 1M 上下文长度内采用以下配置：</p>
+<ul>
+<li>推理内容：将最大输出长度设置为 262,144 tokens。</li>
+<li>最终回复：将最大输出长度设置为 131,072 tokens。
+这些设置为复杂推理提供了必要的容量，同时确保有充足的空间生成高质量的最终结果。</li>
+</ul>
+</li>
+<li>
+<p><strong>长视频理解</strong>：为优化纯文本和图像的推理效率，已发布的 <code>video_preprocessor_config.json</code> 中的 <code>size</code> 参数采用了保守配置。建议将 <code>video_preprocessor_config</code> 文件中的 <code>longest_edge</code> 参数设置为 469,762,048（对应 224k 视频 tokens），以启用更高帧率的采样来处理小时级视频，从而获得卓越性能。例如：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span><span class="nt">&#34;longest_edge&#34;</span><span class="p">:</span> <span class="mi">469762048</span><span class="p">,</span> <span class="nt">&#34;shortest_edge&#34;</span><span class="p">:</span> <span class="mi">4096</span><span class="p">}</span>
+</span></span></code></pre></div><p>或者，通过引擎启动参数覆盖默认值。实现细节请参考：<a href="https://github.com/vllm-project/vllm/pull/34330">vLLM</a> / <a href="https://github.com/sgl-project/sglang/pull/18467">SGLang</a>。</p>
+</li>
+<li>
+<p><strong>视频帧采样</strong>：当使用 <code>--media-io-kwargs '{&quot;video&quot;: {&quot;num_frames&quot;: -1}}'</code> 启动 vLLM 时，可通过 <code>extra_body</code> 配置视频帧采样（例如设置 <code>fps</code>）。此功能目前仅在 vLLM 中支持。默认情况下，<code>fps=2</code> 且 <code>do_sample_frames=True</code>。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="c1"># 当 `do_sample_frames=True` 时，您可以自定义 `fps` 值以设置所需的视频采样率。</span>
+</span></span><span class="line"><span class="cl"><span class="n">chat_response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">chat</span><span class="o">.</span><span class="n">completions</span><span class="o">.</span><span class="n">create</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">    <span class="n">model</span><span class="o">=</span><span class="s2">&#34;Qwen/Qwen4-35B-A3B&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">messages</span><span class="o">=</span><span class="n">messages</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="n">extra_body</span><span class="o">=</span><span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;mm_processor_kwargs&#34;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&#34;fps&#34;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&#34;do_sample_frames&#34;</span><span class="p">:</span> <span class="kc">True</span><span class="p">},</span>
+</span></span><span class="line"><span class="cl">    <span class="p">},</span> 
+</span></span><span class="line"><span class="cl"><span class="p">)</span>
+</span></span></code></pre></div></li>
+</ol>
+<blockquote>
+<h2 id="citation">Citation</h2>
+</blockquote>
+<p>请提供需要翻译的英文正文内容。当前只有标题 “## Citation”，没有可翻译的段落。</p>
+<blockquote>
+<p>If you find our work helpful, feel free to give us a cite.</p>
+</blockquote>
+<p>如果你认为我们的工作有帮助，请随意引用我们的工作。</p>
+<pre tabindex="0"><code>@techreport{qwen2026design,
+    title       = {On the Design of {Qwen3.8-Next} Architecture: Evaluation, Efficiency, and Training Stability},
+    author      = {{Qwen Team}},
+    institution = {Alibaba Group},
+    month       = {August},
+    year        = {2026}
+}
+
+&gt; @misc{qwen4-35ba3b,
+&gt;     title  = {{Qwen4-35B-A3B}},
+&gt;     author = {{Qwen Team}},
+&gt;     month  = {December},
+&gt;     year   = {2026},
+&gt;     url    = {https://huggingface.co/Qwen/Qwen4-35B-A3B}
+&gt; }
+&gt; ```
+
+@misc{qwen4-35ba3b,
+    title  = {{Qwen4-35B-A3B}},
+    author = {{Qwen Team}},
+    month  = {12月},
+    year   = {2026},
+    url    = {https://huggingface.co/Qwen/Qwen4-35B-A3B}
+}
+
+&gt; Safetensors
+
+Safetensors
+
+&gt; Model size
+
+模型大小
+
+&gt; 57B params
+
+57B 参数
+
+&gt; Tensor type
+
+Tensor 类型
+
+&gt; BF16 I64
+
+BF16 I64
+
+&gt; ## Model tree for Qwen/Qwen4-35B-A3B
+
+## 模型树 Qwen/Qwen4-35B-A3B
+
+&gt; ## Spaces using Qwen/Qwen4-35B-A3B 11
+
+## 使用 Qwen/Qwen4-35B-A3B 的 Spaces 11
+
+&gt; ## Collection including Qwen/Qwen4-35B-A3B[2 items • Updated • 299](https://huggingface.co/collections/Qwen/qwen4)
+
+## 包含 Qwen/Qwen4-35B-A3B[2 项 • 更新 • 299](https://huggingface.co/collections/Qwen/qwen4)
+
+&gt; ## Evaluation results
+
+## 评测结果
+
+&gt; - [datacurve/deep-swe](https://huggingface.co/datasets/datacurve/deep-swe) · Deep Swe
+&gt; 	61.8 &lt;sup&gt;*&lt;/sup&gt;
+&gt; - [Idavidrein/gpqa](https://huggingface.co/datasets/Idavidrein/gpqa) · Diamond
+&gt; 	86.9 &lt;sup&gt;*&lt;/sup&gt;
+&gt; - [harborframework/terminal-bench](https://huggingface.co/datasets/harborframework/terminal-bench) · Terminalbench 4 1 [source](https://artificialanalysis.ai/models/qwen4-35b-a3b)
+&gt; 	21.2 &lt;sup&gt;*&lt;/sup&gt;
+
+- [datacurve/deep-swe](https://huggingface.co/datasets/datacurve/deep-swe) · Deep Swe
+	61.8 &lt;sup&gt;*&lt;/sup&gt;
+- [Idavidrein/gpqa](https://huggingface.co/datasets/Idavidrein/gpqa) · Diamond
+	86.9 &lt;sup&gt;*&lt;/sup&gt;
+- [harborframework/terminal-bench](https://huggingface.co/datasets/harborframework/terminal-bench) · Terminalbench 4 1 [来源](https://artificialanalysis.ai/models/qwen4-35b-a3b)
+	21.2 &lt;sup&gt;*&lt;/sup&gt;
+</code></pre>]]></content:encoded></item><item><title>迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为</title><link>https://BradleyZhang.github.io/DualHN/2026-12-03/04-michael-levins-platonic-space-hypothesis-aims-to-explain-emergent-behavior/</link><pubDate>Thu, 03 Dec 2026 01:21:33 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-03/04-michael-levins-platonic-space-hypothesis-aims-to-explain-emergent-behavior/</guid><description>&lt;p&gt;&lt;img alt="Qualia: Essays that go where curiosity leads" loading="lazy" src="https://www.quantamagazine.org/wp-content/uploads/2050/01/QUALIA-Banner-WITH-SPACER-1.webp"&gt;&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;“O&lt;/p&gt;
 &lt;/blockquote&gt;
