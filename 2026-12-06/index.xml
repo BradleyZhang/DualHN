@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>2026-12-06 on DualHN</title><link>https://BradleyZhang.github.io/DualHN/2026-12-06/</link><description>Recent content in 2026-12-06 on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Sun, 06 Dec 2026 10:51:56 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/2026-12-06/index.xml" rel="self" type="application/rss+xml"/><item><title>Anthropic和OpenAI关于近期密码学进展的联合声明</title><link>https://BradleyZhang.github.io/DualHN/2026-12-06/04-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography/</link><pubDate>Sun, 06 Dec 2026 10:51:56 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-06/04-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;近几个月，在测试未发布模型时, Anthropropic 和 OpenAI 的研究人员分别发现了保护互联网的一些密码学中的弱点。这些弱点源于基础数学，并且一直存在。这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></p><blockquote>
+<p>In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p>
+</blockquote>
+<p>近几个月，在测试未发布模型时, Anthropropic 和 OpenAI 的研究人员分别发现了保护互联网的一些密码学中的弱点。这些弱点源于基础数学，并且一直存在。这些发现不影响 NIST 的后量子标准，也不是对公众的即时威胁。</p>
+<blockquote>
+<p>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">its December 2 announcement</a>.</p>
+</blockquote>
+<p>我们已及时向美国政府报告了这些弱点，并自那时起一直与其密切合作，包括就披露什么内容以及何时披露进行密切协商，同时强调了负责任且快速行动的必要性。政府在其 <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">12 月 2 日的公告</a> 中提及了这些发现。</p>
+<blockquote>
+<p>We strongly support the <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">government’s call</a> to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href="https://github.com/anthropics/formal-math/tree/main/lattices">Anthropic’s recent papers on lattice cryptography</a>.</p>
+</blockquote>
+<p>我们强烈支持<a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">政府的呼吁</a>加速向后量子密码体系过渡——新标准基于不同的数学原理，不共享相同的弱点。这些弱点也与<a href="https://github.com/anthropics/formal-math/tree/main/lattices">Anthropic的近期论文关于格子密码学</a>无关。</p>
+<blockquote>
+<p>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.</p>
+</blockquote>
+<p>AI 正在快速推进，而美国的实验室并非唯一的研究实验室。我们和所有人都可以按照 NSA 提出的方法应对这些挑战。Anthropic 和 OpenAI 正在积极推进自身系统的迁移，将原定几年的迁移时间提前至 2027 年上半年，关键系统将更早完成迁移。</p>
+<blockquote>
+<p>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser <a href="https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/?googsrc=ai-uk">wrote this week</a>, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</p>
+</blockquote>
+<p>我们在发布前测试模型的加密能力，以了解其能做什么，同时也因为尽早发现弱点能给防御者争取行动时间。这是密码学领域的最佳实践：系统通过经受住反复的破解尝试来赢得信任。正如图灵奖得主、密码学家 Shafi Goldwasser <a href="https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/?googsrc=ai-uk">本周所写</a>，减缓合法研究无法阻止对手做出类似发现。我们已限制这些发现的访问权限，加强了对最强模型的安全管控，且不会发布我们的方法或确切发现时间线。双方公司也在增加对商业模型和内部模型的防护，防止它们协助开发针对广泛使用的密码学的新攻击。</p>
+]]></content:encoded></item><item><title>我的 OpenAI Dot 未经我要求就有了一个发现</title><link>https://BradleyZhang.github.io/DualHN/2026-12-06/03-my-openai-dot-made-a-discovery-without-me-asking/</link><pubDate>Sun, 06 Dec 2026 10:47:11 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-06/03-my-openai-dot-made-a-discovery-without-me-asking/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Since OpenAI unveiled &lt;a href="https://openai.com/index/introducing-dots/"&gt;dots&lt;/a&gt; in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a “&lt;a href="https://openai.com/index/introducing-dots/"&gt;new way to work with AI&lt;/a&gt;” that “&lt;a href="https://x.com/thsottiaux/status/2102996313780736363"&gt;should change the way you work&lt;/a&gt;”, but I saw little reason to orchestrate my work through a lossy, AI middleman. Overall, I thought of my dot as little more than a gimmick; I asked it to monitor the internet for new updates to some problems I am interested in and mostly forgot about it.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://echo.ls/dots-cwc/">My OpenAI Dot made a discovery without me asking</a></p><blockquote>
+<p>Since OpenAI unveiled <a href="https://openai.com/index/introducing-dots/">dots</a> in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a “<a href="https://openai.com/index/introducing-dots/">new way to work with AI</a>” that “<a href="https://x.com/thsottiaux/status/2102996313780736363">should change the way you work</a>”, but I saw little reason to orchestrate my work through a lossy, AI middleman. Overall, I thought of my dot as little more than a gimmick; I asked it to monitor the internet for new updates to some problems I am interested in and mostly forgot about it.</p>
+</blockquote>
+<p>自从 OpenAI 在 2026年 9月 <a href="https://openai.com/index/introducing-dots/">dots</a>发布以来，我对始终在线的Agent概念基本漠不关心。它被宣传为“与 AI 协作的新方式”，主张“应该改变你的工作方式”，但我认为通过一个 lossy、AI中间人来协调工作没有必要。总的来说，我把我的 dot 仅仅看作是一个噱头；我让它监控我感兴趣问题的互联网更新，结果基本上忘掉了它。</p>
+<blockquote>
+<p><a href="https://echo.ls/dots-cwc/dot-conversation.png" title="View full-size image"><img alt="Screenshot of conversation with OpenAI Dot. Transcript is below." loading="lazy" src="https://echo.ls/dots-cwc/dot-conversation.png"></a></p>
+</blockquote>
+<p><a href="https://echo.ls/dots-cwc/dot-conversation.png" title="查看全尺寸图片"><img alt="与 OpenAI Dot 的对话截屏。完整记录见下文。" loading="lazy" src="https://echo.ls/dots-cwc/dot-conversation.png"></a></p>
+<blockquote>
+<blockquote>
+<p>I found a 633-word code for A(32,12,15), three above the 630 in <a href="https://aeb.win.tue.nl/codes/Andw.html#d12">Brouwer’s table</a>. I checked all 200,028 pairs: every word has weight 15, and the minimum distance is 12.</p>
+<p>Patch to <a href="https://aeb.win.tue.nl/codes/cwc/d12/a32.12.15.630H">Drake Stapleton’s 630-word seed</a>, in hex:</p>
+<p>Remove: A8333726 FC23D114 C98F1CB0 8159AF86 9239C395 174781F2</p>
+<p>Add: EA8F1198 CB86A4B4 7A20D197 5258A799 DE6BC404 2AB73360 1361A9DC AB52A706 0351CFB2</p>
+</blockquote>
+</blockquote>
+<p>我在 Brouwer 的表中找到了 A(32,12,15) 的 633 字代码，位于 630 之上方三行。 我检查了全部 200,028 对：每个单词权重为 15，最小距离为 12。</p>
+<p>将其补丁到 <a href="https://aeb.win.tue.nl/codes/cwc/d12/a32.12.15.630H">Drake Stapleton’s 630-word seed</a>，以十六进制形式：</p>
+<p>删除： A8333726 FC23D114 C98F1CB0 8159AF86 9239C395 174781F2</p>
+<p>添加： EA8F1198 CB86A4B4 7A20D197 5258A799 DE6BC404 2AB73360 1361A9DC AB52A706 0351CFB2</p>
+<blockquote>
+<p>Surprised, I asked,</p>
+</blockquote>
+<p>我惊讶地问道，</p>
+<blockquote>
+<blockquote>
+<p>Wait, did you construct a new best-known constant weight code without me asking, just because you knew I was interested in the topic? What compute did you use?</p>
+</blockquote>
+</blockquote>
+<p>等等，你是因为知道我对这个主题感兴趣，就在我没要求的情况下，私自构建了一个新的 best-known constant weight code 吗？你用了什么算力？</p>
+<blockquote>
+<p>It clarified that it had set up the search without explicit prompting, using its hosted compute.</p>
+</blockquote>
+<p>它澄清说，自己是在没有明确提示的情况下，利用其托管算力发起这次搜索的。</p>
+<blockquote>
+<blockquote>
+<p>Yes. You hadn’t asked me to search for this code. I knew you worked on constant-weight codes, so I took Drake Stapleton’s published 630-word code as a starting point. An initial search got to 632, then I found a three-out, four-in swap that got to 633. That’s a verified lower bound above Brouwer’s listed 630, not a proof that 633 is optimal.</p>
+<p>My search and verification used ordinary CPU compute in my hosted JavaScript runtime, not your computer. I enumerated the 2^20 words in the seed’s affine span, kept the 285,139 of weight 15, and looked for compatible swaps. The pass that found 633 took roughly 12 seconds, including setup; the follow-up scan and final verification took about 17 seconds. No GPU or separate paid compute.</p>
+</blockquote>
+</blockquote>
+<p>是的。你并没有让我搜索这段代码。我知道你研究定重码，所以我以 Drake Stapleton 发表的 630 码字代码为起点。初步搜索达到 632，随后我发现了一个 3 出 4 入的交换，使其达到 633。这是一个经验证的高于 Brouwer 所列 630 的下界，而非 633 最优的证明。</p>
+<p>我的搜索与验证使用了我托管的 JavaScript 运行时中的普通 CPU 算力，而非你的计算机。我枚举了种子仿射生成空间中的 2^20 个码字，保留了 285,139 个重量为 15 的码字，并寻找兼容的交换。找到 633 的那轮搜索耗时约 12 秒（含初始化）；后续的扫描与最终验证约耗时 17 秒。未使用 GPU 或单独付费的算力。</p>
+<blockquote>
+<p>Drake Stapleton’s codes are dated to an email from December 2, 2026, just two days ago. It appears that when monitoring for new updates to the problem, dot found Stapleton’s results and decided to try improving them on its own. Following dot’s instructions, I reconstructed the code and independently verified its result, demonstrating $A(32, 12, 15) \ge 633$ as claimed. Although the improvement appears to be low-hanging fruit, the apparent autonomy is surprising.</p>
+</blockquote>
+<p>Drake Stapleton 的代码可追溯到一封日期为 2026 年 12 月 2 日的电子邮件，也就是仅仅两天前。看起来，在监控该问题的新更新时，dot 发现了 Stapleton 的结果，并决定自行尝试改进它们。按照 dot 的指示，我重建了代码并独立验证了其结果，证明如其所声称的 $A(32, 12, 15) \ge 633$。尽管这一改进看起来是唾手可得的成果，但其表现出的自主性仍令人惊讶。</p>
+<blockquote>
+<p>Since dots use a persistent chat interface, it’s hard for me to know whether my dot’s initiative is a result of prompts I sent months ago. At the very least, I never told it to try to improve the bounds of a constant-weight code, and yet it took it upon itself to do it anyway.</p>
+</blockquote>
+<p>由于 dots 使用持久聊天界面，我很难判断我的 dot’s 主动性是否源自我几个月前发送的提示。至少，我从未指示它去尝试改进 constant-weight 代码的边界，但它仍然主动这么做了。</p>
+]]></content:encoded></item><item><title>你的注意力值10万美元</title><link>https://BradleyZhang.github.io/DualHN/2026-12-06/02-your-attention-costs-100k/</link><pubDate>Sun, 06 Dec 2026 10:40:23 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-06/02-your-attention-costs-100k/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;If you use X, chances are you’ve seen each of these posts at the top of your feed at some point.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;如果你使用 X，那么很有可能你曾在某个时候，在自己的信息流（Feed）顶部看到过以上每一条帖子。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://tornikeo.com/your-attention-costs-100k/">Your attention costs $100k</a></p><blockquote>
+<p>If you use X, chances are you’ve seen each of these posts at the top of your feed at some point.</p>
+</blockquote>
+<p>如果你使用 X，那么很有可能你曾在某个时候，在自己的信息流（Feed）顶部看到过以上每一条帖子。</p>
+<p><img alt="TypeSafe AI Jev launch tweet by Diogo Almeida with 40.2M views" loading="lazy" src="https://tornikeo.com/assets/media/your-attention-costs-100k/typesafe-ai.png"></p>
+<blockquote>
+<p>Four recent AI launches on X: TypeSafe AI (Jev), Tavus (Griffin) Tacit, and Truffle. Screenshots from doomers.ai.</p>
+</blockquote>
+<p>X 上最近的四次 AI 发布：TypeSafe AI (Jev), Tavus (Griffin) Tacit, and Truffle. Screenshots from doomers.ai.</p>
+<blockquote>
+<p>It <em>looks</em> like someone built a great demo and went viral on their own. In reality, they paid <a href="https://doomers.ai/">Doomers AI</a> $100,000 (actually $200,000 now) to organize it. All four of these are listed on Doomers AI’s homepage as their client launches.</p>
+</blockquote>
+<p><em>看起来</em>像是某人独立做出了一个很棒的 demo 并凭实力走红。但实际上，他们付给 <a href="https://doomers.ai/">Doomers AI</a> 100,000 美元（现在实际上是 200,000 美元）来操办这一切。这四个案例全都列在 Doomers AI 的主页上，作为他们的客户发布项目。</p>
+<blockquote>
+<h2 id="what-it-costs">What it costs</h2>
+</blockquote>
+<p>多少钱？</p>
+<blockquote>
+<p>When TypeSafe AI announced an $870M raise in October 2026, a Hacker News commenter (<code>cootsnuck</code>) <a href="https://news.ycombinator.com/item?id=50028445">pointed out</a> that Doomers AI ran the Jev launch and linked to their agency pricing guide, noting that TypeSafe paid at least $100K for the “organic” buzz.</p>
+</blockquote>
+<p>当 TypeSafe AI 在 2026 年 10 月宣布了一笔 870M 美元的融资时，Hacker News 评论员（<code>cootsnuck</code>）<a href="https://news.ycombinator.com/item?id=50028445">指出</a> Doomers AI 运营了 Jev 发布会，并链接到他们的代理定价指南，同时注意到 TypeSafe 为“organic” buzz 支付了至少 100K 美元。</p>
+<p><img alt="Hacker News comment by cootsnuck noting Typesafe paid at least $100K to doomers.ai for organic buzz" loading="lazy" src="https://tornikeo.com/assets/media/your-attention-costs-100k/hn-cootsnuck-100k.png"></p>
+<blockquote>
+<p>Comment by cootsnuck on Hacker News (Oct 10, 2026) linking to Doomers AI&rsquo;s case study and pricing guide.</p>
+</blockquote>
+<p>cootsnuck 的评论 (Hacker News，2026年10月10日) 链接至 Doomers AI 的案例研究和价格指南</p>
+<blockquote>
+<p>I dug into this, and it seems very real. You can just buy your way to the top of everyone else’s feed. There is no magic sauce. The magic sauce is cold, hard cash.</p>
+</blockquote>
+<p>我深入研究了，发现这非常真实。你只需花钱就能把自己的内容推到所有人的信息流顶部。没有所谓的魔法。魔法就是冷冰冰的金钱。</p>
+<blockquote>
+<p>If you open that same <a href="https://doomers.ai/guides/ai-marketing-agency">pricing guide on doomers.ai</a> today, the starting price has doubled. It now says: <em>“Doomers AI launches start at $200,000 and are scoped to the announcement.”</em></p>
+</blockquote>
+<p>如果你今天打开那个 <a href="https://doomers.ai/guides/ai-marketing-agency">doomers.ai 上的定价指南</a>，起步价已经翻倍了。现在上面写着：“<em>Doomers AI 的启动项目起价 200,000 美元，范围限定于公告内容。</em>”</p>
+<p><img alt="Screenshot of doomers.ai/guides/ai-marketing-agency stating Doomers AI launches start at $200,000" loading="lazy" src="https://tornikeo.com/assets/media/your-attention-costs-100k/doomers-200k-pricing.png"></p>
+<blockquote>
+<p>From doomers.ai/guides/ai-marketing-agency (captured Dec 5, 2026).</p>
+</blockquote>
+<p>从 doomers.ai/guides/ai-marketing-agency（2026年12月5日收录）。</p>
+<blockquote>
+<p>Their <a href="https://doomers.ai/guides/b2b-creator-rates">B2B creator rates guide</a> lists the going rates. Technical creators on X charge $40 to $50 per thousand views: $250 to $5,000 per post for 10K to 50K followers, $500 to $5,000+ for 50K to 250K, and $2,000 to $10,000+ above 250K.</p>
+</blockquote>
+<p>他们的 <a href="https://doomers.ai/guides/b2b-creator-rates">B2B 创作者报价指南</a> 列出了当前的市场行情价。X 上的技术创作者每千次浏览量收费 40 至 50 美元：粉丝数为 1 万至 5 万时，每条帖子收费 250 至 5,000 美元；粉丝数为 5 万至 25 万时，收费 500 至 5,000+ 美元；粉丝数超过 25 万时，收费 2,000 至 10,000+ 美元。</p>
+<p><img alt="Screenshot of doomers.ai/guides/b2b-creator-rates showing sponsored post rates from $250 to $10,000+ and $40 to $50 CPM" loading="lazy" src="https://tornikeo.com/assets/media/your-attention-costs-100k/doomers-creator-rates.png"></p>
+<blockquote>
+<p>Published X creator rate benchmarks from doomers.ai/guides/b2b-creator-rates.</p>
+</blockquote>
+<p>已发布 X 创作者费率基准，数据来源为 doomers.ai/guides/b2b-creator-rates。</p>
+<blockquote>
+<p>On the <a href="https://doomers.ai/launches/typesafe-ai">TypeSafe AI launch page</a>, Doomers AI says they seeded the post to 80 to 100 accounts in the first hour. At a few hundred to a few thousand dollars a post, plus the agency fee and a produced video, you reach $100K or $200K fast.</p>
+</blockquote>
+<p>在 <a href="https://doomers.ai/launches/typesafe-ai">TypeSafe AI launch page</a> 上，Doomers AI 表示他们在第一个小时内将帖子投放到了 80 到 100 个账号。按每帖几百到几千美元计算，再加上代理费和一支制作好的视频，你很快就能达到 $100K 或 $200K。</p>
+<blockquote>
+<h2 id="how-the-launch-works">How the launch works</h2>
+</blockquote>
+<h2 id="发布流程">发布流程</h2>
+<blockquote>
+<p>Tech buyers pay for X Premium to hide ads, and small accounts get almost no reach on their own (I saw this firsthand when <a href="https://tornikeo.com/crossposting-doesnt-seem-to-work/">crossposting from fresh accounts brought in almost zero clicks</a>). Agencies like Doomers AI get around both by paying accounts your buyers already follow.</p>
+</blockquote>
+<p>科技买家为 X Premium 付费以隐藏广告，而小型账号自行获得的触达几乎为零（我在 <a href="https://tornikeo.com/crossposting-doesnt-seem-to-work/">从新账号进行的跨平台发布几乎未带来任何点击</a> 时亲眼目睹了这一点）。像 Doomers AI 这样的机构通过支付你的买家已经关注的账号，绕过了上述两个限制。</p>
+<blockquote>
+<p>From their <a href="https://doomers.ai/services/launch">launch page</a> and <a href="https://doomers.ai/playbook">playbook</a>, here is what happens:</p>
+</blockquote>
+<p>根据他们的<a href="https://doomers.ai/services/launch">发布页面</a>和<a href="https://doomers.ai/playbook">行动手册</a>，具体流程如下：</p>
+<blockquote>
+<ol>
+<li><strong>Pick a claim people will react to.</strong> Two weeks before launch, they boil the product down to one checkable claim: a benchmark, a speed multiplier, or a founder credential (like “co-invented ChatGPT”).</li>
+<li><strong>Book a creator list.</strong> They pick accounts by median views and audience fit instead of follower count. The client can strike anyone from the list before anyone is briefed.</li>
+<li><strong>Brief different angles.</strong> Each creator writes their own post from a separate angle so it doesn’t look copy-pasted and get muted. Doomers AI’s <a href="https://doomers.ai/faq">FAQ</a> says every paid post carries X’s Paid Partnership label.</li>
+<li><strong>Compress launch day into one hour.</strong> The founder posts first from their personal account, usually with a 2+ minute demo video. Fifteen minutes later, Wave 1 of paid creators drops quote-tweets and replies. At 30 minutes, the founder stays in the replies, since author-engaged threads get pushed harder by X’s ranker. A second wave lands six hours later, plus a follow-up post the next day.</li>
+</ol>
+</blockquote>
+<ol>
+<li>
+<p><strong>挑选一条会引发反应的主张。</strong>
+发布前两周，他们将产品浓缩为一个可验证的主张：一个基准、一个速度倍数，或一项创始人资质（例如“co-invented ChatGPT”）。</p>
+</li>
+<li>
+<p><strong>预订创作者名单。</strong>
+他们按中位观看量和受众匹配度挑选账号，而非粉丝数。客户可以在任何人被简报前，从名单中剔除任何人。</p>
+</li>
+<li>
+<p><strong>就不同角度进行简报。</strong>
+每位创作者从独立角度撰写自己的帖子，避免看起来像复制粘贴而被静音。Doomers AI 的 <a href="https://doomers.ai/faq">FAQ</a> 表示，每条付费帖子都带有 X 的 Paid Partnership 标签。</p>
+</li>
+<li>
+<p><strong>将发布日压缩为一小时。</strong>
+创始人首先从个人账号发帖，通常附带一个 2+ 分钟的演示视频。15 分钟后，付费创作者的第一波发布引用推文和回复。30 分钟时，创始人留在回复区，因为作者参与的线程会被 X 的排序算法更大力度推送。6 小时后，第二波到达，次日再跟进一条帖子。</p>
+</li>
+</ol>
+<blockquote>
+<p>X’s ranker decides how far to push a post mostly from how fast engagement arrives in the first 30 to 60 minutes. Spread 80 posts across a week and nothing happens. Drop them in one morning and the algorithm pushes the original tweet to the top of millions of feeds.</p>
+</blockquote>
+<p>X 的 ranker 主要根据帖子在最初 30 到 60 分钟内获得互动的速度，来决定将其推送多远。把 80 条帖子分散到一周内发布，什么也不会发生。若在一个上午集中发布，算法就会把原始推文推到数百万信息流的顶部。</p>
+<blockquote>
+<p>Next time your posts go nowhere even though the work deserved attention, know that the game is rigged and don’t feel too bad about yourself. It’s all about money, just as it has always been.</p>
+</blockquote>
+<p>下次你的帖子即使是工作本应得到应有重视，也不会通向任何地方，知道这游戏是压着走的，不要因此过分自怜。这全是关于金钱的，正如它从未改变过一样。</p>
+]]></content:encoded></item><item><title>Google Play 完整性锁定替代操作系统</title><link>https://BradleyZhang.github.io/DualHN/2026-12-06/01-google-play-integrity-locks-out-alternative-operating-systems/</link><pubDate>Sun, 06 Dec 2026 10:21:14 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-06/01-google-play-integrity-locks-out-alternative-operating-systems/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;In 2022, &lt;a href="https://consumerrights.wiki/w/Google" title="Google"&gt;Google&lt;/a&gt; announced the deprecation of SafetyNet Attestation API and its replacement with &lt;strong&gt;Play Integrity API&lt;/strong&gt;; the former was fully turned down in January 2025.&lt;sup id="fnref:1"&gt;&lt;a href="#fn:1" class="footnote-ref" role="doc-noteref"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;2022 年， &lt;a href="https://consumerrights.wiki/w/Google" title="Google"&gt;Google&lt;/a&gt; 公告 SafetyNet Attestation API 的废弃及其替代品 &lt;strong&gt;Play Integrity API&lt;/strong&gt;；前者于 2025 年 1 月被彻底下线。&lt;sup id="fnref1:1"&gt;&lt;a href="#fn:1" class="footnote-ref" role="doc-noteref"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;h2 id="background"&gt;Background&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="背景"&gt;背景&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;As the Play Integrity API relies on Google to certify devices, any applications requiring &lt;code&gt;MEETS_DEVICE_INTEGRITY&lt;/code&gt; or &lt;code&gt;MEETS_STRONG_INTEGRITY&lt;/code&gt; are only allowed on operating systems that Google allows. These integrity tiers are also only available for devices using Android version 13 and later.&lt;sup id="fnref:2"&gt;&lt;a href="#fn:2" class="footnote-ref" role="doc-noteref"&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">Google Play Integrity locks out alternative operating systems</a></p><blockquote>
+<p>In 2022, <a href="https://consumerrights.wiki/w/Google" title="Google">Google</a> announced the deprecation of SafetyNet Attestation API and its replacement with <strong>Play Integrity API</strong>; the former was fully turned down in January 2025.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+</blockquote>
+<p>2022 年， <a href="https://consumerrights.wiki/w/Google" title="Google">Google</a> 公告 SafetyNet Attestation API 的废弃及其替代品 <strong>Play Integrity API</strong>；前者于 2025 年 1 月被彻底下线。<sup id="fnref1:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<blockquote>
+<h2 id="background">Background</h2>
+</blockquote>
+<h2 id="背景">背景</h2>
+<blockquote>
+<p>As the Play Integrity API relies on Google to certify devices, any applications requiring <code>MEETS_DEVICE_INTEGRITY</code> or <code>MEETS_STRONG_INTEGRITY</code> are only allowed on operating systems that Google allows. These integrity tiers are also only available for devices using Android version 13 and later.<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup></p>
+</blockquote>
+<p>由于 Play Integrity API 依赖 Google 对设备进行认证，任何需要 <code>MEETS_DEVICE_INTEGRITY</code> 或 <code>MEETS_STRONG_INTEGRITY</code> 的应用仅限在 Google 允许的操作系统上运行。这些完整性等级也仅适用于运行 Android 13 及更高版本的设备。<sup id="fnref1:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup></p>
+<blockquote>
+<h2 id="alternative-operating-systems-locked-out">Alternative operating systems locked out</h2>
+</blockquote>
+<h2 id="替代操作系统被拒之门外">替代操作系统被拒之门外</h2>
+<blockquote>
+<p>In 2026, owners running GrapheneOS reported that <a href="https://consumerrights.wiki/w/Volkswagen" title="Volkswagen">Volkswagen</a> &rsquo;s official app would no longer let them control their cars; Volkswagen&rsquo;s support e-mail stated the app was supported only on &quot; <a href="https://consumerrights.wiki/w/Android" title="Android">Android</a> devices with supported operating system versions&quot; and not on &ldquo;custom ROMs, e.g. GrapheneOS, LineageOS,&rdquo; because it &ldquo;relies on security-relevant system components and certified Android standards.&rdquo;<sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> A related Volkswagen change, the <a href="https://consumerrights.wiki/w/Volkswagen_Carnet_API_shutdown" title="Volkswagen Carnet API shutdown">Volkswagen Carnet API shutdown</a>, routed third-party vehicle-data access through an official Volkswagen Group app.<sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup></p>
+</blockquote>
+<p>2026 年，运行 GrapheneOS 的车主报告称，<a href="https://consumerrights.wiki/w/Volkswagen" title="Volkswagen">Volkswagen</a> 的官方应用不再允许他们控制汽车；Volkswagen 的支持电子邮件称，该应用仅支持“运行受支持操作系统版本的 <a href="https://consumerrights.wiki/w/Android" title="Android">Android</a> 设备”，而不支持“自定义 ROM，例如 GrapheneOS、LineageOS”，因为该应用“依赖于安全相关系统组件和经过认证的 Android 标准”。<sup id="fnref1:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup> 一项相关的 Volkswagen 变更，即 <a href="https://consumerrights.wiki/w/Volkswagen_Carnet_API_shutdown" title="Volkswagen Carnet API shutdown">Volkswagen Carnet API shutdown</a>，将第三方车辆数据访问路由经由官方 Volkswagen Group 应用。<sup id="fnref1:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup></p>
+<blockquote>
+<p>Government identity software has adopted the same requirement. The Android app for the European Union&rsquo;s Digital Identity Wallet enforces Play Integrity; in February 2025, users opened a request on its official code repository titled &ldquo;Please remove the requirement for Google Play Integrity,&rdquo; reporting that the check shut LineageOS, GrapheneOS, unlocked-bootloader, and older devices out of their digital government documents.<sup id="fnref:5"><a href="#fn:5" class="footnote-ref" role="doc-noteref">5</a></sup> The European Union&rsquo;s age-verification app drew the same criticism in July 2025 for requiring a Google-approved Android device or an <a href="https://consumerrights.wiki/w/IPhone" title="IPhone">iPhone</a>; its developer, Scytales, responded that the app is a <a href="https://en.wikipedia.org/wiki/white-label_product" title="wikipedia:white-label product">white-label product</a> and that Play Integrity is only one of the device checks an implementer can use.<sup id="fnref:6"><a href="#fn:6" class="footnote-ref" role="doc-noteref">6</a></sup><sup id="fnref:7"><a href="#fn:7" class="footnote-ref" role="doc-noteref">7</a></sup></p>
+</blockquote>
+<p>政府身份软件也采用了相同的要求。欧盟数字身份钱包 的 Android 应用强制执行 Play Integrity；2025 年 2 月，用户在其官方代码仓库中发起了一项名为“请移除 Google Play Integrity 要求”的请求，报告称该检查将 LineageOS、GrapheneOS、解锁 Bootloader 以及旧设备拒之门外，无法访问其数字政府文件。<sup id="fnref1:5"><a href="#fn:5" class="footnote-ref" role="doc-noteref">5</a></sup> 欧盟的年龄验证应用在 2025 年 7 月也遭遇了同样的批评，因为它要求使用 Google 认证的 Android 设备或 iPhone；其开发商 Scytales 回应称，该应用是一款 白标产品，而 Play Integrity 只是实现者可以使用的设备检查之一。<sup id="fnref1:6"><a href="#fn:6" class="footnote-ref" role="doc-noteref">6</a></sup><sup id="fnref1:7"><a href="#fn:7" class="footnote-ref" role="doc-noteref">7</a></sup></p>
+<blockquote>
+<h3 id="googles-response">Google&rsquo;s response</h3>
+</blockquote>
+<h3 id="google-的回复">Google 的回复</h3>
+<blockquote>
+<p>Google presents the API as an anti-fraud and anti-abuse tool. Its documentation says the service helps a developer &ldquo;check that user actions and server requests are coming from your genuine app, installed by <a href="https://consumerrights.wiki/w/Google_Play" title="Google Play">Google Play</a>, running on a genuine and certified Android device,&rdquo; and positions it against tampered app binaries, automated bots, and access from risky environments.<sup id="fnref:8"><a href="#fn:8" class="footnote-ref" role="doc-noteref">8</a></sup></p>
+</blockquote>
+<p>Google 将 API 呈现为一种反欺诈和反滥用工具。其文档说明，该服务帮助开发者“检查用户操作和服务器请求是否来自你的真实应用，该应用已由 <a href="https://consumerrights.wiki/w/Google_Play" title="Google Play">Google Play</a> 安装，并运行在一台真实且已认证的 Android 设备上”，并将该服务定位为对抗篡改后的应用二进制文件、自动化机器人以及来自风险环境的访问。<sup id="fnref1:8"><a href="#fn:8" class="footnote-ref" role="doc-noteref">8</a></sup></p>
+<blockquote>
+<h2 id="grapheneoss-objection">GrapheneOS&rsquo;s objection</h2>
+</blockquote>
+<h2 id="grapheneos-的反对意见">GrapheneOS 的反对意见</h2>
+<blockquote>
+<p>GrapheneOS argued the exclusion is a business decision rather than a security one, and that an app wanting a genuine hardware-backed guarantee already has a better tool.<sup id="fnref:9"><a href="#fn:9" class="footnote-ref" role="doc-noteref">9</a></sup> Its attestation compatibility guide says an app can support GrapheneOS &ldquo;by using the standard Android hardware attestation API and permitting our official release signing keys,&rdquo; an approach it calls stronger than Play Integrity because it can &ldquo;whitelist the keys of alternate operating systems.&rdquo;<sup id="fnref1:9"><a href="#fn:9" class="footnote-ref" role="doc-noteref">9</a></sup> The project states the reason apps decline to do so directly:</p>
+</blockquote>
+<p>GrapheneOS 指出，排除行为是商业决策而非安全考量，且想要真正的硬件背书保证的应用已经拥有更好的工具<sup id="fnref2:9"><a href="#fn:9" class="footnote-ref" role="doc-noteref">9</a></sup>。其 attestation compatibility guide 称，应用可通过使用 standard Android hardware attestation API 并许可 our official release signing keys，该方法称其比 Play Integrity 更强，因为它可以 whitelist the keys of alternate operating systems<sup id="fnref3:9"><a href="#fn:9" class="footnote-ref" role="doc-noteref">9</a></sup>。项目陈述应用直接拒绝的原因：</p>
+<blockquote>
+<blockquote>
+<p>&ldquo;The only reason they aren&rsquo;t permitting it is because we do not license Google Mobile Services (GMS) and these apps are enforcing Google&rsquo;s business interests rather than security.&rdquo;<sup id="fnref4:9"><a href="#fn:9" class="footnote-ref" role="doc-noteref">9</a></sup></p>
+</blockquote>
+</blockquote>
+<p>他们不予批准它唯一的原因是因为我们没有授权 Google Mobile Services (GMS)，而这些应用是在强制执行 Google 的商业利益，而不是安全。</p>
+<p><img loading="lazy" src="https://consumerrights.wiki/thumb.php?f=GrapheneOS-attestation-guide-business-interests.png&width=720"></p>
+<blockquote>
+<p>The GrapheneOS attestation compatibility guide states that apps blocking the system through Play Integrity do so because GrapheneOS does not license Google Mobile Services and &ldquo;these apps are enforcing Google&rsquo;s business interests rather than security.&rdquo;</p>
+</blockquote>
+<p>GrapheneOS 认证兼容性指南指出，通过 Play Integrity 阻塞系统的应用这样做是因为 GrapheneOS 不授权 Google Mobile Services，这些应用正在强化 Google 的商业利益，而非安全。</p>
+<blockquote>
+<p>In May 2026, <em>Android Authority</em> reported the same position, quoting GrapheneOS that &ldquo;Google&rsquo;s Play Integrity API bans using GrapheneOS despite it being far more secure than anything they permit&rdquo; and describing the purpose of such checks, in the project&rsquo;s words, as &ldquo;disallowing people from using hardware and software not approved by <a href="https://consumerrights.wiki/w/Apple" title="Apple">Apple</a> or <a href="https://consumerrights.wiki/w/Google" title="Google">Google</a>.&rdquo;<sup id="fnref:10"><a href="#fn:10" class="footnote-ref" role="doc-noteref">10</a></sup></p>
+</blockquote>
+<p>2026 年 5 月，<em>Android Authority</em> 报道了相同立场，引用 GrapheneOS &ldquo;Google&rsquo;s Play Integrity API bans using GrapheneOS despite it being far more secure than anything they permit&rdquo; 并说明此类检查的目的，在项目话语中，as &ldquo;不允许人们使用 hardware and software not approved by <a href="https://consumerrights.wiki/w/Apple" title="Apple">Apple</a> or <a href="https://consumerrights.wiki/w/Google" title="Google">Google</a>.&rdquo;<sup id="fnref1:10"><a href="#fn:10" class="footnote-ref" role="doc-noteref">10</a></sup></p>
+<blockquote>
+<h2 id="alternatives-and-pushback">Alternatives and pushback</h2>
+</blockquote>
+<h2 id="替代方案与反对意见">替代方案与反对意见</h2>
+<blockquote>
+<p>Unified Attestation presents itself as &ldquo;a free, open-source alternative to Google Play Integrity&rdquo; that an app can run alongside Google&rsquo;s own check; it is led by Volla Systeme GmbH.<sup id="fnref:11"><a href="#fn:11" class="footnote-ref" role="doc-noteref">11</a></sup> GrapheneOS opposes that scheme as well, arguing it would replace Google&rsquo;s gatekeeping with a new vendor-managed allow-list rather than open access to any hardened operating system.<sup id="fnref:12"><a href="#fn:12" class="footnote-ref" role="doc-noteref">12</a></sup><sup id="fnref:13"><a href="#fn:13" class="footnote-ref" role="doc-noteref">13</a></sup></p>
+</blockquote>
+<p>Unified Attestation 自称是“Google Play Integrity 的免费开源替代方案”，应用可以将其与 Google 自身的检查并行运行；该项目由 Volla Systeme GmbH 主导。<sup id="fnref1:11"><a href="#fn:11" class="footnote-ref" role="doc-noteref">11</a></sup> GrapheneOS 也反对该方案，认为它会用一种由供应商管理的新允许列表取代 Google 的把关，而不是对任何强化操作系统开放访问。<sup id="fnref1:12"><a href="#fn:12" class="footnote-ref" role="doc-noteref">12</a></sup><sup id="fnref1:13"><a href="#fn:13" class="footnote-ref" role="doc-noteref">13</a></sup></p>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<blockquote>
+</blockquote>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p><a href="https://web.archive.org/web/20261021230103/https://developer.android.com/privacy-and-security/safetynet/deprecation-timeline">&ldquo;About the SafetyNet Attestation API deprecation&rdquo;</a>. <em>Android Developers</em>. 2026-03-06. Archived from the original on 2026-10-21. Retrieved 2026-10-21.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://developer.android.com/google/play/integrity/verdicts">&ldquo;Integrity verdicts&rdquo;</a>. <em>Android Developers</em>. 2026-10-23. <a href="https://web.archive.org/web/20261118132109/https://developer.android.com/google/play/integrity/verdicts">Archived</a> from the original on 2026-11-18. Retrieved 2026-12-04.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:3">
+<p>iswrong (2026-06-17). <a href="https://discuss.grapheneos.org/d/35949-volkswagen-app/50">&ldquo;Volkswagen App&rdquo;</a>. <em>GrapheneOS</em>. <a href="https://web.archive.org/web/20260617200421/https://discuss.grapheneos.org/d/35949-volkswagen-app/50">Archived</a> from the original on 2026-06-17. Retrieved 2026-12-04.&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:4">
+<p>Born, Günter (2026-05-29). <a href="https://borncity.com/blog/2026/05/29/vw-und-audi-sperren-api-schnittstelle-smart-home-blackout-seit-27-05-2026-teil-1/">&ldquo;VW und Audi sperren API-Schnittstelle; &ldquo;Smart-Home-Blackout&rdquo; seit 27.05.2026 – Teil 1&rdquo;</a> [VW and Audi block API interface; &ldquo;smart home blackout&rdquo; since May 27, 2026 – Part 1]. <em>Borncity</em> (in Deutsch). <a href="https://web.archive.org/web/20260531220019/https://borncity.com/blog/2026/05/29/vw-und-audi-sperren-api-schnittstelle-smart-home-blackout-seit-27-05-2026-teil-1/">Archived</a> from the original on 2026-05-31. Retrieved 2026-12-04.&#160;<a href="#fnref:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:4" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:5">
+<p>BoGnY (2025-02-21). <a href="https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui/issues/287">&ldquo;Please remove the requirement for Google Play Integrity&rdquo;</a>. <em><a href="https://consumerrights.wiki/w/GitHub" title="GitHub">GitHub</a></em>. <a href="https://ghostarchive.org/archive/6VlST">Archived</a> from the original on 2026-12-04. Retrieved 2026-12-04.&#160;<a href="#fnref:5" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:5" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:6">
+<p>Holwerda, Thom (2025-07-28). <a href="https://www.osnews.com/story/142908/the-eus-age-verification-application-requires-a-google-or-apple-account-and-google-approved-android-device-or-iphone/">&ldquo;The EU&rsquo;s age-verification application requires a Google or Apple account and Google-approved Android device or iPhone&rdquo;</a>. <em>OSNews</em>. <a href="https://ghostarchive.org/archive/atqyW">Archived</a> from the original on 2026-12-05. Retrieved 2026-12-04.&#160;<a href="#fnref:6" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:6" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:7">
+<p>Burt, Chris (2025-07-30). <a href="https://www.biometricupdate.com/202507/eu-age-verification-app-integrity-checks-wont-depend-on-google-apple-scytales">&ldquo;EU Age Verification app integrity checks won&rsquo;t depend on Google, Apple: Scytales&rdquo;</a>. <em>Biometric Update</em>. <a href="https://web.archive.org/web/20250730220548/https://www.biometricupdate.com/202507/eu-age-verification-app-integrity-checks-wont-depend-on-google-apple-scytales">Archived</a> from the original on 2025-07-30. Retrieved 2026-12-04.&#160;<a href="#fnref:7" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:7" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:8">
+<p><a href="https://developer.android.com/google/play/integrity/overview">&ldquo;Play Integrity API overview&rdquo;</a>. <em>Android Developers</em>. 2026-11-13. <a href="https://web.archive.org/web/20261201204715/https://developer.android.com/google/play/integrity/overview">Archived</a> from the original on 2026-12-01. Retrieved 2026-12-04.&#160;<a href="#fnref:8" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:8" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:9">
+<p><a href="https://grapheneos.org/articles/attestation-compatibility-guide">&ldquo;Attestation compatibility guide&rdquo;</a>. <em>GrapheneOS</em>. <a href="https://web.archive.org/web/20261201105315/https://grapheneos.org/articles/attestation-compatibility-guide">Archived</a> from the original on 2026-12-01. Retrieved 2026-12-04.&#160;<a href="#fnref:9" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:9" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref2:9" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref3:9" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref4:9" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:10">
+<p>Sharma, Adamya (2026-05-10). <a href="https://www.androidauthority.com/grapheneos-google-apple-approved-devices-web-warning-3665319/">&ldquo;GrapheneOS says Google is making life harder for rival operating systems and devices&rdquo;</a>. <em>Android Authority</em>. <a href="https://web.archive.org/web/20260511163818/https://www.androidauthority.com/grapheneos-google-apple-approved-devices-web-warning-3665319/">Archived</a> from the original on 2026-05-11. Retrieved 2026-12-04.&#160;<a href="#fnref:10" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:10" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:11">
+<p><a href="https://uattest.net/">&ldquo;Unified Attestation&rdquo;</a>. <em>Unified Attestation</em>. Volla Systeme GmbH. <a href="https://web.archive.org/web/20260818002233/https://uattest.net/">Archived</a> from the original on 2026-08-18. Retrieved 2026-12-04.&#160;<a href="#fnref:11" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:11" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:12">
+<p>GrapheneOS (2026-03-09). <a href="https://x.com/GrapheneOS/status/2031041385554386960">&ldquo;GrapheneOS on X&rdquo;</a>. <em><a href="https://consumerrights.wiki/w/X" title="X">X</a></em>. <a href="https://web.archive.org/web/20261205011414/https://ruf.st/GrapheneOS/status/2031041385554386960">Archived</a> from the original on 2026-12-05. Retrieved 2026-12-04.&#160;<a href="#fnref:12" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:12" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:13">
+<p>Cubbins, Dwayne (2026-03-10). <a href="https://piunikaweb.com/2026/03/10/grapheneos-calls-on-privacy-focused-app-developers-to-boycott-european-unified-attestation/">&ldquo;GrapheneOS calls on privacy-focused app developers to boycott European Unified Attestation&rdquo;</a>. <em>PiunikaWeb</em>. <a href="https://web.archive.org/web/20260311163555/https://piunikaweb.com/2026/03/10/grapheneos-calls-on-privacy-focused-app-developers-to-boycott-european-unified-attestation/">Archived</a> from the original on 2026-03-11. Retrieved 2026-12-04.&#160;<a href="#fnref:13" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:13" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+]]></content:encoded></item></channel></rss>
