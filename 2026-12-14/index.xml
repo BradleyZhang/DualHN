@@ -1,0 +1,4277 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>2026-12-14 on DualHN</title><link>https://BradleyZhang.github.io/DualHN/2026-12-14/</link><description>Recent content in 2026-12-14 on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 14 Dec 2026 18:02:17 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/2026-12-14/index.xml" rel="self" type="application/rss+xml"/><item><title>安装 PWA 变得容易多了</title><link>https://BradleyZhang.github.io/DualHN/2026-12-14/05-installing-pwa-just-became-way-easier/</link><pubDate>Mon, 14 Dec 2026 18:02:17 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-14/05-installing-pwa-just-became-way-easier/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;The web is a great platform for building, discovering, and using applications. That’s why we’ve been working with the Chromium open-source community to make web app installation simpler and more flexible.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Web 是构建、发现和使用应用程序的绝佳平台。这就是我们一直与 Chromium 开源社区合作，致力于让 Web 应用安装变得更简单、更灵活的原因。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/">Making the web a better place to discover and install apps</a></p><blockquote>
+<p>The web is a great platform for building, discovering, and using applications. That’s why we’ve been working with the Chromium open-source community to make web app installation simpler and more flexible.</p>
+</blockquote>
+<p>Web 是构建、发现和使用应用程序的绝佳平台。这就是我们一直与 Chromium 开源社区合作，致力于让 Web 应用安装变得更简单、更灵活的原因。</p>
+<blockquote>
+<p>We’re excited to announce a new feature, available in Microsoft Edge and other Chromium-based browsers today, making it easier for you all to install the web apps you love and giving web developers new ways to reach users: the <strong>Web Install API</strong>.</p>
+</blockquote>
+<p>我们很高兴地宣布一项新功能，该功能今日已在 Microsoft Edge 和其他基于 Chromium 的浏览器中推出，它能让你们更轻松地安装自己喜欢的 Web 应用，并为 Web 开发者提供触达用户的新途径：<strong>Web Install API</strong>。</p>
+<blockquote>
+<h2 id="the-web-is-already-full-of-great-apps">The web is already full of great apps</h2>
+</blockquote>
+<h2 id="网络上已经充满了优秀的应用">网络上已经充满了优秀的应用</h2>
+<blockquote>
+<p>Chances are that you already use a lot of different apps in your browser for work, creativity, communication, or entertainment all the time. You might not realize that some of them can also be installed on your device to use them like any other standalone application.</p>
+</blockquote>
+<p>你很有可能已经一直在浏览器中使用很多不同的应用来工作、创作、沟通或娱乐。你可能没有意识到，其中一些也可以安装在你的设备上，像任何其他独立应用程序一样使用。</p>
+<blockquote>
+<p>Today, however, installing a web app isn’t always obvious. Maybe there’s an installation icon in the browser, or maybe the website offers instructions. Often, however, you might not realize that installing the app is even possible at all. Developers have also had limited control over when and how installation of their own app is offered to you.</p>
+</blockquote>
+<p>然而如今，安装一款 Web 应用并不总是显而易见。浏览器中可能有一个安装图标，或者网站可能会提供安装说明。但很多时候，你甚至可能意识不到这款应用还可以安装。开发人员对何时以及如何向用户提供其自身应用的安装选项，控制权也一直十分有限。</p>
+<blockquote>
+<h2 id="installing-web-apps-should-be-simple">Installing web apps should be simple</h2>
+</blockquote>
+<h2 id="安装-web-应用应该很简单">安装 Web 应用应该很简单</h2>
+<blockquote>
+<p>With the Web Install API, the web apps you already use in Microsoft Edge can now present an installation button directly in their own user interfaces, when and where they see fit. When you click that button, the browser takes over, offering a familiar and trusted installation experience:</p>
+</blockquote>
+<p>借助 Web Install API，你在 Microsoft Edge 中使用的 Web 应用现在可以在其自身用户界面中，在合适的时间和位置直接展示安装按钮。当你点击该按钮时，浏览器将接管安装流程，提供熟悉且值得信赖的安装体验：</p>
+<p><img alt="Microsoft Edge installation dialog for the PWAmp music player" loading="lazy" src="https://winblogs.thesourcemediaassets.com/sites/33/2026/12/web-install-pwamp-install-dialog.png"></p>
+<blockquote>
+<p>Microsoft Edge installation dialog for the PWAmp music player</p>
+</blockquote>
+<p>PWAmp 音乐播放器的 Microsoft Edge 安装对话框</p>
+<blockquote>
+<p>Try it yourself: <a href="https://microsoftedge.github.io/Demos/pwamp/?about">PWAmp, our demo music player</a>, has an install button built right into its interface.</p>
+</blockquote>
+<p>试试看：<a href="https://microsoftedge.github.io/Demos/pwamp/?about">PWAmp，我们的演示音乐播放器</a>，其界面中直接内置了一个安装按钮。</p>
+<blockquote>
+<p>The new installation button makes installing web apps more discoverable and more intuitive.</p>
+</blockquote>
+<p>新的安装按钮让安装 Web 应用变得更加容易发现，也更加直观。</p>
+<blockquote>
+<p>This doesn’t mean any website can silently install apps on your machine. Microsoft Edge remains in control of the installation flow, and your intent as a user remains central to the experience.</p>
+</blockquote>
+<p>这并不意味着任何网站都可以在你的设备上静默安装应用。Microsoft Edge 仍然主导着安装流程，而你作为用户的意图始终是这一体验的核心。</p>
+<blockquote>
+<h2 id="bringing-app-store-experiences-to-the-open-web">Bringing app store experiences to the open web</h2>
+</blockquote>
+<h2 id="将应用商店体验带到开放的-web">将应用商店体验带到开放的 Web</h2>
+<blockquote>
+<p>The Web Install API isn’t limited to web apps installing themselves. It can also be used by store websites to trigger the installation of other web apps.</p>
+</blockquote>
+<p>Web Install API 不仅限于 web 应用自行安装自身。它也可以由商店网站用于触发其他 web 应用的安装。</p>
+<blockquote>
+<p>In fact, the ability to trigger the installation flow from another site is a key part of the Web Install API, and it gives you a way to both discover and install web apps at the same time. You find a great web app through a curated catalog or a recommendation, and you can then install that web app on your device, right from where you are:</p>
+</blockquote>
+<p>事实上，能够从其他站点触发安装流程是 Web Install API 的一个关键部分，它让你能够同时发现和安装 Web 应用。你可以通过精选目录或推荐发现一款优秀的 Web 应用，然后直接在当前位置将其安装到你的设备上：</p>
+<p><img alt="Contoso app store showing web apps and an installation dialog" loading="lazy" src="https://winblogs.thesourcemediaassets.com/sites/33/2026/12/web-install-contoso-app-store.png"></p>
+<blockquote>
+<p>Contoso app store showing web apps and an installation dialog</p>
+</blockquote>
+<p>Contoso 应用商店显示 Web 应用和安装对话框</p>
+<blockquote>
+<p>Try it yourself: browse <a href="https://microsoftedge.github.io/Demos/pwa-store/">the Contoso App store demo</a> and install any of the apps in its catalog, without leaving the page.</p>
+</blockquote>
+<p>亲身体验一下：浏览 <a href="https://microsoftedge.github.io/Demos/pwa-store/">Contoso App store 演示</a>，无需离开页面即可安装其目录中的任意应用。</p>
+<blockquote>
+<p>When a web app is installed through the Web Install API, it gets its own icon in the Start menu and taskbar and its own separate window, so it looks and feels like a separate app on your device. However, Microsoft Edge still runs this app behind the scenes, providing you with the privacy and security benefits that underpin the web platform, and respecting any policies your organization has in place.</p>
+</blockquote>
+<p>当 Web 应用通过 Web Install API 安装时，它会在开始菜单和任务栏中拥有自己的图标，并拥有独立的窗口，因此在您的设备上看起来和使用起来都像是一个独立的应用。然而，Microsoft Edge 仍在后台运行该应用，为您提供支撑 Web 平台的隐私和安全保障，并遵循贵组织制定的任何策略。</p>
+<blockquote>
+<h2 id="guidance-for-web-developers">Guidance for web developers</h2>
+</blockquote>
+<h2 id="web-开发人员指南">Web 开发人员指南</h2>
+<blockquote>
+<p>If you’re a web developer and are excited to start using the Web Install API on your own website, there are two options available to you:</p>
+</blockquote>
+<p>如果你是一名 Web 开发人员，并且迫不及待地想在自己的网站上开始使用 Web Install API，你有以下两个选择：</p>
+<blockquote>
+<ul>
+<li>The HTML &lt;install&gt; element, a browser-provided install button you can just drop in.</li>
+<li>The navigator.install() browser API, giving you more control over the installation experience.</li>
+</ul>
+</blockquote>
+<ul>
+<li>HTML &lt;install&gt; 元素，一个可直接嵌入的、由浏览器提供的安装按钮。</li>
+<li>navigator.install() 浏览器 API，让你对安装体验拥有更多控制力。</li>
+</ul>
+<blockquote>
+<p>The HTML &lt;install&gt; element gives you a simple declarative way to get started while providing users with a browser-managed button they can quickly recognize. To install your own app, just drop the element in your HTML page:</p>
+</blockquote>
+<p>HTML &lt;install&gt; 元素为你提供了一种简单的声明式入门方式，同时为用户提供了一个由浏览器管理的按钮，用户可以快速识别它。要安装你自己的应用，只需将该元素放入你的 HTML 页面：</p>
+<pre tabindex="0"><code>&lt;install&gt;&lt;/install&gt;
+</code></pre><blockquote>
+<p>And to install a cross-origin app, just point to its manifest. You can even add fallback content that links to the app instead if the browser doesn’t support the install element yet:</p>
+</blockquote>
+<p>要安装跨源应用，只需指向其 manifest 即可。如果浏览器尚不支持 install 元素，你甚至可以添加回退内容，改为直接链接到该应用：</p>
+<pre tabindex="0"><code>&lt;install manifest=&#34;https://example.com/manifest.webmanifest&#34;&gt;
+  &lt;a href=&#34;https://example.com/&#34;&gt;Launch Awesome App&lt;/a&gt;
+&lt;/install&gt;
+</code></pre><blockquote>
+<p>It’s a great option that requires very few code changes to your existing app and gives your users a highly trusted way to install either your own app or third-party apps.</p>
+</blockquote>
+<p>这是一个很好的选择，只需对现有应用进行极少的代码更改，就能为用户提供一种高度可信的方式来安装您自己的应用或第三方应用。</p>
+<blockquote>
+<p>The browser is responsible for the general appearance of the button and its content, but you can still customize the button to match your app’s look and feel if you want:</p>
+</blockquote>
+<p>浏览器负责按钮及其内容的整体外观，但你仍可根据需要自定义按钮，使其与你 app 的整体外观和风格相匹配：</p>
+<p><img alt="Two examples of customized Install buttons" loading="lazy" src="https://winblogs.thesourcemediaassets.com/sites/33/2026/12/web-install-button-styles.png"></p>
+<blockquote>
+<p>Two examples of customized Install buttons</p>
+</blockquote>
+<p>两个自定义 Install 按钮示例</p>
+<blockquote>
+<p>To learn more, check out our <a href="https://github.com/MicrosoftEdge/Demos/blob/main/pwa-install-element/README.md">usage instructions and demo</a> and <a href="https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install">MDN for the full documentation</a>.</p>
+</blockquote>
+<p>如需了解更多信息，请查看我们的<a href="https://github.com/MicrosoftEdge/Demos/blob/main/pwa-install-element/README.md">使用说明和演示</a>和 <a href="https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install">MDN 完整文档</a>。</p>
+<blockquote>
+<p>If you need more control, for example by creating your own installation UI using HTML and CSS, use the navigator.install() browser API. This API lets you write your own HTML, CSS, and JavaScript code to design the installation experience, giving you full control over the UI. It’s more work, but it’s also a lot more flexible and can therefore adapt to more use cases.</p>
+</blockquote>
+<p>如果你需要更强的控制力，例如使用 HTML 和 CSS 创建你自己的安装 UI，那么请使用 navigator.install() 浏览器 API。该 API 让你能够编写自己的 HTML、CSS 和 JavaScript 代码来设计安装体验，从而完全掌控 UI。虽然工作量更大，但它的灵活性也高得多，因此可以适用于更多使用场景。</p>
+<blockquote>
+<p>However, because you design the installation experience yourself, installing apps via the navigator.install() API is subject to user permission, while the &lt;install&gt; button isn’t.</p>
+</blockquote>
+<p>然而，由于安装体验由你自行设计，通过 navigator.install() API 安装应用时需要获得用户许可，而 &lt;install&gt; 按钮则不需要。</p>
+<blockquote>
+<p>To install your own app:</p>
+</blockquote>
+<p>安装你自己的应用：</p>
+<pre tabindex="0"><code>const button = document.querySelector(&#39;#install&#39;);
+button.addEventListener(&#39;click&#39;, async () =&gt; {
+  try {
+    await navigator.install();
+  } catch (error) {
+    if (error.name === &#39;DataError&#39;) {
+      // Invalid install data.
+    } else if (error.name === &#39;AbortError&#39;) {
+      // The user cancelled, or the browser rejected the installation.
+    }
+  }
+});
+</code></pre><blockquote>
+<p>To install a third-party app instead, pass the app manifest URL and, optionally, its manifest ID, to the install method:</p>
+</blockquote>
+<p>若要改为安装第三方 app，请将 app manifest URL 以及可选的 manifest ID 传递给 install 方法：</p>
+<pre tabindex="0"><code>await navigator.install({
+  manifest: &#39;https://example.com/manifest.webmanifest&#39;,
+  manifestId: &#39;https://example.com/?source=pwa&#39;
+});
+</code></pre><blockquote>
+<p>To learn more, see our <a href="https://github.com/MicrosoftEdge/Demos/blob/main/pwa-install-api/README.md">usage instructions and demo</a>, and <a href="https://developer.mozilla.org/docs/Web/API/Navigator/install">MDN for the full documentation</a>.</p>
+</blockquote>
+<p>如需了解更多，请查看我们的<a href="https://github.com/MicrosoftEdge/Demos/blob/main/pwa-install-api/README.md">使用说明和演示</a>，以及 <a href="https://developer.mozilla.org/docs/Web/API/Navigator/install">MDN 完整文档</a>。</p>
+<blockquote>
+<p>Oh, and if you’re using <a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a> or another AI-powered coding assistant, you can also get all the support you need to use the Web Install API by installing <a href="https://developer.chrome.com/docs/modern-web-guidance">Modern Web Guidance</a>, a set of AI coding skills we’re developing in collaboration with Google that includes guidance for web app installation.</p>
+</blockquote>
+<p>哦，另外，如果您正在使用 <a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a> 或其他 AI 驱动的编程助手，您还可以通过安装 <a href="https://developer.chrome.com/docs/modern-web-guidance">Modern Web Guidance</a> 来获得使用 Web Install API 所需的所有支持，这是一套我们正在与 Google 合作开发的 AI 编程技能，其中包含 Web 应用安装的指导。</p>
+<blockquote>
+<p>The Microsoft Edge team has collaborated with the Chrome team to implement the API in Chromium. It is now available by default in Edge and Chrome version 158 and later (or other Chromium-based browsers with matching versions), on Windows, macOS, Linux, and ChromeOS.</p>
+</blockquote>
+<p>Microsoft Edge 团队已与 Chrome 团队合作，在 Chromium 中实现了该 API。现在，它已在 Windows、macOS、Linux 和 ChromeOS 上的 Edge 和 Chrome 158 及更高版本中默认可用（或其他匹配版本的基于 Chromium 的浏览器）。</p>
+<blockquote>
+<p>If you manage Microsoft Edge in your organization, your existing web app policies still apply. For example, the <a href="https://learn.microsoft.com/deployedge/microsoft-edge-policies/webappinstallbyuserenabled">WebAppInstallByUserEnabled</a> policy lets you turn off user-initiated web app installation entirely.</p>
+</blockquote>
+<p>如果您在组织中管理 Microsoft Edge，您现有的 Web 应用策略仍然适用。例如，<a href="https://learn.microsoft.com/deployedge/microsoft-edge-policies/webappinstallbyuserenabled">WebAppInstallByUserEnabled</a> 策略可以完全关闭用户发起的 Web 应用安装。</p>
+<blockquote>
+<h2 id="discover-and-install-your-favorite-apps">Discover and install your favorite apps</h2>
+</blockquote>
+<h2 id="发现并安装你喜欢的应用">发现并安装你喜欢的应用</h2>
+<blockquote>
+<p>The web makes it very easy to discover and to share content. And now, with the Web Install API in Microsoft Edge and other Chromium-based browsers, we’re making it easier to install apps too.</p>
+</blockquote>
+<p>Web 让发现和分享内容变得非常容易。现在，借助 Microsoft Edge 和其他基于 Chromium 的浏览器中的 Web Install API，我们也让安装应用变得更加容易。</p>
+<blockquote>
+<p>So, be on the lookout for new install experiences on your favorite web apps and, if you’re a web developer, try the Web Install API and let us know what you think.</p>
+</blockquote>
+<p>因此，请留意你最喜欢的 Web 应用上新的安装体验，如果你是一名 Web 开发者，请尝试 Web Install API，并告诉我们你的看法。</p>
+]]></content:encoded></item><item><title>消失的白色圣诞节</title><link>https://BradleyZhang.github.io/DualHN/2026-12-14/04-disappearing-white-christmas/</link><pubDate>Mon, 14 Dec 2026 18:00:25 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-14/04-disappearing-white-christmas/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="white-christmases-since-1951"&gt;White Christmases since 1951&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="1951-年以来的白色圣诞节"&gt;1951 年以来的白色圣诞节&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Dots show individual years. Lines show the five-year average ending that year.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;点表示单个年份。线表示截至该年的五年平均值。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Year&lt;/th&gt;
+&lt;th&gt;United States&lt;/th&gt;
+&lt;th&gt;US 5-year avg.&lt;/th&gt;
+&lt;th&gt;Germany, Austria and Switzerland&lt;/th&gt;
+&lt;th&gt;Germany, Austria, Switzerland 5-year avg.&lt;/th&gt;
+&lt;th&gt;Poland and Czechia&lt;/th&gt;
+&lt;th&gt;Poland, Czechia 5-year avg.&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;1951&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1952&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1953&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;67%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1954&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;38%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;67%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1955&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1956&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;71%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;55%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1957&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;28%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;52%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1958&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;30%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;38%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1959&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;13%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1960&lt;/td&gt;
+&lt;td&gt;61%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1961&lt;/td&gt;
+&lt;td&gt;39%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;86%&lt;/td&gt;
+&lt;td&gt;30%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1962&lt;/td&gt;
+&lt;td&gt;61%&lt;/td&gt;
+&lt;td&gt;42%&lt;/td&gt;
+&lt;td&gt;64%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;td&gt;79%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1963&lt;/td&gt;
+&lt;td&gt;75%&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;td&gt;64%&lt;/td&gt;
+&lt;td&gt;42%&lt;/td&gt;
+&lt;td&gt;93%&lt;/td&gt;
+&lt;td&gt;61%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1964&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;48%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;51%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1965&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;39%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;40%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1966&lt;/td&gt;
+&lt;td&gt;57%&lt;/td&gt;
+&lt;td&gt;42%&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;39%&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1967&lt;/td&gt;
+&lt;td&gt;11%&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;34%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1968&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1969&lt;/td&gt;
+&lt;td&gt;61%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;td&gt;73%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;41%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1970&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;93%&lt;/td&gt;
+&lt;td&gt;57%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1971&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1972&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;44%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1973&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1974&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1975&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;45%&lt;/td&gt;
+&lt;td&gt;13%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1976&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;57%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1977&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1978&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1979&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1980&lt;/td&gt;
+&lt;td&gt;46%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1981&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1982&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;30%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1983&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1984&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1985&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;28%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1986&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;77%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;93%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1987&lt;/td&gt;
+&lt;td&gt;15%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1988&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1989&lt;/td&gt;
+&lt;td&gt;57%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1990&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1991&lt;/td&gt;
+&lt;td&gt;11%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;13%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1992&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1993&lt;/td&gt;
+&lt;td&gt;46%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;15%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1994&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;41%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1995&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1996&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;45%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;34%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1997&lt;/td&gt;
+&lt;td&gt;15%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;30%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1998&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1999&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2000&lt;/td&gt;
+&lt;td&gt;58%&lt;/td&gt;
+&lt;td&gt;28%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2001&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;59%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2002&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;34%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;71%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2003&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2004&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;34%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;41%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2005&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;41%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2006&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2007&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2008&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2009&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2010&lt;/td&gt;
+&lt;td&gt;46%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;82%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;86%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2011&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2012&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2013&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2014&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2015&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2016&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2017&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2018&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2019&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2020&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2021&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;3%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;td&gt;11%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2022&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;2%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;13%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2023&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;2%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2024&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2025&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/blockquote&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;年份&lt;/th&gt;
+&lt;th&gt;美国&lt;/th&gt;
+&lt;th&gt;美国 5 年平均值&lt;/th&gt;
+&lt;th&gt;德国、奥地利和瑞士&lt;/th&gt;
+&lt;th&gt;德国、奥地利、瑞士 5 年平均值&lt;/th&gt;
+&lt;th&gt;波兰和捷克&lt;/th&gt;
+&lt;th&gt;波兰、捷克 5 年平均值&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;1951&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1952&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1953&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;67%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1954&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;38%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;td&gt;67%&lt;/td&gt;
+&lt;td&gt;—&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1955&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1956&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;71%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;55%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1957&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;28%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;52%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1958&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;30%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;38%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1959&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;13%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1960&lt;/td&gt;
+&lt;td&gt;61%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1961&lt;/td&gt;
+&lt;td&gt;39%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;86%&lt;/td&gt;
+&lt;td&gt;30%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1962&lt;/td&gt;
+&lt;td&gt;61%&lt;/td&gt;
+&lt;td&gt;42%&lt;/td&gt;
+&lt;td&gt;64%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;td&gt;79%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1963&lt;/td&gt;
+&lt;td&gt;75%&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;td&gt;64%&lt;/td&gt;
+&lt;td&gt;42%&lt;/td&gt;
+&lt;td&gt;93%&lt;/td&gt;
+&lt;td&gt;61%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1964&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;48%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;51%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1965&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;39%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;40%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1966&lt;/td&gt;
+&lt;td&gt;57%&lt;/td&gt;
+&lt;td&gt;42%&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;39%&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1967&lt;/td&gt;
+&lt;td&gt;11%&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;34%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1968&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1969&lt;/td&gt;
+&lt;td&gt;61%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;td&gt;73%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;41%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1970&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;93%&lt;/td&gt;
+&lt;td&gt;57%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1971&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1972&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;44%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1973&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1974&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1975&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;45%&lt;/td&gt;
+&lt;td&gt;13%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1976&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;57%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1977&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1978&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1979&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1980&lt;/td&gt;
+&lt;td&gt;46%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1981&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1982&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;30%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1983&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1984&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1985&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;28%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1986&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;77%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;93%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1987&lt;/td&gt;
+&lt;td&gt;15%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1988&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1989&lt;/td&gt;
+&lt;td&gt;57%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1990&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1991&lt;/td&gt;
+&lt;td&gt;11%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;13%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1992&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1993&lt;/td&gt;
+&lt;td&gt;46%&lt;/td&gt;
+&lt;td&gt;35%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;15%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1994&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;41%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1995&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1996&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;45%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;34%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1997&lt;/td&gt;
+&lt;td&gt;15%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;30%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1998&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;1999&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;36%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2000&lt;/td&gt;
+&lt;td&gt;58%&lt;/td&gt;
+&lt;td&gt;28%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2001&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;27%&lt;/td&gt;
+&lt;td&gt;59%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;100%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2002&lt;/td&gt;
+&lt;td&gt;50%&lt;/td&gt;
+&lt;td&gt;34%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;71%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2003&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;33%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;47%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2004&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;34%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;41%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2005&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;41%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2006&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;25%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2007&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2008&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2009&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2010&lt;/td&gt;
+&lt;td&gt;46%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;82%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;86%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2011&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;24%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2012&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;32%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2013&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;31%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;26%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2014&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2015&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2016&lt;/td&gt;
+&lt;td&gt;29%&lt;/td&gt;
+&lt;td&gt;17%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2017&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;td&gt;22%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2018&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2019&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2020&lt;/td&gt;
+&lt;td&gt;21%&lt;/td&gt;
+&lt;td&gt;23%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;1%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2021&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;9%&lt;/td&gt;
+&lt;td&gt;3%&lt;/td&gt;
+&lt;td&gt;43%&lt;/td&gt;
+&lt;td&gt;11%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2022&lt;/td&gt;
+&lt;td&gt;54%&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;2%&lt;/td&gt;
+&lt;td&gt;7%&lt;/td&gt;
+&lt;td&gt;13%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2023&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;2%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2024&lt;/td&gt;
+&lt;td&gt;18%&lt;/td&gt;
+&lt;td&gt;19%&lt;/td&gt;
+&lt;td&gt;14%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2025&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;5%&lt;/td&gt;
+&lt;td&gt;0%&lt;/td&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;blockquote&gt;
+&lt;h2 id="chance-of-a-white-christmas-19962025"&gt;Chance of a white Christmas, 1996–2025&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="19962025-年出现白色圣诞节的概率"&gt;1996–2025 年出现白色圣诞节的概率&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Darker colors mean more Christmas mornings with at least an inch of snow on the ground. The table gives estimates for the marked locations.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.adriankrebs.ch/blog/white-christmas/">Disappearing White Christmas</a></p><blockquote>
+<h2 id="white-christmases-since-1951">White Christmases since 1951</h2>
+</blockquote>
+<h2 id="1951-年以来的白色圣诞节">1951 年以来的白色圣诞节</h2>
+<blockquote>
+<p>Dots show individual years. Lines show the five-year average ending that year.</p>
+</blockquote>
+<p>点表示单个年份。线表示截至该年的五年平均值。</p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Year</th>
+					<th>United States</th>
+					<th>US 5-year avg.</th>
+					<th>Germany, Austria and Switzerland</th>
+					<th>Germany, Austria, Switzerland 5-year avg.</th>
+					<th>Poland and Czechia</th>
+					<th>Poland, Czechia 5-year avg.</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1951</td>
+					<td>31%</td>
+					<td>—</td>
+					<td>0%</td>
+					<td>—</td>
+					<td>0%</td>
+					<td>—</td>
+			</tr>
+			<tr>
+					<td>1952</td>
+					<td>12%</td>
+					<td>—</td>
+					<td>14%</td>
+					<td>—</td>
+					<td>33%</td>
+					<td>—</td>
+			</tr>
+			<tr>
+					<td>1953</td>
+					<td>4%</td>
+					<td>—</td>
+					<td>27%</td>
+					<td>—</td>
+					<td>67%</td>
+					<td>—</td>
+			</tr>
+			<tr>
+					<td>1954</td>
+					<td>12%</td>
+					<td>—</td>
+					<td>38%</td>
+					<td>—</td>
+					<td>67%</td>
+					<td>—</td>
+			</tr>
+			<tr>
+					<td>1955</td>
+					<td>4%</td>
+					<td>12%</td>
+					<td>6%</td>
+					<td>17%</td>
+					<td>8%</td>
+					<td>35%</td>
+			</tr>
+			<tr>
+					<td>1956</td>
+					<td>8%</td>
+					<td>8%</td>
+					<td>71%</td>
+					<td>31%</td>
+					<td>100%</td>
+					<td>55%</td>
+			</tr>
+			<tr>
+					<td>1957</td>
+					<td>4%</td>
+					<td>6%</td>
+					<td>0%</td>
+					<td>28%</td>
+					<td>17%</td>
+					<td>52%</td>
+			</tr>
+			<tr>
+					<td>1958</td>
+					<td>14%</td>
+					<td>8%</td>
+					<td>30%</td>
+					<td>29%</td>
+					<td>0%</td>
+					<td>38%</td>
+			</tr>
+			<tr>
+					<td>1959</td>
+					<td>36%</td>
+					<td>13%</td>
+					<td>19%</td>
+					<td>25%</td>
+					<td>50%</td>
+					<td>35%</td>
+			</tr>
+			<tr>
+					<td>1960</td>
+					<td>61%</td>
+					<td>24%</td>
+					<td>27%</td>
+					<td>29%</td>
+					<td>0%</td>
+					<td>33%</td>
+			</tr>
+			<tr>
+					<td>1961</td>
+					<td>39%</td>
+					<td>31%</td>
+					<td>36%</td>
+					<td>23%</td>
+					<td>86%</td>
+					<td>30%</td>
+			</tr>
+			<tr>
+					<td>1962</td>
+					<td>61%</td>
+					<td>42%</td>
+					<td>64%</td>
+					<td>35%</td>
+					<td>79%</td>
+					<td>43%</td>
+			</tr>
+			<tr>
+					<td>1963</td>
+					<td>75%</td>
+					<td>54%</td>
+					<td>64%</td>
+					<td>42%</td>
+					<td>93%</td>
+					<td>61%</td>
+			</tr>
+			<tr>
+					<td>1964</td>
+					<td>4%</td>
+					<td>48%</td>
+					<td>23%</td>
+					<td>43%</td>
+					<td>0%</td>
+					<td>51%</td>
+			</tr>
+			<tr>
+					<td>1965</td>
+					<td>14%</td>
+					<td>39%</td>
+					<td>14%</td>
+					<td>40%</td>
+					<td>14%</td>
+					<td>54%</td>
+			</tr>
+			<tr>
+					<td>1966</td>
+					<td>57%</td>
+					<td>42%</td>
+					<td>32%</td>
+					<td>39%</td>
+					<td>50%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>1967</td>
+					<td>11%</td>
+					<td>32%</td>
+					<td>0%</td>
+					<td>26%</td>
+					<td>14%</td>
+					<td>34%</td>
+			</tr>
+			<tr>
+					<td>1968</td>
+					<td>32%</td>
+					<td>24%</td>
+					<td>27%</td>
+					<td>19%</td>
+					<td>29%</td>
+					<td>21%</td>
+			</tr>
+			<tr>
+					<td>1969</td>
+					<td>61%</td>
+					<td>35%</td>
+					<td>73%</td>
+					<td>29%</td>
+					<td>100%</td>
+					<td>41%</td>
+			</tr>
+			<tr>
+					<td>1970</td>
+					<td>21%</td>
+					<td>36%</td>
+					<td>50%</td>
+					<td>36%</td>
+					<td>93%</td>
+					<td>57%</td>
+			</tr>
+			<tr>
+					<td>1971</td>
+					<td>4%</td>
+					<td>26%</td>
+					<td>9%</td>
+					<td>32%</td>
+					<td>0%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>1972</td>
+					<td>7%</td>
+					<td>25%</td>
+					<td>5%</td>
+					<td>33%</td>
+					<td>0%</td>
+					<td>44%</td>
+			</tr>
+			<tr>
+					<td>1973</td>
+					<td>29%</td>
+					<td>24%</td>
+					<td>0%</td>
+					<td>27%</td>
+					<td>43%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>1974</td>
+					<td>25%</td>
+					<td>17%</td>
+					<td>5%</td>
+					<td>14%</td>
+					<td>0%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1975</td>
+					<td>32%</td>
+					<td>19%</td>
+					<td>45%</td>
+					<td>13%</td>
+					<td>36%</td>
+					<td>16%</td>
+			</tr>
+			<tr>
+					<td>1976</td>
+					<td>18%</td>
+					<td>22%</td>
+					<td>36%</td>
+					<td>18%</td>
+					<td>57%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1977</td>
+					<td>4%</td>
+					<td>21%</td>
+					<td>0%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1978</td>
+					<td>18%</td>
+					<td>19%</td>
+					<td>18%</td>
+					<td>21%</td>
+					<td>36%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>1979</td>
+					<td>7%</td>
+					<td>16%</td>
+					<td>23%</td>
+					<td>25%</td>
+					<td>0%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>1980</td>
+					<td>46%</td>
+					<td>19%</td>
+					<td>14%</td>
+					<td>18%</td>
+					<td>0%</td>
+					<td>19%</td>
+			</tr>
+			<tr>
+					<td>1981</td>
+					<td>32%</td>
+					<td>21%</td>
+					<td>100%</td>
+					<td>31%</td>
+					<td>100%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1982</td>
+					<td>7%</td>
+					<td>22%</td>
+					<td>23%</td>
+					<td>35%</td>
+					<td>14%</td>
+					<td>30%</td>
+			</tr>
+			<tr>
+					<td>1983</td>
+					<td>50%</td>
+					<td>29%</td>
+					<td>5%</td>
+					<td>33%</td>
+					<td>0%</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>1984</td>
+					<td>21%</td>
+					<td>31%</td>
+					<td>5%</td>
+					<td>29%</td>
+					<td>7%</td>
+					<td>24%</td>
+			</tr>
+			<tr>
+					<td>1985</td>
+					<td>29%</td>
+					<td>28%</td>
+					<td>5%</td>
+					<td>27%</td>
+					<td>7%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>1986</td>
+					<td>0%</td>
+					<td>21%</td>
+					<td>77%</td>
+					<td>23%</td>
+					<td>93%</td>
+					<td>24%</td>
+			</tr>
+			<tr>
+					<td>1987</td>
+					<td>15%</td>
+					<td>23%</td>
+					<td>0%</td>
+					<td>18%</td>
+					<td>14%</td>
+					<td>24%</td>
+			</tr>
+			<tr>
+					<td>1988</td>
+					<td>7%</td>
+					<td>14%</td>
+					<td>0%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>24%</td>
+			</tr>
+			<tr>
+					<td>1989</td>
+					<td>57%</td>
+					<td>22%</td>
+					<td>5%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>1990</td>
+					<td>36%</td>
+					<td>23%</td>
+					<td>27%</td>
+					<td>22%</td>
+					<td>36%</td>
+					<td>29%</td>
+			</tr>
+			<tr>
+					<td>1991</td>
+					<td>11%</td>
+					<td>25%</td>
+					<td>9%</td>
+					<td>8%</td>
+					<td>14%</td>
+					<td>13%</td>
+			</tr>
+			<tr>
+					<td>1992</td>
+					<td>25%</td>
+					<td>27%</td>
+					<td>5%</td>
+					<td>9%</td>
+					<td>21%</td>
+					<td>14%</td>
+			</tr>
+			<tr>
+					<td>1993</td>
+					<td>46%</td>
+					<td>35%</td>
+					<td>27%</td>
+					<td>15%</td>
+					<td>21%</td>
+					<td>19%</td>
+			</tr>
+			<tr>
+					<td>1994</td>
+					<td>7%</td>
+					<td>25%</td>
+					<td>41%</td>
+					<td>22%</td>
+					<td>43%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1995</td>
+					<td>33%</td>
+					<td>25%</td>
+					<td>5%</td>
+					<td>17%</td>
+					<td>36%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1996</td>
+					<td>16%</td>
+					<td>26%</td>
+					<td>45%</td>
+					<td>25%</td>
+					<td>50%</td>
+					<td>34%</td>
+			</tr>
+			<tr>
+					<td>1997</td>
+					<td>15%</td>
+					<td>24%</td>
+					<td>0%</td>
+					<td>24%</td>
+					<td>0%</td>
+					<td>30%</td>
+			</tr>
+			<tr>
+					<td>1998</td>
+					<td>26%</td>
+					<td>20%</td>
+					<td>18%</td>
+					<td>22%</td>
+					<td>14%</td>
+					<td>29%</td>
+			</tr>
+			<tr>
+					<td>1999</td>
+					<td>26%</td>
+					<td>23%</td>
+					<td>36%</td>
+					<td>21%</td>
+					<td>29%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>2000</td>
+					<td>58%</td>
+					<td>28%</td>
+					<td>14%</td>
+					<td>23%</td>
+					<td>21%</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>2001</td>
+					<td>12%</td>
+					<td>27%</td>
+					<td>59%</td>
+					<td>25%</td>
+					<td>100%</td>
+					<td>33%</td>
+			</tr>
+			<tr>
+					<td>2002</td>
+					<td>50%</td>
+					<td>34%</td>
+					<td>5%</td>
+					<td>26%</td>
+					<td>71%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>2003</td>
+					<td>19%</td>
+					<td>33%</td>
+					<td>18%</td>
+					<td>26%</td>
+					<td>14%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>2004</td>
+					<td>31%</td>
+					<td>34%</td>
+					<td>0%</td>
+					<td>19%</td>
+					<td>0%</td>
+					<td>41%</td>
+			</tr>
+			<tr>
+					<td>2005</td>
+					<td>19%</td>
+					<td>26%</td>
+					<td>18%</td>
+					<td>20%</td>
+					<td>21%</td>
+					<td>41%</td>
+			</tr>
+			<tr>
+					<td>2006</td>
+					<td>7%</td>
+					<td>25%</td>
+					<td>0%</td>
+					<td>8%</td>
+					<td>0%</td>
+					<td>21%</td>
+			</tr>
+			<tr>
+					<td>2007</td>
+					<td>21%</td>
+					<td>19%</td>
+					<td>10%</td>
+					<td>9%</td>
+					<td>0%</td>
+					<td>7%</td>
+			</tr>
+			<tr>
+					<td>2008</td>
+					<td>29%</td>
+					<td>21%</td>
+					<td>5%</td>
+					<td>6%</td>
+					<td>0%</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>2009</td>
+					<td>54%</td>
+					<td>26%</td>
+					<td>18%</td>
+					<td>10%</td>
+					<td>14%</td>
+					<td>7%</td>
+			</tr>
+			<tr>
+					<td>2010</td>
+					<td>46%</td>
+					<td>31%</td>
+					<td>82%</td>
+					<td>23%</td>
+					<td>86%</td>
+					<td>20%</td>
+			</tr>
+			<tr>
+					<td>2011</td>
+					<td>4%</td>
+					<td>31%</td>
+					<td>5%</td>
+					<td>24%</td>
+					<td>0%</td>
+					<td>20%</td>
+			</tr>
+			<tr>
+					<td>2012</td>
+					<td>29%</td>
+					<td>32%</td>
+					<td>0%</td>
+					<td>22%</td>
+					<td>29%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>2013</td>
+					<td>21%</td>
+					<td>31%</td>
+					<td>0%</td>
+					<td>21%</td>
+					<td>0%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>2014</td>
+					<td>0%</td>
+					<td>20%</td>
+					<td>0%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>2015</td>
+					<td>7%</td>
+					<td>12%</td>
+					<td>0%</td>
+					<td>1%</td>
+					<td>0%</td>
+					<td>6%</td>
+			</tr>
+			<tr>
+					<td>2016</td>
+					<td>29%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>0%</td>
+					<td>7%</td>
+					<td>7%</td>
+			</tr>
+			<tr>
+					<td>2017</td>
+					<td>54%</td>
+					<td>22%</td>
+					<td>5%</td>
+					<td>1%</td>
+					<td>0%</td>
+					<td>1%</td>
+			</tr>
+			<tr>
+					<td>2018</td>
+					<td>7%</td>
+					<td>19%</td>
+					<td>0%</td>
+					<td>1%</td>
+					<td>14%</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>2019</td>
+					<td>4%</td>
+					<td>20%</td>
+					<td>0%</td>
+					<td>1%</td>
+					<td>0%</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>2020</td>
+					<td>21%</td>
+					<td>23%</td>
+					<td>0%</td>
+					<td>1%</td>
+					<td>0%</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>2021</td>
+					<td>4%</td>
+					<td>18%</td>
+					<td>9%</td>
+					<td>3%</td>
+					<td>43%</td>
+					<td>11%</td>
+			</tr>
+			<tr>
+					<td>2022</td>
+					<td>54%</td>
+					<td>18%</td>
+					<td>0%</td>
+					<td>2%</td>
+					<td>7%</td>
+					<td>13%</td>
+			</tr>
+			<tr>
+					<td>2023</td>
+					<td>0%</td>
+					<td>16%</td>
+					<td>0%</td>
+					<td>2%</td>
+					<td>0%</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td>2024</td>
+					<td>18%</td>
+					<td>19%</td>
+					<td>14%</td>
+					<td>5%</td>
+					<td>0%</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td>2025</td>
+					<td>4%</td>
+					<td>16%</td>
+					<td>5%</td>
+					<td>5%</td>
+					<td>0%</td>
+					<td>10%</td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>年份</th>
+					<th>美国</th>
+					<th>美国 5 年平均值</th>
+					<th>德国、奥地利和瑞士</th>
+					<th>德国、奥地利、瑞士 5 年平均值</th>
+					<th>波兰和捷克</th>
+					<th>波兰、捷克 5 年平均值</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1951</td>
+					<td>31%</td>
+					<td>—</td>
+					<td>0%</td>
+					<td>—</td>
+					<td>0%</td>
+					<td>—</td>
+			</tr>
+			<tr>
+					<td>1952</td>
+					<td>12%</td>
+					<td>—</td>
+					<td>14%</td>
+					<td>—</td>
+					<td>33%</td>
+					<td>—</td>
+			</tr>
+			<tr>
+					<td>1953</td>
+					<td>4%</td>
+					<td>—</td>
+					<td>27%</td>
+					<td>—</td>
+					<td>67%</td>
+					<td>—</td>
+			</tr>
+			<tr>
+					<td>1954</td>
+					<td>12%</td>
+					<td>—</td>
+					<td>38%</td>
+					<td>—</td>
+					<td>67%</td>
+					<td>—</td>
+			</tr>
+			<tr>
+					<td>1955</td>
+					<td>4%</td>
+					<td>12%</td>
+					<td>6%</td>
+					<td>17%</td>
+					<td>8%</td>
+					<td>35%</td>
+			</tr>
+			<tr>
+					<td>1956</td>
+					<td>8%</td>
+					<td>8%</td>
+					<td>71%</td>
+					<td>31%</td>
+					<td>100%</td>
+					<td>55%</td>
+			</tr>
+			<tr>
+					<td>1957</td>
+					<td>4%</td>
+					<td>6%</td>
+					<td>0%</td>
+					<td>28%</td>
+					<td>17%</td>
+					<td>52%</td>
+			</tr>
+			<tr>
+					<td>1958</td>
+					<td>14%</td>
+					<td>8%</td>
+					<td>30%</td>
+					<td>29%</td>
+					<td>0%</td>
+					<td>38%</td>
+			</tr>
+			<tr>
+					<td>1959</td>
+					<td>36%</td>
+					<td>13%</td>
+					<td>19%</td>
+					<td>25%</td>
+					<td>50%</td>
+					<td>35%</td>
+			</tr>
+			<tr>
+					<td>1960</td>
+					<td>61%</td>
+					<td>24%</td>
+					<td>27%</td>
+					<td>29%</td>
+					<td>0%</td>
+					<td>33%</td>
+			</tr>
+			<tr>
+					<td>1961</td>
+					<td>39%</td>
+					<td>31%</td>
+					<td>36%</td>
+					<td>23%</td>
+					<td>86%</td>
+					<td>30%</td>
+			</tr>
+			<tr>
+					<td>1962</td>
+					<td>61%</td>
+					<td>42%</td>
+					<td>64%</td>
+					<td>35%</td>
+					<td>79%</td>
+					<td>43%</td>
+			</tr>
+			<tr>
+					<td>1963</td>
+					<td>75%</td>
+					<td>54%</td>
+					<td>64%</td>
+					<td>42%</td>
+					<td>93%</td>
+					<td>61%</td>
+			</tr>
+			<tr>
+					<td>1964</td>
+					<td>4%</td>
+					<td>48%</td>
+					<td>23%</td>
+					<td>43%</td>
+					<td>0%</td>
+					<td>51%</td>
+			</tr>
+			<tr>
+					<td>1965</td>
+					<td>14%</td>
+					<td>39%</td>
+					<td>14%</td>
+					<td>40%</td>
+					<td>14%</td>
+					<td>54%</td>
+			</tr>
+			<tr>
+					<td>1966</td>
+					<td>57%</td>
+					<td>42%</td>
+					<td>32%</td>
+					<td>39%</td>
+					<td>50%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>1967</td>
+					<td>11%</td>
+					<td>32%</td>
+					<td>0%</td>
+					<td>26%</td>
+					<td>14%</td>
+					<td>34%</td>
+			</tr>
+			<tr>
+					<td>1968</td>
+					<td>32%</td>
+					<td>24%</td>
+					<td>27%</td>
+					<td>19%</td>
+					<td>29%</td>
+					<td>21%</td>
+			</tr>
+			<tr>
+					<td>1969</td>
+					<td>61%</td>
+					<td>35%</td>
+					<td>73%</td>
+					<td>29%</td>
+					<td>100%</td>
+					<td>41%</td>
+			</tr>
+			<tr>
+					<td>1970</td>
+					<td>21%</td>
+					<td>36%</td>
+					<td>50%</td>
+					<td>36%</td>
+					<td>93%</td>
+					<td>57%</td>
+			</tr>
+			<tr>
+					<td>1971</td>
+					<td>4%</td>
+					<td>26%</td>
+					<td>9%</td>
+					<td>32%</td>
+					<td>0%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>1972</td>
+					<td>7%</td>
+					<td>25%</td>
+					<td>5%</td>
+					<td>33%</td>
+					<td>0%</td>
+					<td>44%</td>
+			</tr>
+			<tr>
+					<td>1973</td>
+					<td>29%</td>
+					<td>24%</td>
+					<td>0%</td>
+					<td>27%</td>
+					<td>43%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>1974</td>
+					<td>25%</td>
+					<td>17%</td>
+					<td>5%</td>
+					<td>14%</td>
+					<td>0%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1975</td>
+					<td>32%</td>
+					<td>19%</td>
+					<td>45%</td>
+					<td>13%</td>
+					<td>36%</td>
+					<td>16%</td>
+			</tr>
+			<tr>
+					<td>1976</td>
+					<td>18%</td>
+					<td>22%</td>
+					<td>36%</td>
+					<td>18%</td>
+					<td>57%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1977</td>
+					<td>4%</td>
+					<td>21%</td>
+					<td>0%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1978</td>
+					<td>18%</td>
+					<td>19%</td>
+					<td>18%</td>
+					<td>21%</td>
+					<td>36%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>1979</td>
+					<td>7%</td>
+					<td>16%</td>
+					<td>23%</td>
+					<td>25%</td>
+					<td>0%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>1980</td>
+					<td>46%</td>
+					<td>19%</td>
+					<td>14%</td>
+					<td>18%</td>
+					<td>0%</td>
+					<td>19%</td>
+			</tr>
+			<tr>
+					<td>1981</td>
+					<td>32%</td>
+					<td>21%</td>
+					<td>100%</td>
+					<td>31%</td>
+					<td>100%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1982</td>
+					<td>7%</td>
+					<td>22%</td>
+					<td>23%</td>
+					<td>35%</td>
+					<td>14%</td>
+					<td>30%</td>
+			</tr>
+			<tr>
+					<td>1983</td>
+					<td>50%</td>
+					<td>29%</td>
+					<td>5%</td>
+					<td>33%</td>
+					<td>0%</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>1984</td>
+					<td>21%</td>
+					<td>31%</td>
+					<td>5%</td>
+					<td>29%</td>
+					<td>7%</td>
+					<td>24%</td>
+			</tr>
+			<tr>
+					<td>1985</td>
+					<td>29%</td>
+					<td>28%</td>
+					<td>5%</td>
+					<td>27%</td>
+					<td>7%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>1986</td>
+					<td>0%</td>
+					<td>21%</td>
+					<td>77%</td>
+					<td>23%</td>
+					<td>93%</td>
+					<td>24%</td>
+			</tr>
+			<tr>
+					<td>1987</td>
+					<td>15%</td>
+					<td>23%</td>
+					<td>0%</td>
+					<td>18%</td>
+					<td>14%</td>
+					<td>24%</td>
+			</tr>
+			<tr>
+					<td>1988</td>
+					<td>7%</td>
+					<td>14%</td>
+					<td>0%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>24%</td>
+			</tr>
+			<tr>
+					<td>1989</td>
+					<td>57%</td>
+					<td>22%</td>
+					<td>5%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>1990</td>
+					<td>36%</td>
+					<td>23%</td>
+					<td>27%</td>
+					<td>22%</td>
+					<td>36%</td>
+					<td>29%</td>
+			</tr>
+			<tr>
+					<td>1991</td>
+					<td>11%</td>
+					<td>25%</td>
+					<td>9%</td>
+					<td>8%</td>
+					<td>14%</td>
+					<td>13%</td>
+			</tr>
+			<tr>
+					<td>1992</td>
+					<td>25%</td>
+					<td>27%</td>
+					<td>5%</td>
+					<td>9%</td>
+					<td>21%</td>
+					<td>14%</td>
+			</tr>
+			<tr>
+					<td>1993</td>
+					<td>46%</td>
+					<td>35%</td>
+					<td>27%</td>
+					<td>15%</td>
+					<td>21%</td>
+					<td>19%</td>
+			</tr>
+			<tr>
+					<td>1994</td>
+					<td>7%</td>
+					<td>25%</td>
+					<td>41%</td>
+					<td>22%</td>
+					<td>43%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1995</td>
+					<td>33%</td>
+					<td>25%</td>
+					<td>5%</td>
+					<td>17%</td>
+					<td>36%</td>
+					<td>27%</td>
+			</tr>
+			<tr>
+					<td>1996</td>
+					<td>16%</td>
+					<td>26%</td>
+					<td>45%</td>
+					<td>25%</td>
+					<td>50%</td>
+					<td>34%</td>
+			</tr>
+			<tr>
+					<td>1997</td>
+					<td>15%</td>
+					<td>24%</td>
+					<td>0%</td>
+					<td>24%</td>
+					<td>0%</td>
+					<td>30%</td>
+			</tr>
+			<tr>
+					<td>1998</td>
+					<td>26%</td>
+					<td>20%</td>
+					<td>18%</td>
+					<td>22%</td>
+					<td>14%</td>
+					<td>29%</td>
+			</tr>
+			<tr>
+					<td>1999</td>
+					<td>26%</td>
+					<td>23%</td>
+					<td>36%</td>
+					<td>21%</td>
+					<td>29%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>2000</td>
+					<td>58%</td>
+					<td>28%</td>
+					<td>14%</td>
+					<td>23%</td>
+					<td>21%</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>2001</td>
+					<td>12%</td>
+					<td>27%</td>
+					<td>59%</td>
+					<td>25%</td>
+					<td>100%</td>
+					<td>33%</td>
+			</tr>
+			<tr>
+					<td>2002</td>
+					<td>50%</td>
+					<td>34%</td>
+					<td>5%</td>
+					<td>26%</td>
+					<td>71%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>2003</td>
+					<td>19%</td>
+					<td>33%</td>
+					<td>18%</td>
+					<td>26%</td>
+					<td>14%</td>
+					<td>47%</td>
+			</tr>
+			<tr>
+					<td>2004</td>
+					<td>31%</td>
+					<td>34%</td>
+					<td>0%</td>
+					<td>19%</td>
+					<td>0%</td>
+					<td>41%</td>
+			</tr>
+			<tr>
+					<td>2005</td>
+					<td>19%</td>
+					<td>26%</td>
+					<td>18%</td>
+					<td>20%</td>
+					<td>21%</td>
+					<td>41%</td>
+			</tr>
+			<tr>
+					<td>2006</td>
+					<td>7%</td>
+					<td>25%</td>
+					<td>0%</td>
+					<td>8%</td>
+					<td>0%</td>
+					<td>21%</td>
+			</tr>
+			<tr>
+					<td>2007</td>
+					<td>21%</td>
+					<td>19%</td>
+					<td>10%</td>
+					<td>9%</td>
+					<td>0%</td>
+					<td>7%</td>
+			</tr>
+			<tr>
+					<td>2008</td>
+					<td>29%</td>
+					<td>21%</td>
+					<td>5%</td>
+					<td>6%</td>
+					<td>0%</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>2009</td>
+					<td>54%</td>
+					<td>26%</td>
+					<td>18%</td>
+					<td>10%</td>
+					<td>14%</td>
+					<td>7%</td>
+			</tr>
+			<tr>
+					<td>2010</td>
+					<td>46%</td>
+					<td>31%</td>
+					<td>82%</td>
+					<td>23%</td>
+					<td>86%</td>
+					<td>20%</td>
+			</tr>
+			<tr>
+					<td>2011</td>
+					<td>4%</td>
+					<td>31%</td>
+					<td>5%</td>
+					<td>24%</td>
+					<td>0%</td>
+					<td>20%</td>
+			</tr>
+			<tr>
+					<td>2012</td>
+					<td>29%</td>
+					<td>32%</td>
+					<td>0%</td>
+					<td>22%</td>
+					<td>29%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>2013</td>
+					<td>21%</td>
+					<td>31%</td>
+					<td>0%</td>
+					<td>21%</td>
+					<td>0%</td>
+					<td>26%</td>
+			</tr>
+			<tr>
+					<td>2014</td>
+					<td>0%</td>
+					<td>20%</td>
+					<td>0%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>2015</td>
+					<td>7%</td>
+					<td>12%</td>
+					<td>0%</td>
+					<td>1%</td>
+					<td>0%</td>
+					<td>6%</td>
+			</tr>
+			<tr>
+					<td>2016</td>
+					<td>29%</td>
+					<td>17%</td>
+					<td>0%</td>
+					<td>0%</td>
+					<td>7%</td>
+					<td>7%</td>
+			</tr>
+			<tr>
+					<td>2017</td>
+					<td>54%</td>
+					<td>22%</td>
+					<td>5%</td>
+					<td>1%</td>
+					<td>0%</td>
+					<td>1%</td>
+			</tr>
+			<tr>
+					<td>2018</td>
+					<td>7%</td>
+					<td>19%</td>
+					<td>0%</td>
+					<td>1%</td>
+					<td>14%</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>2019</td>
+					<td>4%</td>
+					<td>20%</td>
+					<td>0%</td>
+					<td>1%</td>
+					<td>0%</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>2020</td>
+					<td>21%</td>
+					<td>23%</td>
+					<td>0%</td>
+					<td>1%</td>
+					<td>0%</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>2021</td>
+					<td>4%</td>
+					<td>18%</td>
+					<td>9%</td>
+					<td>3%</td>
+					<td>43%</td>
+					<td>11%</td>
+			</tr>
+			<tr>
+					<td>2022</td>
+					<td>54%</td>
+					<td>18%</td>
+					<td>0%</td>
+					<td>2%</td>
+					<td>7%</td>
+					<td>13%</td>
+			</tr>
+			<tr>
+					<td>2023</td>
+					<td>0%</td>
+					<td>16%</td>
+					<td>0%</td>
+					<td>2%</td>
+					<td>0%</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td>2024</td>
+					<td>18%</td>
+					<td>19%</td>
+					<td>14%</td>
+					<td>5%</td>
+					<td>0%</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td>2025</td>
+					<td>4%</td>
+					<td>16%</td>
+					<td>5%</td>
+					<td>5%</td>
+					<td>0%</td>
+					<td>10%</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<h2 id="chance-of-a-white-christmas-19962025">Chance of a white Christmas, 1996–2025</h2>
+</blockquote>
+<h2 id="19962025-年出现白色圣诞节的概率">1996–2025 年出现白色圣诞节的概率</h2>
+<blockquote>
+<p>Darker colors mean more Christmas mornings with at least an inch of snow on the ground. The table gives estimates for the marked locations.</p>
+</blockquote>
+<p>颜色越深，表示圣诞节早晨地面上至少有一英寸积雪的次数越多。该表格给出了标记位置的估计值。</p>
+<blockquote>
+<p>Under 10%10–24%25–49%50–74%75–89%90% or more</p>
+</blockquote>
+<p>低于 10%
+10–24%
+25–49%
+50–74%
+75–89%
+90% 或更高</p>
+<blockquote>
+<p><strong>North America</strong> <svg viewBox="0 0 560 560" role="img" aria-label="North America shows frequent snow in Canada and the Rockies, with little across the southern US." data-astro-cid-i2qcye5v=""><g transform="translate(82,198)" data-astro-cid-i2qcye5v=""><title>Seattle · 10%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Seattle</text> </g><g transform="translate(197,306)" data-astro-cid-i2qcye5v=""><title>Denver · 43%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Denver</text> </g><g transform="translate(291,253)" data-astro-cid-i2qcye5v=""><title>Minneapolis · 71%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">Minneapolis</text> </g><g transform="translate(337,284)" data-astro-cid-i2qcye5v=""><title>Chicago · 23%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">Chicago</text> </g><g transform="translate(399,256)" data-astro-cid-i2qcye5v=""><title>Toronto · 30%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Toronto</text> </g><g transform="translate(438,227)" data-astro-cid-i2qcye5v=""><title>Montreal · 74%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Montreal</text> </g><g transform="translate(447,277)" data-astro-cid-i2qcye5v=""><title>New York · 15%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="14" text-anchor="start" data-astro-cid-i2qcye5v="">New York</text> </g><g transform="translate(427,302)" data-astro-cid-i2qcye5v=""><title>Washington · 13%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="21" text-anchor="end" data-astro-cid-i2qcye5v="">Washington</text> </g><g transform="translate(263,384)" data-astro-cid-i2qcye5v=""><title>Dallas · 1%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Dallas</text> </g><g transform="translate(143,288)" data-astro-cid-i2qcye5v=""><title>Salt Lake City · 66%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">Salt Lake City</text></g></svg></p>
+</blockquote>
+<p><strong>北美洲</strong> <svg viewBox="0 0 560 560" role="img" aria-label="North America shows frequent snow in Canada and the Rockies, with little across the southern US." data-astro-cid-i2qcye5v=""><g transform="translate(82,198)" data-astro-cid-i2qcye5v=""><title>Seattle · 10%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Seattle</text> </g><g transform="translate(197,306)" data-astro-cid-i2qcye5v=""><title>Denver · 43%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Denver</text> </g><g transform="translate(291,253)" data-astro-cid-i2qcye5v=""><title>Minneapolis · 71%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">Minneapolis</text> </g><g transform="translate(337,284)" data-astro-cid-i2qcye5v=""><title>Chicago · 23%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">Chicago</text> </g><g transform="translate(399,256)" data-astro-cid-i2qcye5v=""><title>Toronto · 30%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Toronto</text> </g><g transform="translate(438,227)" data-astro-cid-i2qcye5v=""><title>Montreal · 74%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Montreal</text> </g><g transform="translate(447,277)" data-astro-cid-i2qcye5v=""><title>New York · 15%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="14" text-anchor="start" data-astro-cid-i2qcye5v="">New York</text> </g><g transform="translate(427,302)" data-astro-cid-i2qcye5v=""><title>Washington · 13%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="21" text-anchor="end" data-astro-cid-i2qcye5v="">Washington</text> </g><g transform="translate(263,384)" data-astro-cid-i2qcye5v=""><title>Dallas · 1%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Dallas</text> </g><g transform="translate(143,288)" data-astro-cid-i2qcye5v=""><title>Salt Lake City · 66%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">Salt Lake City</text></g></svg></p>
+<blockquote>
+<p><strong>Europe</strong> <svg viewBox="0 0 560 560" role="img" aria-label="Europe shows frequent snow in Scandinavia, the Alps and northeastern Europe, with little along the Atlantic coast." data-astro-cid-i2qcye5v=""><g transform="translate(146,287)" data-astro-cid-i2qcye5v=""><title>London · 3%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">London</text> </g><g transform="translate(162,329)" data-astro-cid-i2qcye5v=""><title>Paris · 2%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Paris</text> </g><g transform="translate(269,285)" data-astro-cid-i2qcye5v=""><title>Berlin · 10%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">Berlin</text> </g><g transform="translate(297,348)" data-astro-cid-i2qcye5v=""><title>Vienna · 4%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Vienna</text> </g><g transform="translate(220,358)" data-astro-cid-i2qcye5v=""><title>Zurich · 8%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">Zurich</text> </g><g transform="translate(305,184)" data-astro-cid-i2qcye5v=""><title>Stockholm · 38%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Stockholm</text> </g><g transform="translate(337,286)" data-astro-cid-i2qcye5v=""><title>Warsaw · 18%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Warsaw</text> </g><g transform="translate(466,205)" data-astro-cid-i2qcye5v=""><title>Moscow · 88%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="14" text-anchor="end" data-astro-cid-i2qcye5v="">Moscow</text> </g><g transform="translate(258,441)" data-astro-cid-i2qcye5v=""><title>Rome · 1%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Rome</text> </g><g transform="translate(74,439)" data-astro-cid-i2qcye5v=""><title>Madrid · 1%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">Madrid</text></g></svg></p>
+</blockquote>
+<p><strong>欧洲</strong> <svg viewBox="0 0 560 560" role="img" aria-label="欧洲显示斯堪的纳维亚、阿尔卑斯山和欧洲东北部频繁下雪，大西洋沿岸则很少降雪。" data-astro-cid-i2qcye5v=""><g transform="translate(146,287)" data-astro-cid-i2qcye5v=""><title>伦敦 · 3%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">伦敦</text> </g><g transform="translate(162,329)" data-astro-cid-i2qcye5v=""><title>巴黎 · 2%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">巴黎</text> </g><g transform="translate(269,285)" data-astro-cid-i2qcye5v=""><title>柏林 · 10%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">柏林</text> </g><g transform="translate(297,348)" data-astro-cid-i2qcye5v=""><title>维也纳 · 4%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">维也纳</text> </g><g transform="translate(220,358)" data-astro-cid-i2qcye5v=""><title>苏黎世 · 8%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="6" text-anchor="end" data-astro-cid-i2qcye5v="">苏黎世</text> </g><g transform="translate(305,184)" data-astro-cid-i2qcye5v=""><title>斯德哥尔摩 · 38%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">斯德哥尔摩</text> </g><g transform="translate(337,286)" data-astro-cid-i2qcye5v=""><title>华沙 · 18%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">华沙</text> </g><g transform="translate(466,205)" data-astro-cid-i2qcye5v=""><title>莫斯科 · 88%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="-8" y="14" text-anchor="end" data-astro-cid-i2qcye5v="">莫斯科</text> </g><g transform="translate(258,441)" data-astro-cid-i2qcye5v=""><title>罗马 · 1%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">罗马</text> </g><g transform="translate(74,439)" data-astro-cid-i2qcye5v=""><title>马德里 · 1%</title> <circle r="4" fill="white" stroke="black" stroke-width="1.5" data-astro-cid-i2qcye5v=""></circle><text x="8" y="6" text-anchor="start" data-astro-cid-i2qcye5v="">马德里</text></g></svg></p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Map label</th>
+					<th>Region</th>
+					<th>Estimated share, 1996–2025</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Seattle</td>
+					<td>North America</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td>Denver</td>
+					<td>North America</td>
+					<td>43%</td>
+			</tr>
+			<tr>
+					<td>Minneapolis</td>
+					<td>North America</td>
+					<td>71%</td>
+			</tr>
+			<tr>
+					<td>Chicago</td>
+					<td>North America</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>Toronto</td>
+					<td>North America</td>
+					<td>30%</td>
+			</tr>
+			<tr>
+					<td>Montreal</td>
+					<td>North America</td>
+					<td>74%</td>
+			</tr>
+			<tr>
+					<td>New York</td>
+					<td>North America</td>
+					<td>15%</td>
+			</tr>
+			<tr>
+					<td>Washington</td>
+					<td>North America</td>
+					<td>13%</td>
+			</tr>
+			<tr>
+					<td>Dallas</td>
+					<td>North America</td>
+					<td>1%</td>
+			</tr>
+			<tr>
+					<td>Salt Lake City</td>
+					<td>North America</td>
+					<td>66%</td>
+			</tr>
+			<tr>
+					<td>London</td>
+					<td>Europe</td>
+					<td>3%</td>
+			</tr>
+			<tr>
+					<td>Paris</td>
+					<td>Europe</td>
+					<td>2%</td>
+			</tr>
+			<tr>
+					<td>Berlin</td>
+					<td>Europe</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td>Vienna</td>
+					<td>Europe</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>Zurich</td>
+					<td>Europe</td>
+					<td>8%</td>
+			</tr>
+			<tr>
+					<td>Stockholm</td>
+					<td>Europe</td>
+					<td>38%</td>
+			</tr>
+			<tr>
+					<td>Warsaw</td>
+					<td>Europe</td>
+					<td>18%</td>
+			</tr>
+			<tr>
+					<td>Moscow</td>
+					<td>Europe</td>
+					<td>88%</td>
+			</tr>
+			<tr>
+					<td>Rome</td>
+					<td>Europe</td>
+					<td>1%</td>
+			</tr>
+			<tr>
+					<td>Madrid</td>
+					<td>Europe</td>
+					<td>1%</td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>地图标签</th>
+					<th>地区</th>
+					<th>预估占比，1996–2025</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>西雅图</td>
+					<td>北美</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td>丹佛</td>
+					<td>北美</td>
+					<td>43%</td>
+			</tr>
+			<tr>
+					<td>明尼阿波利斯</td>
+					<td>北美</td>
+					<td>71%</td>
+			</tr>
+			<tr>
+					<td>芝加哥</td>
+					<td>北美</td>
+					<td>23%</td>
+			</tr>
+			<tr>
+					<td>多伦多</td>
+					<td>北美</td>
+					<td>30%</td>
+			</tr>
+			<tr>
+					<td>蒙特利尔</td>
+					<td>北美</td>
+					<td>74%</td>
+			</tr>
+			<tr>
+					<td>纽约</td>
+					<td>北美</td>
+					<td>15%</td>
+			</tr>
+			<tr>
+					<td>华盛顿</td>
+					<td>北美</td>
+					<td>13%</td>
+			</tr>
+			<tr>
+					<td>达拉斯</td>
+					<td>北美</td>
+					<td>1%</td>
+			</tr>
+			<tr>
+					<td>盐湖城</td>
+					<td>北美</td>
+					<td>66%</td>
+			</tr>
+			<tr>
+					<td>伦敦</td>
+					<td>欧洲</td>
+					<td>3%</td>
+			</tr>
+			<tr>
+					<td>巴黎</td>
+					<td>欧洲</td>
+					<td>2%</td>
+			</tr>
+			<tr>
+					<td>柏林</td>
+					<td>欧洲</td>
+					<td>10%</td>
+			</tr>
+			<tr>
+					<td>维也纳</td>
+					<td>欧洲</td>
+					<td>4%</td>
+			</tr>
+			<tr>
+					<td>苏黎世</td>
+					<td>欧洲</td>
+					<td>8%</td>
+			</tr>
+			<tr>
+					<td>斯德哥尔摩</td>
+					<td>欧洲</td>
+					<td>38%</td>
+			</tr>
+			<tr>
+					<td>华沙</td>
+					<td>欧洲</td>
+					<td>18%</td>
+			</tr>
+			<tr>
+					<td>莫斯科</td>
+					<td>欧洲</td>
+					<td>88%</td>
+			</tr>
+			<tr>
+					<td>罗马</td>
+					<td>欧洲</td>
+					<td>1%</td>
+			</tr>
+			<tr>
+					<td>马德里</td>
+					<td>欧洲</td>
+					<td>1%</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>Why do we even expect Christmas to be white? Part of the answer might be Charles Dickens. He grew up during an <a href="https://www.metoffice.gov.uk/api/assets/file/factsheet_5_white_christmas_2025pdf?prefix=assets#page=5">unusually cold decade</a> in England, and the snowy scenes in <em>A Christmas Carol</em> helped shape what generations of readers came to imagine Christmas should look like.</p>
+</blockquote>
+<p>我们究竟为什么会期望圣诞节是白色的？部分答案可能在于查尔斯·狄更斯。他在英格兰的一个<a href="https://www.metoffice.gov.uk/api/assets/file/factsheet_5_white_christmas_2025pdf?prefix=assets#page=5">异常寒冷的十年</a>中长大，而 <em>A Christmas Carol</em> 中下雪的场景帮助塑造了几代读者对圣诞节应有样子的想象。</p>
+<blockquote>
+<p>Thanks to <a href="https://news.ycombinator.com/item?id=50875431">drayfield on Hacker News</a> for sending me down this rabbit hole.</p>
+</blockquote>
+<p>感谢 <a href="https://news.ycombinator.com/item?id=50875431">drayfield 在 Hacker News 上</a> 让我一头扎进了这项研究。</p>
+<blockquote>
+<p><a href="https://news.ycombinator.com/item?id=50875383">Another great comment</a> pointed me to this xkcd comic about how quickly we get used to milder winters.</p>
+</blockquote>
+<p><a href="https://news.ycombinator.com/item?id=50875383">另一条精彩的评论</a> 让我看到这幅 xkcd 漫画，其中讲述了我们如何迅速地适应更温和的冬季。</p>
+<p><img alt="Two people debate a cold snap in St. Louis. A chart shows how common subzero days used to be. In the future, even a frozen puddle comes as a shock." loading="lazy" src="https://www.adriankrebs.ch/_astro/xkcd-cold.Dr008K7h.png"></p>
+<blockquote>
+<p>“Cold” by Randall Munroe (xkcd #1321)</p>
+</blockquote>
+<p>“冷” 由 Randall Munroe 创作 (xkcd #1321)</p>
+<blockquote>
+<h2 id="about-the-data">About the data</h2>
+</blockquote>
+<h2 id="关于数据">关于数据</h2>
+<blockquote>
+<ul>
+<li>It doesn’t have to snow on Christmas Day. By <a href="https://www.ncei.noaa.gov/news/white-christmas">NOAA’s definition</a>, an inch of snow on the ground on Christmas morning counts, even if it fell days earlier. European stations report whole centimetres, so the cutoff there is 3 cm.</li>
+<li>The chart follows 28 US metro areas, 22 large cities in Germany, Austria and Switzerland, and 14 in Poland and Czechia, with records going back to 1951. Each city has one weather station and gets equal weight in years when it reported snow depth.</li>
+<li>Other countries are missing because their open data lacks long daily snow depth records for big cities. The UK’s are behind a registration wall, and most Swedish and Finnish city stations have too many gaps.</li>
+<li>Each station needed at least 20 Christmas readings in both 1951–1980 and 1996–2025. Of the 52 US metro areas with over a million people, 19 recorded no white Christmas in either period and five more had too many gaps.</li>
+<li>The spike in 2010 coincided with Germany’s <a href="https://www.dwd.de/DE/presse/pressemitteilungen/DE/2010/20101230_deutschlandwetter_dezember.pdf?__blob=publicationFile&amp;v=2">coldest December since 1969</a> and its <a href="https://www.dwd.de/DE/wetter/thema_des_tages/2025/12/24.html">last nationwide white Christmas</a>. That year, 18 of the 22 German, Austrian and Swiss cities had a white Christmas. A year later, just one did. The orange line drops sharply in 2015, when 2010 falls out of the five-year average.</li>
+<li>The maps use Copernicus ERA5 snow estimates, adjusted for elevation and terrain using readings from 5,861 weather stations.</li>
+</ul>
+</blockquote>
+<ul>
+<li>不必在圣诞节当天降雪。根据 <a href="https://www.ncei.noaa.gov/news/white-christmas">NOAA 的定义</a>，圣诞节清晨地面上有 1 英寸积雪即算符合条件，即使雪是几天前下的。欧洲站点以整厘米为单位报告，因此那里的阈值为 3 cm。</li>
+<li>该图表追踪了 28 个美国大都市区、德国、奥地利和瑞士的 22 个大城市，以及波兰和捷克的 14 个城市，记录可追溯到 1951 年。每座城市各有一个气象站，在报告了积雪深度的年份中，每座城市权重相同。</li>
+<li>其他国家缺失的原因是，其开放数据缺少大城市的长期每日积雪深度记录。英国的数据需要注册后才能获取，而大多数瑞典和芬兰城市站点的记录存在太多缺口。</li>
+<li>每个站点在 1951–1980 年和 1996–2025 年这两个时期内，都至少需要有 20 次圣诞节读数。在人口超过 100 万的 52 个美国大都市区中，有 19 个在任何一个时期都没有记录到白色圣诞节，另外 5 个则存在太多缺口。</li>
+<li>2010 年的飙升与德国 <a href="https://www.dwd.de/DE/presse/pressemitteilungen/DE/2010/20101230_deutschlandwetter_dezember.pdf?__blob=publicationFile&amp;v=2">自 1969 年以来最冷的 12 月</a> 及其 <a href="https://www.dwd.de/DE/wetter/thema_des_tages/2025/12/24.html">最近一次全国范围的白色圣诞节</a> 相吻合。那一年，德国、奥地利和瑞士的 22 个城市中有 18 个出现了白色圣诞节。一年后，只剩下 1 个。橙色线在 2015 年急剧下降，因为 2010 年不再计入五年平均值。</li>
+<li>地图使用 Copernicus ERA5 积雪估算值，并根据 5,861 个气象站的读数按海拔和地形进行了调整。</li>
+</ul>
+]]></content:encoded></item><item><title>猫咪抚摸模拟器</title><link>https://BradleyZhang.github.io/DualHN/2026-12-14/03-cat-petting-simulator/</link><pubDate>Mon, 14 Dec 2026 18:00:13 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-14/03-cat-petting-simulator/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;頭や背中をなぞると撫でる。尻尾から外へなぞると尻尾が伸び、付け根より左に戻すと背中を撫でる。キーボードではスペースキーで背中、Tキーで尻尾を撫でる。&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://pet-the-cat.pages.dev/">猫撫でシミュレーター</a></p><blockquote>
+<p>頭や背中をなぞると撫でる。尻尾から外へなぞると尻尾が伸び、付け根より左に戻すと背中を撫でる。キーボードではスペースキーで背中、Tキーで尻尾を撫でる。</p>
+</blockquote>
+<p>抚摸头部或背部时即可进行抚摸。从尾巴向外抚摸时，尾巴会伸长；从根部向左返回抚摸时，则会抚摸背部。在键盘上，按空格键抚摸背部，按 T 键抚摸尾巴。</p>
+]]></content:encoded></item><item><title>在新服务器上的第一步</title><link>https://BradleyZhang.github.io/DualHN/2026-12-14/02-first-steps-on-a-new-server/</link><pubDate>Mon, 14 Dec 2026 17:57:08 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-14/02-first-steps-on-a-new-server/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel right at home on a new machine. Wrote it down here mostly as a personal reference, but hopefully useful to someone else too.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;在过去十年里，我用过来自多家服务商的几十台服务器。以下是我一直在完善的步骤，帮助我在新机器上快速上手并得心应手。我把这些写在这里主要是作为个人参考，希望也能对其他人有所帮助。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">First Steps on a New Server</a></p><blockquote>
+<p>Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel right at home on a new machine. Wrote it down here mostly as a personal reference, but hopefully useful to someone else too.</p>
+</blockquote>
+<p>在过去十年里，我用过来自多家服务商的几十台服务器。以下是我一直在完善的步骤，帮助我在新机器上快速上手并得心应手。我把这些写在这里主要是作为个人参考，希望也能对其他人有所帮助。</p>
+<blockquote>
+<h2 id="hardware-distro-and-dns">Hardware, distro, and DNS</h2>
+</blockquote>
+<h2 id="硬件发行版和-dns">硬件、发行版和 DNS</h2>
+<blockquote>
+<p>Clean Linux install with one large root partition plus big swap.<sup>1</sup> <sup>1</sup> Predicting future partitioning needs is easy for a desktop, but can be difficult for a server. One large root filesystem is easier to manage. While I run Arch on my laptop, Debian tends to be a better fit for servers because of its stability and long support window.</p>
+</blockquote>
+<p>干净的 Linux 安装，使用一个大的 root 分区和一个大的 swap 分区。<sup>1</sup> <sup>1</sup> 对于桌面机来说，预测未来的分区需求很简单，但对服务器来说可能会很困难。一个大的 root 文件系统更易于管理。虽然我在笔记本上运行 Arch，但由于稳定性和较长的支持周期，Debian 通常更适合服务器。</p>
+<blockquote>
+<p>Point your domain<sup>2</sup> <sup>2</sup> This post uses my domain alvarezrosa.com as an example. to your server’s IP at your DNS provider: an A record for IPv4 and an AAAA record for IPv6. Wait a few minutes, then verify both.</p>
+</blockquote>
+<p>在您的 DNS 提供商处，将您的域名<sup>2</sup> <sup>2</sup> 本文中以我的域名 alvarezrosa.com 为例。指向您服务器的 IP：IPv4 使用 A 记录，IPv6 使用 AAAA 记录。等待几分钟，然后验证两者。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ dig alvarezrosa.com A +short
+</span></span><span class="line"><span class="cl">213.32.19.229
+</span></span><span class="line"><span class="cl">$ dig alvarezrosa.com AAAA +short
+</span></span><span class="line"><span class="cl">2001:41d0:305:2100::febc
+</span></span></code></pre></div><blockquote>
+<p>Hardware doesn’t matter: a VPS, a Raspberry Pi, or a dedicated box will do.</p>
+</blockquote>
+<p>硬件并不重要：使用 VPS、Raspberry Pi 或专用服务器都可以。</p>
+<blockquote>
+<h2 id="first-login">First login</h2>
+</blockquote>
+<h2 id="首次登录">首次登录</h2>
+<blockquote>
+<p>Log in as root, change the password, and update.</p>
+</blockquote>
+<p>以 root 身份登录，更改密码，然后更新。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ ssh root@alvarezrosa.com
+</span></span><span class="line"><span class="cl">$ passwd
+</span></span><span class="line"><span class="cl">$ apt update <span class="o">&amp;&amp;</span> apt full-upgrade
+</span></span></code></pre></div><blockquote>
+<p>Create a non-root user with sudo privileges.</p>
+</blockquote>
+<p>创建一个具有 sudo 权限的非 root 用户。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ useradd --create-home --groups sudo david
+</span></span><span class="line"><span class="cl">$ passwd david
+</span></span></code></pre></div><blockquote>
+<p>Log out, then reconnect as the new user.</p>
+</blockquote>
+<p>退出登录，然后以新用户身份重新连接。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ ssh david@alvarezrosa.com
+</span></span></code></pre></div><blockquote>
+<p>From here on, stay on this account and use sudo when you need it.</p>
+</blockquote>
+<p>从现在开始，请保持在此账户登录，需要时使用 sudo。</p>
+<blockquote>
+<h2 id="dotfiles">Dotfiles</h2>
+</blockquote>
+<h2 id="dotfiles-1">Dotfiles</h2>
+<blockquote>
+<p>I like to set up dotfiles early. Debugging on an unfamiliar shell is its own kind of miserable.<sup>3</sup> <sup>3</sup> These commands treat the home directory as a Git repository, which lets you track dotfiles without symlink gymnastics. GitHub access can be configured shortly after this.</p>
+</blockquote>
+<p>我喜欢尽早设置 dotfiles。在不熟悉的 shell 上调试本身就是一种痛苦。<sup>3</sup> <sup>3</sup> 这些命令将主目录作为 Git 仓库处理，这样你无需进行 symlink 方面的繁琐操作即可跟踪 dotfiles。GitHub 访问权限可以在这之后很快进行配置。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ git init
+</span></span><span class="line"><span class="cl">$ git remote add origin https://github.com/david-alvarez-rosa/dotfiles.git
+</span></span><span class="line"><span class="cl">$ git fetch origin
+</span></span><span class="line"><span class="cl">$ git checkout -t origin/main
+</span></span><span class="line"><span class="cl">$ git submodule update --init --recursive
+</span></span><span class="line"><span class="cl">$ git config status.showUntrackedFiles no
+</span></span></code></pre></div><blockquote>
+<p>Switch to zsh and install starship.<sup>4</sup> <sup>4</sup> Oh My Zsh is a common shell add-on, but it isn’t required for the server itself. starship is a fast cross-shell prompt.</p>
+</blockquote>
+<p>切换到 zsh 并安装 starship。<sup>4</sup> <sup>4</sup> Oh My Zsh 是一款常见的 shell 插件，但服务器本身并不需要它。starship 是一款快速的跨 shell 提示符。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo apt install zsh starship
+</span></span><span class="line"><span class="cl">$ chsh --shell <span class="k">$(</span>which zsh<span class="k">)</span>
+</span></span></code></pre></div><blockquote>
+<p>Log out and back in to confirm the shell loads correctly.</p>
+</blockquote>
+<p>注销并重新登录，以确认 shell 能正确加载。</p>
+<blockquote>
+<h2 id="ssh-keys">SSH keys</h2>
+</blockquote>
+<h2 id="ssh-密钥">SSH 密钥</h2>
+<blockquote>
+<p>Copy your public key to the server from your local machine.<sup>5</sup> <sup>5</sup> If you don’t have a key on your local machine yet, generate one first with <code>ssh-keygen</code>.</p>
+</blockquote>
+<p>从本地计算机将您的公钥复制到服务器。<sup>5</sup> <sup>5</sup> 如果您的本地计算机上还没有密钥，请先使用 <code>ssh-keygen</code> 生成一个。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ ssh-copy-id david@alvarezrosa.com
+</span></span></code></pre></div><blockquote>
+<p>Confirm you can get in without a password.</p>
+</blockquote>
+<p>确认您可以无需密码进入。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ ssh david@alvarezrosa.com
+</span></span></code></pre></div><blockquote>
+<p>If you need root access over SSH, install the key there too.</p>
+</blockquote>
+<p>如果你需要通过 SSH 访问 root 权限，也请在那里安装密钥。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo install -d -m <span class="m">700</span> /root/.ssh
+</span></span><span class="line"><span class="cl">$ sudo install -m <span class="m">600</span> ~/.ssh/authorized_keys /root/.ssh/authorized_keys
+</span></span></code></pre></div><blockquote>
+<p>Once that’s working, disable password auth at least for root.<sup>6</sup> <sup>6</sup> Debian’s default is already <code>PermitRootLogin prohibit-password</code>, which only allows key-based root logins.</p>
+</blockquote>
+<p>一旦正常工作后，至少禁用 root 的密码认证。<sup>6</sup> <sup>6</sup> Debian 的默认配置已经是 <code>PermitRootLogin prohibit-password</code>，这仅允许基于密钥的 root 登录。</p>
+<blockquote>
+<h2 id="timezone-locale-and-hostname">Timezone, locale, and hostname</h2>
+</blockquote>
+<h2 id="时区区域设置和主机名">时区、区域设置和主机名</h2>
+<blockquote>
+<p>Set the timezone and verify with <code>date</code>.</p>
+</blockquote>
+<p>设置时区，并使用 <code>date</code> 进行验证。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ timedatectl list-timezones
+</span></span><span class="line"><span class="cl">$ sudo timedatectl set-timezone Europe/Madrid
+</span></span><span class="line"><span class="cl">$ date
+</span></span></code></pre></div><blockquote>
+<p>Then enable <code>en_US.UTF-8</code> locale and make it the default.</p>
+</blockquote>
+<p>然后启用 <code>en_US.UTF-8</code> locale 并将其设置为默认项。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo vim /etc/locale.gen  <span class="c1"># Uncomment en_US.UTF-8</span>
+</span></span><span class="line"><span class="cl">$ sudo locale-gen
+</span></span><span class="line"><span class="cl">$ sudo update-locale <span class="nv">LANG</span><span class="o">=</span>en_US.UTF-8
+</span></span></code></pre></div><blockquote>
+<p>Set a sensible hostname and make sure <code>/etc/hosts</code> matches.</p>
+</blockquote>
+<p>设置一个合理的主机名，并确保 <code>/etc/hosts</code> 与之匹配。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo hostnamectl set-hostname homelab
+</span></span><span class="line"><span class="cl">$ cat /etc/hosts
+</span></span><span class="line"><span class="cl">127.0.0.1  localhost
+</span></span><span class="line"><span class="cl">::1        localhost  ip6-localhost  ip6-loopback
+</span></span><span class="line"><span class="cl">127.0.1.1  homelab
+</span></span></code></pre></div><blockquote>
+<h2 id="firewall">Firewall</h2>
+</blockquote>
+<h2 id="防火墙">防火墙</h2>
+<blockquote>
+<p>Deny all inbound traffic and allow only the ports you need.<sup>7</sup> <sup>7</sup> Make sure SSH is allowed before enabling the firewall, or you will lock yourself out of the machine.</p>
+</blockquote>
+<p>拒绝所有入站流量，仅允许你需要的端口。<sup>7</sup> <sup>7</sup> 在启用防火墙之前，请确保允许 SSH，否则你将被锁在机器之外。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo apt install ufw
+</span></span><span class="line"><span class="cl">$ sudo ufw default deny incoming
+</span></span><span class="line"><span class="cl">$ sudo ufw allow 22/tcp
+</span></span><span class="line"><span class="cl">$ sudo ufw <span class="nb">enable</span>
+</span></span></code></pre></div><blockquote>
+<p>Add more rules only as services are exposed.</p>
+</blockquote>
+<p>仅在服务对外暴露时才添加更多规则。</p>
+<blockquote>
+<h2 id="automatic-security-updates">Automatic security updates</h2>
+</blockquote>
+<h2 id="自动安全更新">自动安全更新</h2>
+<blockquote>
+<p>Security patches shouldn’t depend on remembering to log in every few days.<sup>8</sup> <sup>8</sup> Logs for unattended updates live in <code>/var/log/unattended-upgrades/</code>.</p>
+</blockquote>
+<p>安全补丁不应依赖于记得每隔几天登录一次。<sup>8</sup> <sup>8</sup> 无人值守更新的日志位于 <code>/var/log/unattended-upgrades/</code>。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo apt install unattended-upgrades apt-listchanges
+</span></span><span class="line"><span class="cl">$ sudo dpkg-reconfigure --priority<span class="o">=</span>low unattended-upgrades
+</span></span></code></pre></div><blockquote>
+<p>After that, security updates mostly take care of themselves.</p>
+</blockquote>
+<p>此后，安全更新大多会自行完成。</p>
+<blockquote>
+<h2 id="intrusion-prevention">Intrusion prevention</h2>
+</blockquote>
+<h2 id="入侵防御">入侵防御</h2>
+<blockquote>
+<p><code>fail2ban</code> watches authentication logs and temporarily blocks IPs that look like they’re brute-forcing your services.</p>
+</blockquote>
+<p><code>fail2ban</code> 会监控身份验证日志，并临时封禁那些看起来正在对你的服务进行暴力破解的 IP。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo apt install fail2ban
+</span></span><span class="line"><span class="cl">$ sudo systemctl <span class="nb">enable</span> --now fail2ban
+</span></span></code></pre></div><blockquote>
+<h2 id="web-server">Web server</h2>
+</blockquote>
+<h2 id="web-服务器">Web 服务器</h2>
+<blockquote>
+<p>Install a web server to verify everything works end to end.<sup>9</sup> <sup>9</sup> I’ve been using Apache for quite a few years, but nginx is more lightweight and handles concurrent connections more efficiently.</p>
+</blockquote>
+<p>安装一个 web 服务器来验证一切是否可以端到端正常工作。<sup>9</sup> <sup>9</sup> 我已经使用 Apache 好几年了，但 nginx 更轻量，而且能更高效地处理并发连接。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo apt install nginx
+</span></span><span class="line"><span class="cl">$ sudo systemctl <span class="nb">enable</span> --now nginx
+</span></span><span class="line"><span class="cl">$ sudo ufw allow 80/tcp
+</span></span></code></pre></div><blockquote>
+<p>Open your domain in a browser. You should see the default nginx page. Then enable HTTPS with Let’s Encrypt.<sup>10</sup> <sup>10</sup> Certbot obtains free TLS certificates, updates the nginx configuration for you, and sets up automatic renewal.</p>
+</blockquote>
+<p>在浏览器中打开你的域名。你应该能看到 nginx 默认页面。然后使用 Let’s Encrypt 启用 HTTPS。<sup>10</sup> <sup>10</sup> Certbot 会获取免费的 TLS 证书，为你更新 nginx 配置，并设置自动续期。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">$ sudo ufw allow 443/tcp
+</span></span><span class="line"><span class="cl">$ sudo apt install certbot python3-certbot-nginx
+</span></span><span class="line"><span class="cl">$ sudo certbot
+</span></span></code></pre></div><blockquote>
+<p>Follow the prompts; Certbot rewrites the nginx config and sets up renewal automatically. Confirm your domain loads over HTTPS.</p>
+</blockquote>
+<p>按照提示操作；Certbot 会重写 nginx 配置并自动设置续期。确认你的域名可通过 HTTPS 加载。</p>
+<blockquote>
+<p>That’s the baseline. From here, the machine is yours—go build on it.</p>
+</blockquote>
+<p>这就是基线。从这里开始，机器归你了——在此基础上继续构建吧。</p>
+]]></content:encoded></item><item><title>扩展黎曼假设</title><link>https://BradleyZhang.github.io/DualHN/2026-12-14/01-the-extended-riemann-hypothesis/</link><pubDate>Mon, 14 Dec 2026 17:30:55 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-14/01-the-extended-riemann-hypothesis/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="the-extended-riemann-hypothesis"&gt;The extended Riemann hypothesis&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="扩展-riemann-假设"&gt;扩展 Riemann 假设&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;openai/math 家族 384：Dedekind zeta 函数的 ERH、RH，以及原始 Dirichlet 字符、Hecke 和 Artin L-函数的 GRH&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://math.mit.edu/~drew/erh/">The extended Riemann hypothesis: verification status</a></p><blockquote>
+<h2 id="the-extended-riemann-hypothesis">The extended Riemann hypothesis</h2>
+</blockquote>
+<h2 id="扩展-riemann-假设">扩展 Riemann 假设</h2>
+<blockquote>
+<p>openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions</p>
+</blockquote>
+<p>openai/math 家族 384：Dedekind zeta 函数的 ERH、RH，以及原始 Dirichlet 字符、Hecke 和 Artin L-函数的 GRH</p>
+<blockquote>
+<p>Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 21:00 UTC. All checks have finished.</p>
+</blockquote>
+<p>Andrew Sutherland (MIT), 检查 使用 Claude Code 运行。 页面最后更新于 2026-12-12 21:00 UTC。 所有检查已完成。</p>
+<blockquote>
+<p>Source: <a href="https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean">openai/math</a> at commit <code>0a7d702ba75d</code>, Lean v4.34.1, Mathlib <code>d13f23b7</code>. The solution modules for these challenges and everything they import from the repository come to <strong>1,081 modules and 199,784 lines of Lean</strong>, on top of Mathlib and nothing else. Scope document <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md">docs/384.md</a>. The checks ran on a 192-core AWS machine (AMD EPYC 9R45). Every step that runs code from the proof runs in a sandbox without network access. The statements checked are those in OpenAI’s challenge files; whether they say what the papers claim is a separate question, not settled by these checks.</p>
+</blockquote>
+<p>来源： <a href="https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean">openai/math</a> 在提交 <code>0a7d702ba75d</code>，Lean v4.34.1，Mathlib <code>d13f23b7</code>。这些挑战的解决方案模块及其从仓库中导入的所有内容，共计 <strong>1,081 个模块和 199,784 行 Lean 代码</strong>，仅基于 Mathlib，无其他依赖。范围文档 <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md">docs/384.md</a>。检查在一台 192 核心 AWS 机器（AMD EPYC 9R45）上运行。每个运行证明中代码的步骤都在没有网络访问权限的沙盒中运行。被检查的陈述是 OpenAI 的挑战文件中的陈述；它们是否表达了论文所声称的内容是一个独立的问题，这些检查并未解决。</p>
+<blockquote>
+<p>Current state: <strong>all pass</strong>. <a href="https://math.mit.edu/~drew/erh/logs/timeline.txt">Timeline of the run</a>; <a href="https://math.mit.edu/~drew/erh/logs/env.txt">machine and versions</a>; <a href="https://math.mit.edu/~drew/erh/logs/inputs.sha256">hashes of our scripts and tools</a>.</p>
+</blockquote>
+<p>当前状态：<strong>全部通过</strong>。 <a href="https://math.mit.edu/~drew/erh/logs/timeline.txt">运行的时间线</a>； <a href="https://math.mit.edu/~drew/erh/logs/env.txt">机器和版本</a>； <a href="https://math.mit.edu/~drew/erh/logs/inputs.sha256">我们脚本和工具的哈希</a>。</p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Challenge</th>
+					<th>Result</th>
+					<th>Checks</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><a href="/DualHN/2026-12-14/01-the-extended-riemann-hypothesis/#ExtendedRiemannHypothesis">ExtendedRiemannHypothesis</a></td>
+					<td>every check passes</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="/DualHN/2026-12-14/01-the-extended-riemann-hypothesis/#HeckeArtin">HeckeArtin</a></td>
+					<td>every check passes</td>
+					<td></td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>挑战</th>
+					<th>结果</th>
+					<th>检查</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><a href="/DualHN/2026-12-14/01-the-extended-riemann-hypothesis/#ExtendedRiemannHypothesis">ExtendedRiemannHypothesis</a></td>
+					<td>每项检查均通过</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="/DualHN/2026-12-14/01-the-extended-riemann-hypothesis/#HeckeArtin">HeckeArtin</a></td>
+					<td>每项检查均通过</td>
+					<td></td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>The per-module replays below cover 2,008 modules: the 1,081 modules of this proof and 927 further modules of the abc proof, which was built in the same directory on the same machine.</p>
+</blockquote>
+<p>下方的按模块重放涵盖了 2,008 个模块：本证明的 1,081 个模块和 abc 证明的另外 927 个模块，该证明是在同一台机器上的同一目录中构建的。</p>
+<blockquote>
+<h2 id="the-whole-build">The whole build</h2>
+</blockquote>
+<h2 id="整体构建">整体构建</h2>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Check</th>
+					<th>Result</th>
+					<th>Details</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Sandboxed build of the solution modules (no network; Lean v4.34.1)</td>
+					<td>pass</td>
+					<td>210 s; 0 errors, 0 panics; source tree unchanged afterwards. <a href="https://math.mit.edu/~drew/erh/logs/build.log">build.log</a></td>
+			</tr>
+			<tr>
+					<td>OpenAI’s challenge files compiled by us against a separate, pristine Mathlib</td>
+					<td>pass</td>
+					<td>5 sorry warnings, 0 errors. <a href="https://math.mit.edu/~drew/erh/logs/challenge-files.sha256">challenge-files.sha256</a></td>
+			</tr>
+			<tr>
+					<td>The proof’s Mathlib and its dependencies are byte-identical to the pristine copy</td>
+					<td>pass</td>
+					<td>8 SAME package directories. <a href="https://math.mit.edu/~drew/erh/logs/mathlib-identity.txt">mathlib-identity.txt</a></td>
+			</tr>
+			<tr>
+					<td>Source scan of the modules built</td>
+					<td>information</td>
+					<td>2008 modules; counts of <code>axiom</code>, <code>sorry</code>, <code>native_decide</code>, <code>run_cmd</code> and the like in <a href="https://math.mit.edu/~drew/erh/logs/scan.txt">scan.txt</a>; <a href="https://math.mit.edu/~drew/erh/logs/modules.txt">modules.txt</a></td>
+			</tr>
+			<tr>
+					<td><code>#print axioms</code> for every theorem</td>
+					<td>pass</td>
+					<td>5 of 5 theorems depend on exactly <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>. <a href="https://math.mit.edu/~drew/erh/logs/axioms.log">axioms.log</a></td>
+			</tr>
+			<tr>
+					<td>Lean kernel replay of every module (<code>leanchecker</code>, Lean v4.34.1)</td>
+					<td>pass</td>
+					<td>2008 of 2008 modules accepted, 0 failed; 192 s. <a href="https://math.mit.edu/~drew/erh/logs/replay-results.txt">replay-results.txt</a></td>
+			</tr>
+			<tr>
+					<td>lean4lean replay of every module (built with Lean v4.34.1)</td>
+					<td>pass</td>
+					<td>2008 of 2008 modules accepted, 0 failed; 410 s. <a href="https://math.mit.edu/~drew/erh/logs/l4l-results.txt">l4l-results.txt</a></td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Check</th>
+					<th>Result</th>
+					<th>Details</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>无网络的解决方案模块的沙箱构建（Lean v4.34.1）</td>
+					<td>通过</td>
+					<td>210 秒；0 个错误，0 个 panic；源树之后未变。 <a href="https://math.mit.edu/~drew/erh/logs/build.log">build.log</a></td>
+			</tr>
+			<tr>
+					<td>我们针对一个独立的、原始的 Mathlib 编译的 OpenAI 挑战文件</td>
+					<td>通过</td>
+					<td>5 条 sorry 警告，0 个错误。 <a href="https://math.mit.edu/~drew/erh/logs/challenge-files.sha256">challenge-files.sha256</a></td>
+			</tr>
+			<tr>
+					<td>证明的 Mathlib 和其依赖项与原始副本完全相同</td>
+					<td>通过</td>
+					<td>8 个相同包目录。 <a href="https://math.mit.edu/~drew/erh/logs/mathlib-identity.txt">mathlib-identity.txt</a></td>
+			</tr>
+			<tr>
+					<td>已构建模块的源码扫描</td>
+					<td>信息</td>
+					<td>2008 个模块；计数包括 <code>axiom</code>、<code>sorry</code>、<code>native_decide</code>、<code>run_cmd</code> 等，见 <a href="https://math.mit.edu/~drew/erh/logs/scan.txt">scan.txt</a>；<a href="https://math.mit.edu/~drew/erh/logs/modules.txt">modules.txt</a></td>
+			</tr>
+			<tr>
+					<td>#print axioms 对于每条定理</td>
+					<td>通过</td>
+					<td>5 out of 5 定理精确依赖于 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code>。 <a href="https://math.mit.edu/~drew/erh/logs/axioms.log">axioms.log</a></td>
+			</tr>
+			<tr>
+					<td>Lean v4.34.1 的每个模块的 Lean 内核重放（<code>leanchecker</code>）</td>
+					<td>通过</td>
+					<td>2008 个模块全部接受，0 个失败；192 秒。 <a href="https://math.mit.edu/~drew/erh/logs/replay-results.txt">replay-results.txt</a></td>
+			</tr>
+			<tr>
+					<td>使用 Lean v4.34.1 构建的 lean4lean 每个模块的重放</td>
+					<td>通过</td>
+					<td>2008 个模块全部接受，0 个失败；410 秒。 <a href="https://math.mit.edu/~drew/erh/logs/l4l-results.txt">l4l-results.txt</a></td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<h2 id="extendedriemannhypothesis">ExtendedRiemannHypothesis</h2>
+</blockquote>
+<h2 id="广义黎曼假设">广义黎曼假设</h2>
+<blockquote>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean"><code>ComparatorChallenges/ExtendedRiemannHypothesis.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures</code>, which with its imports from the repository is 1,081 modules and 199,784 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.lean">full file as checked</a>):</p>
+</blockquote>
+<p>挑战文件 <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean"><code>ComparatorChallenges/ExtendedRiemannHypothesis.lean</code></a>（陈述部分由 OpenAI 提供）；解法模块 <code>OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures</code>，该模块连同其在仓库中的 imports 共包含 1,081 个模块和 199,784 行代码。这些陈述语句如挑战文件中所写（它们使用该文件前面定义的定义；<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.lean">已校验的完整文件</a>）：</p>
+<blockquote>
+<p><code>OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis</code></p>
+</blockquote>
+<p><code>OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis</code></p>
+<pre tabindex="0"><code>/-- The **Riemann Hypothesis**: all non-trivial zeros of the Riemann zeta function have real
+part $\frac{1}{2}$. That is, if $\zeta(s) = 0$, $s \neq 1$, and $s$ is not a trivial zero
+$-2(n+1)$ for some $n \in \mathbb{N}$, then $\operatorname{Re}(s) = \frac{1}{2}$.
+
+&gt; This is the official Millennium Prize Problem as posed by the
+&gt; [Clay Mathematics Institute](https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf).
+
+这是由克莱数学研究所提出的官方千年奖大挑战问题。
+
+&gt; This uses the `RiemannHypothesis` type from Mathlib, which is defined as
+&gt; `∀ (s : ℂ), riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * (n + 1)) → s ≠ 1 → s.re = 1 / 2`. -/
+&gt; theorem riemannHypothesis : RiemannHypothesis
+&gt; ```
+
+此处使用了 Mathlib 的 `RiemannHypothesis` 类型，其定义为
+`∀ (s : ℂ), riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * (n + 1)) → s ≠ 1 → s.re = 1 / 2`. -/
+theorem riemannHypothesis : RiemannHypothesis
+
+&gt; `OAI.NumberTheory.GRH.generalized_riemann_hypothesis`
+
+OAI.NumberTheory.GRH.generalized_riemann_hypothesis 是 OpenAI 平台上的一个标识符，用于表示数论中的广义黎曼假设（GRH）模型或数据集。
+</code></pre><p>/&ndash; The <strong>Generalized Riemann Hypothesis</strong> asserts that all the non-trivial zeros of the
+Dirichlet $L$-function $L(\chi, s)$ of a primitive Dirichlet character $\chi$ have real part
+$\frac{1}{2}$. -/
+theorem generalized_riemann_hypothesis (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q)
+(hχ : χ.IsPrimitive) (s : ℂ) (hs : χ.LFunction s = 0)
+(hs_nontrivial : s ∉ Int.cast &rsquo;&rsquo; trivialZeros χ) :
+s.re = 1 / 2</p>
+<pre tabindex="0"><code>
+&gt; `OAI.NumberTheory.ERH.extended_riemann_hypothesis`
+
+OAI.NumberTheory.ERH.extended_riemann_hypothesis
+</code></pre><p>/&ndash; The <strong>Extended Riemann Hypothesis</strong>: for every number field $K$, all zeros of the Dedekind
+zeta function $\zeta_K$ in the critical strip $0 &lt; \operatorname{Re} s &lt; 1$ have real part
+$\frac{1}{2}$. -/
+theorem extended_riemann_hypothesis (K : Type*) [Field K] [NumberField K] :
+ExtendedRiemannHypothesis K</p>
+<pre tabindex="0"><code>The whole challenge file, with the definitions the statements use (116 lines)
+</code></pre><p>module</p>
+<blockquote>
+<p>public import Mathlib</p>
+</blockquote>
+<p>public import Mathlib</p>
+<blockquote>
+<p>/-!</p>
+<h1 id="riemann-hypothesis-and-its-generalizations">Riemann Hypothesis and its generalizations</h1>
+</blockquote>
+<h1 id="黎曼假设及其一般化">黎曼假设及其一般化</h1>
+<blockquote>
+<p>The Riemann Hypothesis asserts that all non-trivial zeros of the Riemann zeta function
+$\zeta(s)$ have real part $\frac{1}{2}$. The trivial zeros are the negative even integers
+$-2, -4, -6, \ldots$. The hypothesis is one of the seven Millennium Prize Problems
+posed by the Clay Mathematics Institute.</p>
+</blockquote>
+<p>Riemann 假设指出，所有非平凡零点的 Riemann zeta 函数 $\zeta(s)$ 的实部为 $\frac{1}{2}$。平凡零点 (trivial zeros) 是负的偶数整数 $-2, -4, -6, \ldots$。该假设是七个 Millennium Prize Problems 中的一个，由 Clay Mathematics Institute 设立。</p>
+<blockquote>
+<p>The Generalized Riemann Hypothesis extends this to Dirichlet $L$-functions of primitive
+Dirichlet characters. The Extended Riemann Hypothesis extends it to Dedekind zeta functions of
+number fields.</p>
+</blockquote>
+<p>广义黎曼假设将这一结论推广到本原 Dirichlet 特征的 Dirichlet $L$ 函数。扩展黎曼假设将其推广到数域的 Dedekind zeta 函数。</p>
+<blockquote>
+<p><em>References:</em></p>
+<ul>
+<li><a href="https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf">The Clay Institute</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Riemann_hypothesis">Wikipedia: Riemann hypothesis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis">Wikipedia: Generalized Riemann hypothesis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dedekind_zeta_function">Wikipedia: Dedekind zeta function</a></li>
+<li>J. Neukirch, <em>Algebraic Number Theory</em>, Springer (Grundlehren 322), 1999, Chapter VII, §5.</li>
+<li>D. A. Marcus, <em>Number Fields</em>, Springer (GTM 81), 1977, Chapter VII.
+-/</li>
+</ul>
+</blockquote>
+<p><em>参考文献:</em></p>
+<ul>
+<li><a href="https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf">The Clay Institute</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Riemann_hypothesis">Wikipedia: Riemann hypothesis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis">Wikipedia: Generalized Riemann hypothesis</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dedekind_zeta_function">Wikipedia: Dedekind zeta function</a></li>
+<li>J. Neukirch, <em>Algebraic Number Theory</em>, Springer (Grundlehren 322), 1999, Chapter VII, §5.</li>
+<li>D. A. Marcus, <em>Number Fields</em>, Springer (GTM 81), 1977, Chapter VII.
+-/</li>
+</ul>
+<blockquote>
+<p>@[expose] public section</p>
+</blockquote>
+<p>@[expose] 公开部分</p>
+<blockquote>
+<p>namespace OAI.NumberTheory</p>
+</blockquote>
+<p>OAI.NumberTheory 的命名空间</p>
+<blockquote>
+<p>namespace ExtendedRiemannHypothesis</p>
+</blockquote>
+<p>namespace ExtendedRiemannHypothesis</p>
+<blockquote>
+<p>/&ndash; The <strong>Riemann Hypothesis</strong>: all non-trivial zeros of the Riemann zeta function have real
+part $\frac{1}{2}$. That is, if $\zeta(s) = 0$, $s \neq 1$, and $s$ is not a trivial zero
+$-2(n+1)$ for some $n \in \mathbb{N}$, then $\operatorname{Re}(s) = \frac{1}{2}$.</p>
+</blockquote>
+<p>The <strong>Riemann Hypothesis</strong>: 所有非平凡零在里曼ζ函数中具有实部 $\frac{1}{2}$。 也就是说，如果 $\zeta(s)=0$, $s \neq 1$, 且 $s$ 不是 trivial zero $-2(n+1)$ 中的某个 $n \in \mathbb{N}$, 则 $\operatorname{Re}(s) = \frac{1}{2}$。</p>
+<blockquote>
+<p>This is the official Millennium Prize Problem as posed by the
+<a href="https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf">Clay Mathematics Institute</a>.</p>
+</blockquote>
+<p>这是由 <a href="https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf">Clay Mathematics Institute</a> 提出的官方 Millennium Prize Problem。</p>
+<blockquote>
+<p>This uses the <code>RiemannHypothesis</code> type from Mathlib, which is defined as
+<code>∀ (s : ℂ), riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * (n + 1)) → s ≠ 1 → s.re = 1 / 2</code>. -/
+theorem riemannHypothesis : RiemannHypothesis := by
+sorry</p>
+</blockquote>
+<p>这里使用了 Mathlib 中的 <code>RiemannHypothesis</code> 类型，其定义为
+<code>∀ (s : ℂ), riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * (n + 1)) → s ≠ 1 → s.re = 1 / 2</code>. -/
+定理 riemannHypothesis : RiemannHypothesis := by
+sorry</p>
+<blockquote>
+<p>end ExtendedRiemannHypothesis</p>
+</blockquote>
+<p>结束 ExtendedRiemannHypothesis。</p>
+<blockquote>
+<p>namespace GRH</p>
+</blockquote>
+<p>GRH 命名空间</p>
+<blockquote>
+<p>open scoped Classical</p>
+</blockquote>
+<p>开放范围的经典</p>
+<blockquote>
+<p>/&ndash; Let $\chi$ be a Dirichlet character, <code>trivialZeros</code> is the set of trivial zeros of the
+Dirichlet $L$-function of $\chi$ which is always a set of non-positive integers.</p>
+<ul>
+<li>$\chi = 1$ then the Dirichlet $L$-function is the Riemann zeta function, having trivial
+zeroes at all negative even integers (exclude $0$).</li>
+<li>$\chi$ is odd, then the trivial zeroes are the negative odd integers.</li>
+<li>$\chi \neq 1$ is even, then the trivial zeroes are the non-positive even integers. -/
+def trivialZeros {q : ℕ} (χ : DirichletCharacter ℂ q) : Set ℤ :=
+if q = 1 then {-2 * (n + 1) | (n : ℕ) } else
+if χ.Odd then { -2 * n - 1 | (n : ℕ) } else
+{ - 2 * n | (n : ℕ) }</li>
+</ul>
+</blockquote>
+<p>/&ndash; 设 $\chi$ 为 Dirichlet 特征，<code>trivialZeros</code> 是 $\chi$ 的 Dirichlet $L$-函数的平凡零点集合，该集合总是非正整数的集合。</p>
+<ul>
+<li>$\chi = 1$ 时，Dirichlet $L$-函数即 Riemann zeta 函数，其平凡零点位于所有负偶数（不包括 $0$）。</li>
+<li>$\chi$ 为奇特征时，平凡零点为负奇数。</li>
+<li>$\chi \neq 1$ 为偶特征时，平凡零点为非正偶数。 -/
+def trivialZeros {q : ℕ} (χ : DirichletCharacter ℂ q) : Set ℤ :=
+if q = 1 then {-2 * (n + 1) | (n : ℕ) } else
+if χ.Odd then { -2 * n - 1 | (n : ℕ) } else
+{ - 2 * n | (n : ℕ) }</li>
+</ul>
+<blockquote>
+<p>/&ndash; The <strong>Generalized Riemann Hypothesis</strong> asserts that all the non-trivial zeros of the
+Dirichlet $L$-function $L(\chi, s)$ of a primitive Dirichlet character $\chi$ have real part
+$\frac{1}{2}$. -/
+theorem generalized_riemann_hypothesis (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q)
+(hχ : χ.IsPrimitive) (s : ℂ) (hs : χ.LFunction s = 0)
+(hs_nontrivial : s ∉ Int.cast &rsquo;&rsquo; trivialZeros χ) :
+s.re = 1 / 2 := by
+sorry</p>
+</blockquote>
+<p>/&ndash; <strong>广义黎曼假设</strong>断言，原始 Dirichlet 字符 $\chi$ 的 Dirichlet $L$-函数 $L(\chi, s)$ 的所有非平凡零点的实部均为 $\frac{1}{2}$。 -/
+theorem generalized_riemann_hypothesis (q : ℕ) [NeZero q] (χ : DirichletCharacter ℂ q)
+(hχ : χ.IsPrimitive) (s : ℂ) (hs : χ.LFunction s = 0)
+(hs_nontrivial : s ∉ Int.cast &rsquo;&rsquo; trivialZeros χ) :
+s.re = 1 / 2 := by
+sorry</p>
+<blockquote>
+<p>end GRH</p>
+</blockquote>
+<p>结束 GRH</p>
+<blockquote>
+<p>namespace ERH</p>
+</blockquote>
+<p>namespace ERH</p>
+<blockquote>
+<p>/&ndash; <code>Z</code> is a Dedekind zeta function of the number field <code>K</code>: it is holomorphic away from $s = 1$
+and agrees with the Dedekind zeta series of <code>K</code> on $\operatorname{Re} s &gt; 1$, where that series
+converges. Such a <code>Z</code> is uniquely determined on $\mathbb{C} \setminus {1}$.</p>
+</blockquote>
+<p>/&ndash; <code>Z</code> 是数域 <code>K</code> 的 Dedekind zeta 函数：它在 $s = 1$ 之外全纯，并且在 $\operatorname{Re} s &gt; 1$ 上与 <code>K</code> 的 Dedekind zeta 级数一致，该级数在该区域收敛。这样的 <code>Z</code> 在 $\mathbb{C} \setminus {1}$ 上是唯一确定的。 -/</p>
+<blockquote>
+<p>Mathlib&rsquo;s <code>NumberField.dedekindZeta</code> is only the Dirichlet series. Outside
+$\operatorname{Re} s &gt; 1$ it takes the junk value $0$, so we quantify over continuations
+instead. -/
+def IsDedekindZeta (K : Type*) [Field K] [NumberField K] (Z : ℂ → ℂ) : Prop :=
+DifferentiableOn ℂ Z {1}ᶜ ∧ ∀ s : ℂ, 1 &lt; s.re → Z s = NumberField.dedekindZeta K s</p>
+</blockquote>
+<p>Mathlib 中的 <code>NumberField.dedekindZeta</code> 仅是 Dirichlet 级数。在 $\operatorname{Re} s &gt; 1$ 之外，它取值为垃圾值 $0$，因此我们改为对延拓进行量化。 -/
+def IsDedekindZeta (K : Type*) [Field K] [NumberField K] (Z : ℂ → ℂ) : Prop :=
+DifferentiableOn ℂ Z {1}ᶜ ∧ ∀ s : ℂ, 1 &lt; s.re → Z s = NumberField.dedekindZeta K s</p>
+<blockquote>
+<p>/&ndash; The <strong>Extended Riemann Hypothesis</strong> for a number field $K$: every zero of (the analytic
+continuation of) the Dedekind zeta function $\zeta_K$ in the critical strip
+$0 &lt; \operatorname{Re} s &lt; 1$ has real part $\frac{1}{2}$. -/
+def ExtendedRiemannHypothesis (K : Type*) [Field K] [NumberField K] : Prop :=
+∀ Z : ℂ → ℂ, IsDedekindZeta K Z → ∀ s : ℂ, 0 &lt; s.re → s.re &lt; 1 → Z s = 0 → s.re = 1 / 2</p>
+</blockquote>
+<p>/&ndash; 数域 $K$ 的 <strong>Extended Riemann Hypothesis</strong>：Dedekind zeta 函数 $\zeta_K$（的解析延拓）在临界带
+$0 &lt; \operatorname{Re} s &lt; 1$ 内的每个零点，其实部均为 $\frac{1}{2}$。 -/
+def ExtendedRiemannHypothesis (K : Type*) [Field K] [NumberField K] : Prop :=
+∀ Z : ℂ → ℂ, IsDedekindZeta K Z → ∀ s : ℂ, 0 &lt; s.re → s.re &lt; 1 → Z s = 0 → s.re = 1 / 2</p>
+<blockquote>
+<p>/&ndash; The <strong>Extended Riemann Hypothesis</strong>: for every number field $K$, all zeros of the Dedekind
+zeta function $\zeta_K$ in the critical strip $0 &lt; \operatorname{Re} s &lt; 1$ have real part
+$\frac{1}{2}$. -/
+theorem extended_riemann_hypothesis (K : Type*) [Field K] [NumberField K] :
+ExtendedRiemannHypothesis K := by
+sorry</p>
+</blockquote>
+<p>/&ndash; <strong>Extended Riemann Hypothesis</strong>：对任意数域 $K$，Dedekind
+zeta 函数 $\zeta_K$ 在临界条带 $0 &lt; \operatorname{Re} s &lt; 1$ 中的所有零点实部均为
+$\frac{1}{2}$。 -/
+theorem extended_riemann_hypothesis (K : Type*) [Field K] [NumberField K] :
+ExtendedRiemannHypothesis K := by
+sorry</p>
+<blockquote>
+<p>end ERH</p>
+</blockquote>
+<p>结束 ERH</p>
+<blockquote>
+<p>end OAI.NumberTheory</p>
+<pre tabindex="0"><code></code></pre></blockquote>
+<p>end OAI.NumberTheory</p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Check</th>
+					<th>Result</th>
+					<th>Details</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td>
+					<td>pass</td>
+					<td>762,016 challenge declarations, 3 theorems justified by the solution (820,536 solution declarations). <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.olean-compare.log">ExtendedRiemannHypothesis.olean-compare.log</a></td>
+			</tr>
+			<tr>
+					<td>Exports (lean4export v4.34.0) of the challenge and the solution</td>
+					<td>available</td>
+					<td><a href="https://math.mit.edu/~drew/exports/erh/ExtendedRiemannHypothesis.challenge.ndjson.zst">ExtendedRiemannHypothesis.challenge.ndjson.zst</a> (418 MB uncompressed, sha256 of the uncompressed file 7e141a1019e1cc4b7795ef6fbacc72fc7f8e048656f8b524d2d2bab7c3bf37a1); <a href="https://math.mit.edu/~drew/exports/erh/ExtendedRiemannHypothesis.solution.ndjson.zst">ExtendedRiemannHypothesis.solution.ndjson.zst</a> (1,409 MB uncompressed, sha256 of the uncompressed file 496f3f5c8d6c1e6eabbbbdccc66b1eeece90d519477a00db25fe74515adb46ea). Targets: <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.targets.txt">ExtendedRiemannHypothesis.targets.txt</a></td>
+			</tr>
+			<tr>
+					<td>con-leche <code>--compare</code> on the two exports</td>
+					<td>pass</td>
+					<td>exit 0, 11 s. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.con-leche-compare.log">ExtendedRiemannHypothesis.con-leche-compare.log</a></td>
+			</tr>
+			<tr>
+					<td>con-ron <code>--compare</code> on the two exports</td>
+					<td>pass</td>
+					<td>exit 0, 14 s. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.con-ron-compare.log">ExtendedRiemannHypothesis.con-ron-compare.log</a></td>
+			</tr>
+			<tr>
+					<td>con-leche (bundled with Lean v4.36.0) on the solution export</td>
+					<td>pass</td>
+					<td>exit 0, 35 s. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.con-leche.log">ExtendedRiemannHypothesis.con-leche.log</a></td>
+			</tr>
+			<tr>
+					<td>con-ron (bundled) on the solution export</td>
+					<td>pass</td>
+					<td>exit 0, 1 min 45 s. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.con-ron.log">ExtendedRiemannHypothesis.con-ron.log</a></td>
+			</tr>
+			<tr>
+					<td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>&quot;enable_nanoda&quot;: false</code>; we run it regardless</td>
+					<td>pass</td>
+					<td>exit 0, 26 s. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.nanoda.log">ExtendedRiemannHypothesis.nanoda.log</a></td>
+			</tr>
+			<tr>
+					<td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td>
+					<td>pass</td>
+					<td>exit 0, 4 min 31 s. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.lean-default.log">ExtendedRiemannHypothesis.lean-default.log</a></td>
+			</tr>
+			<tr>
+					<td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td>
+					<td>pass</td>
+					<td>exit 0, 5 min 22 s. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.lean-paranoid.log">ExtendedRiemannHypothesis.lean-paranoid.log</a></td>
+			</tr>
+			<tr>
+					<td>lean4lean bundled with v4.36.0 on the export</td>
+					<td>cannot run</td>
+					<td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.lean4lean.log">ExtendedRiemannHypothesis.lean4lean.log</a></td>
+			</tr>
+			<tr>
+					<td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td>
+					<td>pass</td>
+					<td>“Your solution is okay!” exit 0, 13 min 11 s. <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.judge.log">ExtendedRiemannHypothesis.judge.log</a> <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.comparator.json">ExtendedRiemannHypothesis.comparator.json</a></td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>检查</th>
+					<th>结果</th>
+					<th>详情</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>con-leche <code>--olean --compare</code>：仅通过未经修改的 Mathlib 读取 challenge</td>
+					<td>通过</td>
+					<td>762,016 个 challenge 声明，其中 3 个定理由 solution 证明（820,536 个 solution 声明）。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.olean-compare.log">ExtendedRiemannHypothesis.olean-compare.log</a></td>
+			</tr>
+			<tr>
+					<td>challenge 和 solution 的导出文件 (lean4export v4.34.0)</td>
+					<td>可用</td>
+					<td><a href="https://math.mit.edu/~drew/exports/erh/ExtendedRiemannHypothesis.challenge.ndjson.zst">ExtendedRiemannHypothesis.challenge.ndjson.zst</a> (418 MB 未压缩，未压缩文件的 sha256 为 7e141a1019e1cc4b7795ef6fbacc72fc7f8e048656f8b524d2d2bab7c3bf37a1)；<a href="https://math.mit.edu/~drew/exports/erh/ExtendedRiemannHypothesis.solution.ndjson.zst">ExtendedRiemannHypothesis.solution.ndjson.zst</a> (1,409 MB 未压缩，未压缩文件的 sha256 为 496f3f5c8d6c1e6eabbbbdccc66b1eeece90d519477a00db25fe74515adb46ea)。目标：<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.targets.txt">ExtendedRiemannHypothesis.targets.txt</a></td>
+			</tr>
+			<tr>
+					<td>con-leche <code>--compare</code> 对两个导出文件</td>
+					<td>通过</td>
+					<td>exit 0，11 s。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.con-leche-compare.log">ExtendedRiemannHypothesis.con-leche-compare.log</a></td>
+			</tr>
+			<tr>
+					<td>con-ron <code>--compare</code> 对两个导出文件</td>
+					<td>通过</td>
+					<td>exit 0，14 s。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.con-ron-compare.log">ExtendedRiemannHypothesis.con-ron-compare.log</a></td>
+			</tr>
+			<tr>
+					<td>随 Lean v4.36.0 一起捆绑的 con-leche 对 solution 导出文件</td>
+					<td>通过</td>
+					<td>exit 0，35 s。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.con-leche.log">ExtendedRiemannHypothesis.con-leche.log</a></td>
+			</tr>
+			<tr>
+					<td>捆绑版 con-ron 对 solution 导出文件</td>
+					<td>通过</td>
+					<td>exit 0，1 min 45 s。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.con-ron.log">ExtendedRiemannHypothesis.con-ron.log</a></td>
+			</tr>
+			<tr>
+					<td>捆绑版 nanoda 对 solution 导出文件。OpenAI 对此 challenge 的配置设置为 <code>&quot;enable_nanoda&quot;: false</code>；我们仍会运行该检查</td>
+					<td>通过</td>
+					<td>exit 0，26 s。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.nanoda.log">ExtendedRiemannHypothesis.nanoda.log</a></td>
+			</tr>
+			<tr>
+					<td>Lean 默认 kernel (v4.36.0 <code>leanchecker --from-export</code>)</td>
+					<td>通过</td>
+					<td>exit 0，4 min 31 s。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.lean-default.log">ExtendedRiemannHypothesis.lean-default.log</a></td>
+			</tr>
+			<tr>
+					<td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td>
+					<td>通过</td>
+					<td>exit 0，5 min 22 s。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.lean-paranoid.log">ExtendedRiemannHypothesis.lean-paranoid.log</a></td>
+			</tr>
+			<tr>
+					<td>随 v4.36.0 一起捆绑的 lean4lean 对导出文件</td>
+					<td>无法运行</td>
+					<td>此 lean4lean 无法读取 Lean v4.34 的导出文件（“unknown constant”）；上方的逐模块 lean4lean replay 即为 lean4lean 检查。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.lean4lean.log">ExtendedRiemannHypothesis.lean4lean.log</a></td>
+			</tr>
+			<tr>
+					<td><code>lake comparator</code> (Lean v4.36.0) 对导出文件，使用 Lean paranoid、nanoda、con-leche 和 con-ron 作为外部 kernel，然后使用 Lean 的默认 kernel</td>
+					<td>通过</td>
+					<td>“Your solution is okay!” exit 0，13 min 11 s。<a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.judge.log">ExtendedRiemannHypothesis.judge.log</a> <a href="https://math.mit.edu/~drew/erh/logs/ExtendedRiemannHypothesis.comparator.json">ExtendedRiemannHypothesis.comparator.json</a></td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<h2 id="heckeartin">HeckeArtin</h2>
+</blockquote>
+<h2 id="heckeartin-1">HeckeArtin</h2>
+<blockquote>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HeckeArtin.lean"><code>ComparatorChallenges/HeckeArtin.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.ExtendedRiemannHypothesis.Main</code>, which with its imports from the repository is 1,080 modules and 199,518 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="https://math.mit.edu/~drew/erh/logs/HeckeArtin.lean">full file as checked</a>):</p>
+</blockquote>
+<p>挑战文件 <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HeckeArtin.lean"><code>ComparatorChallenges/HeckeArtin.lean</code></a>（命题陈述，由 OpenAI 提供）；解决方案模块 <code>OAI.NumberTheory.ExtendedRiemannHypothesis.Main</code>，它连同从该仓库导入的模块共计 1,080 个模块、199,518 行。挑战文件中写明的命题陈述（它们使用该文件前部所作的定义；<a href="https://math.mit.edu/~drew/erh/logs/HeckeArtin.lean">已检查的完整文件</a>）：</p>
+<blockquote>
+<p><code>OAI.NumberTheory.ExtendedRiemannHypothesis.exists_heckeLFunction</code></p>
+</blockquote>
+<p><code>OAI.NumberTheory.ExtendedRiemannHypothesis.exists_heckeLFunction</code></p>
+<pre tabindex="0"><code>/-- After omitting any finite set of Euler factors, a finite-order Hecke L-function
+is holomorphic in the open critical strip and its zeros there lie on the critical line. -/
+theorem exists_heckeLFunction :
+  ∀ (K : Type) [Field K] [NumberField K] (χ : HeckeCharacter K),
+    ∃ D, HasHeckeEulerFactors χ D ∧ ∀ S, ∃ L, IsLFunction D S L ∧
+      (∀ s : ℂ, 0 &lt; s.re → s.re &lt; 1 → AnalyticAt ℂ L s) ∧ RegularOffCriticalLine L
+</code></pre><blockquote>
+<p><code>OAI.NumberTheory.ExtendedRiemannHypothesis.exists_artinLFunction</code></p>
+</blockquote>
+<p><code>OAI.NumberTheory.ExtendedRiemannHypothesis.exists_artinLFunction</code></p>
+<pre tabindex="0"><code>/-- After omitting any finite set of Euler factors, the zeros and poles of an Artin
+L-function in the open critical strip lie on the critical line. -/
+theorem exists_artinLFunction :
+  ∀ (K F : Type) [Field K] [Field F] [NumberField K] [NumberField F]
+    [Algebra K F] [IsGalois K F]
+    (V : Type) [AddCommGroup V] [Module ℂ V] [FiniteDimensional ℂ V]
+    (ρ : Representation ℂ Gal(F/K) V),
+    ∃ D, HasArtinEulerFactors ρ D ∧ ∀ S, ∃ L, IsLFunction D S L ∧
+      RegularOffCriticalLine L
+</code></pre><p>The whole challenge file, with the definitions the statements use (111 lines)</p>
+<pre tabindex="0"><code>module
+
+&gt; public import Mathlib
+
+public import Mathlib
+
+&gt; @[expose] public noncomputable section
+
+@[expose] public noncomputable section
+
+&gt; namespace OAI.NumberTheory.ExtendedRiemannHypothesis
+
+namespace OAI.NumberTheory.ExtendedRiemannHypothesis
+
+&gt; open NumberField IsDedekindDomain
+&gt; open scoped Classical
+
+open NumberField IsDedekindDomain
+open scoped Classical
+
+&gt; /-- Nonzero prime ideal of a number field. -/
+&gt; abbrev FinitePrime (K : Type) [Field K] [NumberField K] :=
+&gt;   HeightOneSpectrum (𝓞 K)
+
+/-- 数域的非零素理想。 -/
+abbrev FinitePrime (K : Type) [Field K] [NumberField K] :=
+  HeightOneSpectrum (𝓞 K)
+
+&gt; variable {K : Type} [Field K] [NumberField K]
+
+variable {K : Type} [Field K] [NumberField K]
+
+&gt; /-- A meromorphic continuation of the Euler product with denominators `D` and
+&gt; the factors in `S` omitted. -/
+&gt; structure IsLFunction (D : FinitePrime K → ℂ → ℂ) (S : Finset (FinitePrime K))
+&gt;     (L : ℂ → ℂ) : Prop where
+&gt;   nf : MeromorphicNFOn L Set.univ
+&gt;   euler (s : ℂ) (hs : 1 &lt; s.re) :
+&gt;     HasProd (fun v =&gt; if v ∈ S then 1 else (D v s)⁻¹) (L s)
+&gt;   ne (s : ℂ) (hs : 1 &lt; s.re) : L s ≠ 0
+
+/-- Euler product 的亚纯延拓，其中分母为 `D`，且省略了 `S` 中的因子。 -/
+structure IsLFunction (D : FinitePrime K → ℂ → ℂ) (S : Finset (FinitePrime K))
+    (L : ℂ → ℂ) : Prop where
+  nf : MeromorphicNFOn L Set.univ
+  euler (s : ℂ) (hs : 1 &lt; s.re) :
+    HasProd (fun v =&gt; if v ∈ S then 1 else (D v s)⁻¹) (L s)
+  ne (s : ℂ) (hs : 1 &lt; s.re) : L s ≠ 0
+
+&gt; /-- No zero or pole in the open strip off the critical line. -/
+&gt; def RegularOffCriticalLine (L : ℂ → ℂ) : Prop :=
+&gt;   ∀ s : ℂ, 0 &lt; s.re → s.re &lt; 1 → s.re ≠ 1 / 2 → AnalyticAt ℂ L s ∧ L s ≠ 0
+
+/-- 在临界线之外的开条带内没有零点或极点。 -/
+def RegularOffCriticalLine (L : ℂ → ℂ) : Prop :=
+  ∀ s : ℂ, 0 &lt; s.re → s.re &lt; 1 → s.re ≠ 1 / 2 → AnalyticAt ℂ L s ∧ L s ≠ 0
+
+&gt; /-! ## Hecke -/
+
+/-! ## Hecke -/
+
+&gt; /-- The idèle group, units in the adèle ring. -/
+&gt; abbrev Ideles (K : Type) [Field K] [NumberField K] := (AdeleRing (𝓞 K) K)ˣ
+
+/-- idèle 群，即 adèle 环的单位群。 -/
+abbrev Ideles (K : Type) [Field K] [NumberField K] := (AdeleRing (𝓞 K) K)ˣ
+
+&gt; /-- A continuous finite-order character of the idèles, trivial on principal idèles. -/
+&gt; structure HeckeCharacter (K : Type) [Field K] [NumberField K] where
+&gt;   character : Ideles K →ₜ* ℂ
+&gt;   principal (x : Kˣ) : character (Units.map
+&gt;     (algebraMap K (AdeleRing (𝓞 K) K)).toMonoidHom x) = 1
+&gt;   finite_order : ∃ n : ℕ, 0 &lt; n ∧ ∀ x, character x ^ n = 1
+
+/-- 一个连续的有限阶 idèles 特征标，在主 idèles 上平凡。 -/
+structure HeckeCharacter (K : Type) [Field K] [NumberField K] where
+  character : Ideles K →ₜ* ℂ
+  principal (x : Kˣ) : character (Units.map
+    (algebraMap K (AdeleRing (𝓞 K) K)).toMonoidHom x) = 1
+  finite_order : ∃ n : ℕ, 0 &lt; n ∧ ∀ x, character x ^ n = 1
+
+&gt; /-- Include the multiplicative group of the local field into the idèles. -/
+&gt; def ideleSingle (v : FinitePrime K) : (v.adicCompletion K)ˣ →* Ideles K :=
+&gt;   Units.map {
+&gt;     toFun := fun x =&gt;
+&gt;       (1, RestrictedProduct.mulSingle (HeightOneSpectrum.adicCompletionIntegers K) v x)
+&gt;     map_one&#39; := Prod.ext rfl (RestrictedProduct.mulSingle_one _ v)
+&gt;     map_mul&#39; := fun _ _ =&gt; Prod.ext (one_mul _).symm (RestrictedProduct.mulSingle_mul _ v _ _) }
+
+/-- 将局部域的乘法群嵌入到 idèles 中。 -/
+def ideleSingle (v : FinitePrime K) : (v.adicCompletion K)ˣ →* Ideles K :=
+  Units.map {
+    toFun := fun x =&gt;
+      (1, RestrictedProduct.mulSingle (HeightOneSpectrum.adicCompletionIntegers K) v x)
+    map_one&#39; := Prod.ext rfl (RestrictedProduct.mulSingle_one _ v)
+    map_mul&#39; := fun _ _ =&gt; Prod.ext (one_mul _).symm (RestrictedProduct.mulSingle_mul _ v _ _) }
+
+&gt; /-- Trivial on the local units. -/
+&gt; def IsUnramifiedAt (χ : HeckeCharacter K) (v : FinitePrime K) : Prop :=
+&gt;   ∀ x : (v.adicCompletion K)ˣ, Valued.v x.val = 1 → χ.character (ideleSingle v x) = 1
+
+/-- 在局部单位上平凡。 -/
+def IsUnramifiedAt (χ : HeckeCharacter K) (v : FinitePrime K) : Prop :=
+  ∀ x : (v.adicCompletion K)ˣ, Valued.v x.val = 1 → χ.character (ideleSingle v x) = 1
+
+&gt; /-- The Euler denominator at each prime, for every choice of uniformizer. -/
+&gt; structure HasHeckeEulerFactors (χ : HeckeCharacter K) (D : FinitePrime K → ℂ → ℂ) : Prop where
+&gt;   exists_uniformizer (v : FinitePrime K) :
+&gt;     ∃ x : (v.adicCompletion K)ˣ, Valued.v x.val = WithZero.exp (-1 : ℤ)
+&gt;   formula (v : FinitePrime K) (x : (v.adicCompletion K)ˣ)
+&gt;     (h : Valued.v x.val = WithZero.exp (-1 : ℤ)) (s : ℂ) :
+&gt;     D v s = if IsUnramifiedAt χ v then
+&gt;       1 - χ.character (ideleSingle v x) * (v.asIdeal.absNorm : ℂ) ^ (-s) else 1
+
+/-- 每个素数处的 Euler 分母，适用于每种 uniformizer 的选择。 -/
+structure HasHeckeEulerFactors (χ : HeckeCharacter K) (D : FinitePrime K → ℂ → ℂ) : Prop where
+  exists_uniformizer (v : FinitePrime K) :
+    ∃ x : (v.adicCompletion K)ˣ, Valued.v x.val = WithZero.exp (-1 : ℤ)
+  formula (v : FinitePrime K) (x : (v.adicCompletion K)ˣ)
+    (h : Valued.v x.val = WithZero.exp (-1 : ℤ)) (s : ℂ) :
+    D v s = if IsUnramifiedAt χ v then
+      1 - χ.character (ideleSingle v x) * (v.asIdeal.absNorm : ℂ) ^ (-s) else 1
+
+&gt; /-- After omitting any finite set of Euler factors, a finite-order Hecke L-function
+&gt; is holomorphic in the open critical strip and its zeros there lie on the critical line. -/
+&gt; theorem exists_heckeLFunction :
+&gt;   ∀ (K : Type) [Field K] [NumberField K] (χ : HeckeCharacter K),
+&gt;     ∃ D, HasHeckeEulerFactors χ D ∧ ∀ S, ∃ L, IsLFunction D S L ∧
+&gt;       (∀ s : ℂ, 0 &lt; s.re → s.re &lt; 1 → AnalyticAt ℂ L s) ∧ RegularOffCriticalLine L := by
+&gt;   sorry
+
+/-- 在省略任意有限集合的 Euler factors 之后，有限阶的 Hecke L-function 在开临界条带内是全纯的，且其在该区域内的零点都位于临界线上。 -/
+theorem exists_heckeLFunction :
+  ∀ (K : Type) [Field K] [NumberField K] (χ : HeckeCharacter K),
+    ∃ D, HasHeckeEulerFactors χ D ∧ ∀ S, ∃ L, IsLFunction D S L ∧
+      (∀ s : ℂ, 0 &lt; s.re → s.re &lt; 1 → AnalyticAt ℂ L s) ∧ RegularOffCriticalLine L := by
+  sorry
+
+&gt; /-! ## Artin -/
+
+/-! ## Artin -/
+
+&gt; section
+
+章节
+
+&gt; variable {F : Type} [Field F] [NumberField F] [Algebra K F]
+&gt; variable {V : Type} [AddCommGroup V] [Module ℂ V]
+
+variable {F : Type} [Field F] [NumberField F] [Algebra K F]
+variable {V : Type} [AddCommGroup V] [Module ℂ V]
+
+&gt; /-- Invariants of the inertia subgroup. -/
+&gt; def inertiaInvariants (ρ : Representation ℂ Gal(F/K) V)
+&gt;     (w : FinitePrime F) : Submodule ℂ V :=
+&gt;   Representation.invariants (ρ.comp (w.asIdeal.inertia Gal(F/K)).subtype)
+
+/-- 惯性子群的不变量。 -/
+def inertiaInvariants (ρ : Representation ℂ Gal(F/K) V)
+    (w : FinitePrime F) : Submodule ℂ V :=
+  Representation.invariants (ρ.comp (w.asIdeal.inertia Gal(F/K)).subtype)
+
+&gt; variable [IsGalois K F]
+
+variable [IsGalois K F]
+
+&gt; /-- Euler denominators on inertia invariants, for every choice of prime and
+&gt; arithmetic Frobenius. -/
+&gt; structure HasArtinEulerFactors (ρ : Representation ℂ Gal(F/K) V) (D : FinitePrime K → ℂ → ℂ) :
+&gt;     Prop where
+&gt;   exists_prime (v : FinitePrime K) : ∃ w : FinitePrime F, w.asIdeal.LiesOver v.asIdeal
+&gt;   exists_frobenius (w : FinitePrime F) : ∃ g : Gal(F/K), IsArithFrobAt (𝓞 K) g w.asIdeal
+&gt;   formula (v : FinitePrime K) (w : FinitePrime F) (hw : w.asIdeal.LiesOver v.asIdeal)
+&gt;     (g : Gal(F/K)) (hg : IsArithFrobAt (𝓞 K) g w.asIdeal) :
+&gt;     ∃ h : ∀ x ∈ inertiaInvariants ρ w, ρ g x ∈ inertiaInvariants ρ w, ∀ s : ℂ,
+&gt;       D v s = LinearMap.det
+&gt;         (1 - ((v.asIdeal.absNorm : ℂ) ^ (-s)) • (ρ g).restrict h)
+
+/-- 惯性不变量上的 Euler 分母，适用于每一种素数和算术 Frobenius 的选择。 -/
+structure HasArtinEulerFactors (ρ : Representation ℂ Gal(F/K) V) (D : FinitePrime K → ℂ → ℂ) :
+    Prop where
+  exists_prime (v : FinitePrime K) : ∃ w : FinitePrime F, w.asIdeal.LiesOver v.asIdeal
+  exists_frobenius (w : FinitePrime F) : ∃ g : Gal(F/K), IsArithFrobAt (𝓞 K) g w.asIdeal
+  formula (v : FinitePrime K) (w : FinitePrime F) (hw : w.asIdeal.LiesOver v.asIdeal)
+    (g : Gal(F/K)) (hg : IsArithFrobAt (𝓞 K) g w.asIdeal) :
+    ∃ h : ∀ x ∈ inertiaInvariants ρ w, ρ g x ∈ inertiaInvariants ρ w, ∀ s : ℂ,
+      D v s = LinearMap.det
+        (1 - ((v.asIdeal.absNorm : ℂ) ^ (-s)) • (ρ g).restrict h)
+
+&gt; end
+
+结束
+
+&gt; /-- After omitting any finite set of Euler factors, the zeros and poles of an Artin
+&gt; L-function in the open critical strip lie on the critical line. -/
+&gt; theorem exists_artinLFunction :
+&gt;   ∀ (K F : Type) [Field K] [Field F] [NumberField K] [NumberField F]
+&gt;     [Algebra K F] [IsGalois K F]
+&gt;     (V : Type) [AddCommGroup V] [Module ℂ V] [FiniteDimensional ℂ V]
+&gt;     (ρ : Representation ℂ Gal(F/K) V),
+&gt;     ∃ D, HasArtinEulerFactors ρ D ∧ ∀ S, ∃ L, IsLFunction D S L ∧
+&gt;       RegularOffCriticalLine L := by
+&gt;   sorry
+
+/-- 在去掉任意有限个 Euler 因子之后，Artin L 函数在开临界条带中的零点与极点均位于临界线上。 -/
+theorem exists_artinLFunction :
+  ∀ (K F : Type) [Field K] [Field F] [NumberField K] [NumberField F]
+    [Algebra K F] [IsGalois K F]
+    (V : Type) [AddCommGroup V] [Module ℂ V] [FiniteDimensional ℂ V]
+    (ρ : Representation ℂ Gal(F/K) V),
+    ∃ D, HasArtinEulerFactors ρ D ∧ ∀ S, ∃ L, IsLFunction D S L ∧
+      RegularOffCriticalLine L := by
+  sorry
+
+&gt; end OAI.NumberTheory.ExtendedRiemannHypothesis
+&gt; ```
+
+end OAI.NumberTheory.ExtendedRiemannHypothesis
+
+&gt; | Check | Result | Details |
+&gt; | --- | --- | --- |
+&gt; | con-leche `--olean --compare`: challenge read through the pristine Mathlib only | pass | 762,057 challenge declarations, 2 theorems justified by the solution (820,519 solution declarations). [HeckeArtin.olean-compare.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.olean-compare.log) |
+&gt; | Exports (lean4export v4.34.0) of the challenge and the solution | available | [HeckeArtin.challenge.ndjson.zst](https://math.mit.edu/~drew/exports/erh/HeckeArtin.challenge.ndjson.zst) (249 MB uncompressed, sha256 of the uncompressed file 52924ab6c066176a213945f69f3f2f090e736ac4e3004b888b004ea34a29242a); [HeckeArtin.solution.ndjson.zst](https://math.mit.edu/~drew/exports/erh/HeckeArtin.solution.ndjson.zst) (1,367 MB uncompressed, sha256 of the uncompressed file 65330f4a561f611b2ae694fea647bb7bf1b84dab7fa06468d1b3395bf4acb100). Targets: [HeckeArtin.targets.txt](https://math.mit.edu/~drew/erh/logs/HeckeArtin.targets.txt) |
+&gt; | con-leche `--compare` on the two exports | pass | exit 0, 9 s. [HeckeArtin.con-leche-compare.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.con-leche-compare.log) |
+&gt; | con-ron `--compare` on the two exports | pass | exit 0, 12 s. [HeckeArtin.con-ron-compare.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.con-ron-compare.log) |
+&gt; | con-leche (bundled with Lean v4.36.0) on the solution export | pass | exit 0, 34 s. [HeckeArtin.con-leche.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.con-leche.log) |
+&gt; | con-ron (bundled) on the solution export | pass | exit 0, 1 min 49 s. [HeckeArtin.con-ron.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.con-ron.log) |
+&gt; | nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets `&#34;enable_nanoda&#34;: false`; we run it regardless | pass | exit 0, 24 s. [HeckeArtin.nanoda.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.nanoda.log) |
+&gt; | Lean default kernel (v4.36.0 `leanchecker --from-export`) | pass | exit 0, 4 min 23 s. [HeckeArtin.lean-default.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.lean-default.log) |
+&gt; | Lean paranoid kernel (`leanchecker-paranoid`) | pass | exit 0, 5 min 8 s. [HeckeArtin.lean-paranoid.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.lean-paranoid.log) |
+&gt; | lean4lean bundled with v4.36.0 on the export | cannot run | this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. [HeckeArtin.lean4lean.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.lean4lean.log) |
+&gt; | `lake comparator` (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel | pass | “Your solution is okay!” exit 0, 12 min 39 s. [HeckeArtin.judge.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.judge.log) [HeckeArtin.comparator.json](https://math.mit.edu/~drew/erh/logs/HeckeArtin.comparator.json) |
+
+| 检查 | 结果 | 详情 |
+| --- | --- | --- |
+| con-leche `--olean --compare`：仅通过原始 Mathlib 读取 challenge | 通过 | 762,057 个 challenge 声明，由 solution 证明的 2 个定理（820,519 个 solution 声明）。[HeckeArtin.olean-compare.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.olean-compare.log) |
+| challenge 和 solution 的导出文件（lean4export v4.34.0） | 已提供 | [HeckeArtin.challenge.ndjson.zst](https://math.mit.edu/~drew/exports/erh/HeckeArtin.challenge.ndjson.zst)（249 MB 未压缩，解压后文件的 sha256 为 52924ab6c066176a213945f69f3f2f090e736ac4e3004b888b004ea34a29242a）；[HeckeArtin.solution.ndjson.zst](https://math.mit.edu/~drew/exports/erh/HeckeArtin.solution.ndjson.zst)（1,367 MB 未压缩，解压后文件的 sha256 为 65330f4a561f611b2ae694fea647bb7bf1b84dab7fa06468d1b3395bf4acb100）。目标：[HeckeArtin.targets.txt](https://math.mit.edu/~drew/erh/logs/HeckeArtin.targets.txt) |
+| 两个导出文件上的 con-leche `--compare` | 通过 | exit 0，9 s。[HeckeArtin.con-leche-compare.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.con-leche-compare.log) |
+| 两个导出文件上的 con-ron `--compare` | 通过 | exit 0，12 s。[HeckeArtin.con-ron-compare.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.con-ron-compare.log) |
+| solution 导出文件上的 con-leche（随 Lean v4.36.0 一同提供） | 通过 | exit 0，34 s。[HeckeArtin.con-leche.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.con-leche.log) |
+| solution 导出文件上的 con-ron（随附版本） | 通过 | exit 0，1 min 49 s。[HeckeArtin.con-ron.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.con-ron.log) |
+| solution 导出文件上的 nanoda（随附版本）。OpenAI 针对此 challenge 的配置设置为 `&#34;enable_nanoda&#34;: false`；我们仍运行该检查 | 通过 | exit 0，24 s。[HeckeArtin.nanoda.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.nanoda.log) |
+| Lean 默认 kernel（v4.36.0 `leanchecker --from-export`） | 通过 | exit 0，4 min 23 s。[HeckeArtin.lean-default.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.lean-default.log) |
+| Lean paranoid kernel（`leanchecker-paranoid`） | 通过 | exit 0，5 min 8 s。[HeckeArtin.lean-paranoid.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.lean-paranoid.log) |
+| 导出文件上的 lean4lean（随 Lean v4.36.0 一同提供） | 无法运行 | 该 lean4lean 无法读取 Lean v4.34 的导出文件（“unknown constant”）；上文的按模块 lean4lean 重放即为 lean4lean 检查。[HeckeArtin.lean4lean.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.lean4lean.log) |
+| 导出文件上的 `lake comparator`（Lean v4.36.0），外部 kernel 使用 Lean paranoid、nanoda、con-leche 和 con-ron，最后使用 Lean 默认 kernel | 通过 | “Your solution is okay!” exit 0，12 min 39 s。[HeckeArtin.judge.log](https://math.mit.edu/~drew/erh/logs/HeckeArtin.judge.log) [HeckeArtin.comparator.json](https://math.mit.edu/~drew/erh/logs/HeckeArtin.comparator.json) |
+</code></pre>]]></content:encoded></item></channel></rss>
