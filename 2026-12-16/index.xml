@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>2026-12-16 on DualHN</title><link>https://BradleyZhang.github.io/DualHN/2026-12-16/</link><description>Recent content in 2026-12-16 on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Wed, 16 Dec 2026 19:19:55 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/2026-12-16/index.xml" rel="self" type="application/rss+xml"/><item><title>开放飞行员 1.0</title><link>https://BradleyZhang.github.io/DualHN/2026-12-16/03-openpilot-1-0/</link><pubDate>Wed, 16 Dec 2026 19:19:55 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-16/03-openpilot-1-0/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="drives-like-you-do"&gt;Drives like you do.&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;像你一样驾驶。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;openpilot 1.0 learned to drive by watching people drive. In training, we ask one question: “Given this video, how would a human steer and accelerate?” Nobody wrote a rule for stopping at a red light, staying between lane lines, or slowing for a curve. openpilot picked those up on its own from 10 million minutes of human driving.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://blog.comma.ai/openpilot1.0/">Introducing openpilot 1.0</a></p><blockquote>
+<h2 id="drives-like-you-do">Drives like you do.</h2>
+</blockquote>
+<p>像你一样驾驶。</p>
+<blockquote>
+<p>openpilot 1.0 learned to drive by watching people drive. In training, we ask one question: “Given this video, how would a human steer and accelerate?” Nobody wrote a rule for stopping at a red light, staying between lane lines, or slowing for a curve. openpilot picked those up on its own from 10 million minutes of human driving.</p>
+</blockquote>
+<p>openpilot 1.0 通过观察人们驾驶学会了驾驶。在训练中，我们只问一个问题：“Given this video, how would a human steer and accelerate？”没有人为红灯停车、保持在车道线之间或过弯减速编写规则。openpilot 从 1000 万分钟的人类驾驶数据中自行掌握了这些。</p>
+<blockquote>
+<h2 id="hands-off-eyes-on">Hands off. Eyes on.</h2>
+</blockquote>
+<p>双手离开，双眼注视。</p>
+<blockquote>
+<p>With an attentive driver, openpilot can drive for hours without a disengagement. Its vision-based driver monitoring system helps the driver stay attentive, and new in openpilot 1.0, sleep detection is always on, even when openpilot isn’t engaged. Think forward collision warning, but for falling asleep.</p>
+</blockquote>
+<p>配合专注的驾驶员，openpilot 可连续行驶数小时而无需接管。其基于视觉的驾驶员监控系统可帮助驾驶员保持专注，而 openpilot 1.0 新增的睡眠检测功能始终保持开启，即便在 openpilot 未接管驾驶时也是如此。可将其理解为前向碰撞预警，但针对的是驾驶员入睡场景。</p>
+<blockquote>
+<h2 id="plugs-into-the-car-you-already-own">Plugs into the car you already own.</h2>
+</blockquote>
+<h2 id="连接到你已拥有的车辆">连接到你已拥有的车辆</h2>
+<blockquote>
+<p>The “car” half of self-driving cars was never the problem. That’s why openpilot supports 335 cars from 26 brands, including Toyota, Hyundai, Ford, and Rivian. Just as CarPlay upgrades your maps and music, openpilot upgrades your car’s cruise control. And with comma four, it plugs into your car in 5 minutes. <a href="https://comma.ai/vehicles">See if your car is supported.</a></p>
+</blockquote>
+<p>“car” 半 of self-driving cars was never the problem. =&gt; 自动驾驶汽车的 “car” 部分从来不是问题。</p>
+<p>That’s why openpilot supports 335 cars from 26 brands, including Toyota, Hyundai, Ford, and Rivian. =&gt; 因此 openpilot 支持 335 部车辆， 来自 26 个品牌，包括 Toyota 、 Hyundai 、 Ford 和 Rivian。</p>
+<p>Just as CarPlay upgrades your maps and music, openpilot upgrades your car’s cruise control. =&gt; 正如 CarPlay 升级你的地图和音乐， openpilot 升级你的车辆巡航控制。</p>
+<p>And with comma four, it plugs into your car in 5 minutes. =&gt; 而且 comma four 在 5 分钟内即可插入你的车辆。</p>
+<p><a href="https://comma.ai/vehicles">See if your car is supported.</a> =&gt; <a href="https://comma.ai/vehicles">看看你的车是否受支持。</a></p>
+<blockquote>
+<h2 id="advancing-the-open-frontier-of-autonomy">Advancing the open frontier of autonomy.</h2>
+</blockquote>
+<h2 id="开拓自主性的前沿">开拓自主性的前沿。</h2>
+<blockquote>
+<p>We’ve been building in the open since day one. Our research, datasets, and code are all public, and openpilot is free for anyone to use, fork, and ship. It was the first end-to-end driving policy shipped to users in the real world: steering in 2021, acceleration in beta in 2022, and now both in 1.0. <strong>On NVIDIA’s own driving benchmark, openpilot achieves <a href="https://blog.comma.ai/1.0release-model-card/#alpasim-closed-loop">state-of-the-art performance</a></strong> compared to leading open-source driving models like NVIDIA Alpamayo and Qwen-Drive.</p>
+</blockquote>
+<p>我们从第一天起一直在公开开发。我们的研究、数据集和代码全部公开，而 openpilot 对任何人都免费使用、分叉和发布。这项是首个真正推向用户现实世界的端到端驾驶策略：2021 年实现转向，2022 年 beta 阶段实现加速，现在在 1.0 版本中也有。<strong>在 NVIDIA 的自己的驾驶基准测试中，openpilot 取得了最先进性能（https://blog.comma.ai/1.0release-model-card/#alpasim-closed-loop），相比于领先的开源驾驶模型如 NVIDIA Alpamayo 和 Qwen-Drive。</strong></p>
+]]></content:encoded></item><item><title>GPT-6.3 Astra 在视频创作和3D建模方面能力强悍</title><link>https://BradleyZhang.github.io/DualHN/2026-12-16/02-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling/</link><pubDate>Wed, 16 Dec 2026 18:09:57 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-16/02-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s &lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/"&gt;new GPT-6.3 Astra&lt;/a&gt; is its talent for 2D and 3D animation and modeling.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;它仅在大约 48 小时前正式发布，但很快就很明显的是 OpenAI的 最令人印象深刻的能力 在 2D 和 3D 动画和建模方面的才能。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></p><blockquote>
+<p>It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s <a href="https://openai.com/index/introducing-gpt-6-3-astra/">new GPT-6.3 Astra</a> is its talent for 2D and 3D animation and modeling.</p>
+</blockquote>
+<p>它仅在大约 48 小时前正式发布，但很快就很明显的是 OpenAI的 最令人印象深刻的能力 在 2D 和 3D 动画和建模方面的才能。</p>
+<blockquote>
+<p>I’ll share some of my own experiments and dig into how it achieved these results.</p>
+</blockquote>
+<p>我将分享一些我自己的实验，并深入探讨它是如何取得这些成果的。</p>
+<blockquote>
+<h4 id="2d-animated-ai-mega-slop">2D animated AI mega-slop</h4>
+</blockquote>
+<h4 id="2d-动画-ai-海量垃圾内容">2D 动画 AI 海量垃圾内容</h4>
+<blockquote>
+<p>Matthew Berman <a href="https://twitter.com/matthewberman/status/2131483662709592168">shared his result</a> for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself.</p>
+</blockquote>
+<p>Matthew Berman <a href="https://twitter.com/matthewberman/status/2131483662709592168">共享了他的结果</a> 针对提示词 “Make the most AI-slop video you possibly can”。我无法抗拒亲自尝试那个完全相同的提示词。</p>
+<blockquote>
+<p>I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination:</p>
+</blockquote>
+<p>我在 ChatGPT iOS 应用中运行了它，使用的是一个全新的“Work”会话，模型为 GPT-6.3 Astra Ultra。结果如下，简直是个怪胎：</p>
+<p><video controls="controls" width="720" height="1280"><source src="https://static.simonwillison.net/static/2026/slop-video.mp4" type="video/mp4"></video></p>
+<blockquote>
+<p>Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:</p>
+</blockquote>
+<p>Astra 显然对 slop 审美有精湛的理解。 从 reasoning trace:</p>
+<blockquote>
+<blockquote>
+<p>The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>小猫生日当天完全没有任何点赞，甚至哭得足够让迪拜泛滥。<br>
+我已经有了开场镜头，现在我要骑自行车把一只鹈鹕带进救援。</p>
+</blockquote>
+<blockquote>
+<p>OpenAI retired their video generation model, Sora, <a href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation">earlier this year</a>. So how did Astra create this animated video?</p>
+</blockquote>
+<p>OpenAI 退休了他们的视频生成模型 Sora，<a href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation">earlier this year</a>。Astra 是如何创建这个动态视频的？</p>
+<blockquote>
+<p>Unsurprisingly, the answer is code, combined with their static image generation model.</p>
+</blockquote>
+<p>不出所料，答案是代码，结合他们的静态图像生成模型。</p>
+<blockquote>
+<p>Astra started out by using the <code>image_gen</code> tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s <a href="https://openai.com/index/introducing-images-2-6/">ChatGPT Images 2.6</a>, which was released on November 4th.</p>
+</blockquote>
+<p>Astra 最初使用 <code>image_gen</code> 工具创建了几张参考图像。 令人沮丧的是，该工具没有暴露底层图像模型的精确版本，但我预计它是 <a href="https://openai.com/index/introducing-images-2-6/">ChatGPT Images 2.6</a>，该版本于 11 月 4 日发布。</p>
+<blockquote>
+<p>Here’s one of those reference images:</p>
+</blockquote>
+<p>(无内容)</p>
+<blockquote>
+<p>I extracted the prompts it sent to the image generator into <a href="https://github.com/simonw/zero-likes/blob/main/Zero-Likes-prompts.md">this markdown file</a>. Some highlights:</p>
+</blockquote>
+<p>我把它发送给图像生成器的提示词提取到了 <a href="https://github.com/simonw/zero-likes/blob/main/Zero-Likes-prompts.md">这个 Markdown 文件</a> 中。一些亮点：</p>
+<blockquote>
+<blockquote>
+<p>Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [&hellip;]</p>
+<p>Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder’s spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, Unreal Engine maximalism, award winning viral social media slop. [&hellip;]</p>
+<p>Rescuer 是一只白鹈鹕，拥有细长的橙色喉袋和喙，站在专业健美运动员的惊人卷曲体格上，羽毛洁白。它穿着亮红色的背心和金链。滑稽的肌肉，极具英雄气概。</p>
+</blockquote>
+<blockquote>
+<p>Why a pelican on a bicycle? For a moment I thought it might have learned about <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle/">my benchmark</a> from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue <a href="https://simonwillison.net/2025/May/21/chatgpt-new-memory/">to dislike this feature</a>.</p>
+</blockquote>
+<p>为什么是鹈鹕骑自行车？ momentarily 我以为它可能从模型权重中学习到了 <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle/">my benchmark</a>，但原来 ChatGPT 的记忆功能在未征询我同意的情况下，默默地将关于鹈鹕骑自行车（以及 alarmingly long list of other pieces of personal context）的笔记隐蔽地注入了对话，而我并未要求它这样做。 I continue <a href="https://simonwillison.net/2025/May/21/chatgpt-new-memory/">to dislike this feature</a>.</p>
+<blockquote>
+<p>When I asked why it had picked a pelican, it said:</p>
+</blockquote>
+<p>当我问它为什么选择鹈鹕时，它回答道：</p>
+<blockquote>
+<blockquote>
+<p>It was a deliberate Easter egg for you. I know from previous conversations that <strong>a pelican riding a bicycle</strong> is your signature AI image-generation benchmark.</p>
+<p>Making him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark.</p>
+</blockquote>
+</blockquote>
+<p>这正是为您设计的彩蛋。</p>
+<p>我从之前的对话中知道， <strong>一只骑自行车的鹈鹕</strong> 是 AI 图像生成基准。</p>
+<blockquote>
+<p>让他成为一个肌肉发达的47 岁单身父亲，在洪水覆盖的 迪拜 骑行， 似乎是该基准的自然演进。</p>
+</blockquote>
+<blockquote>
+<p>Astra has a dry sense of humor which I am rather enjoying.</p>
+</blockquote>
+<p>Astra 的幽默感很“干”，而我挺享受这样的风格。</p>
+<blockquote>
+<h4 id="but-lets-talk-about-the-code">But let’s talk about the code</h4>
+</blockquote>
+<h4 id="但让我们来谈谈代码">但让我们来谈谈代码</h4>
+<blockquote>
+<p>In Astra’s <a href="https://gist.github.com/simonw/52dba1b614081fcad5763a1a738cd7c6">own words</a>:</p>
+</blockquote>
+<p>在 Astra 的 <a href="https://gist.github.com/simonw/52dba1b614081fcad5763a1a738cd7c6">own words</a>：</p>
+<blockquote>
+<blockquote>
+<p>I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video.</p>
+</blockquote>
+</blockquote>
+<p>我生成了六张图片，然后在 C++ 中编写了一个自定义动画引擎，专门针对这段 30 秒视频。</p>
+<blockquote>
+<p>Astra is the first model I’ve used which seems keen to use C++!</p>
+</blockquote>
+<p>Astra 是我第一次使用的模型，它似乎很渴望使用 C++！</p>
+<blockquote>
+<p>I had it provide me a zip file with all of the build scripts, which I’ve <a href="https://github.com/simonw/zero-likes">pushed to this GitHub repository</a>. It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript.</p>
+</blockquote>
+<p>我让它提供了一个包含所有构建脚本的 zip 文件，我已将其推送到这个 <a href="https://github.com/simonw/zero-likes">GitHub 仓库</a>。它使用了 1,635 行 C++、660 行 Python 和 158 行 JavaScript。</p>
+<blockquote>
+<p>There are some neat tricks in there.</p>
+</blockquote>
+<p>这里有一些巧妙的技巧。</p>
+<blockquote>
+<p>The video is crafted from six generated images (<a href="https://github.com/simonw/zero-likes/blob/main/render/0.png">0</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/1.png">1</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/2.png">2</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/3.png">3</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/4.png">4</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/5.png">5</a>), each of which is a triptych (the model’s own term) of three panels, as seen above.</p>
+</blockquote>
+<p>该视频由六张生成的图片（<a href="https://github.com/simonw/zero-likes/blob/main/render/0.png">0</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/1.png">1</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/2.png">2</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/3.png">3</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/4.png">4</a>, <a href="https://github.com/simonw/zero-likes/blob/main/render/5.png">5</a>）构建，每一张图片都是一幅三联画（模型的自称术语），由三段面板组成，如上所示。</p>
+<blockquote>
+<p>The C++ code then animates them. <a href="https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/tears.h">tears.h</a> is a fluid simulation engine for the tears (there are a lot of tears in this video). <a href="https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/money.h">money.h</a> generates rotating coins and fluttering bank notes entirely in code. <a href="https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/cycling.h">cycling.h</a> extracts and then deforms the leg parts of a pelican image to make it appear like it’s cycling.</p>
+</blockquote>
+<p>随后，C++ 代码会动画处理它们。 <a href="https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/tears.h">tears.h</a> 是用于流体模拟的 &rsquo;tears&rsquo; 引擎（本视频中有很多流泪）。 <a href="https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/money.h">money.h</a> 在代码中完全生成旋转的硬币和起伏的纸币。 <a href="https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/cycling.h">cycling.h</a> 从鹈鹕图像的腿部部分提取并变形，使其看起来仿佛在骑行。</p>
+<blockquote>
+<p>When I asked how it worked, Astra built me this explainer video showing how each of the animated scenes is constructed:</p>
+</blockquote>
+<p>当我问它如何工作时，Astra 为我构建了这个解释视频，展示每个动画场景是如何构建的：</p>
+<p><video controls="controls" width="1440" height="864"><source src="https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4" type="video/mp4"></video></p>
+<blockquote>
+<p>The audio narration was created using <a href="https://github.com/festvox/flite">CMU’s Flite</a> speech synthesis engine, driven <a href="https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/speech.py">by Python ctypes in speech.py</a>.</p>
+</blockquote>
+<p>音频旁白是使用 <a href="https://github.com/festvox/flite">CMU’s Flite</a> 语音合成引擎，驱动 <a href="https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/speech.py">Python ctypes 在 speech.py</a>。</p>
+<blockquote>
+<p>The musical score is composed using Python, with <a href="https://github.com/fluidsynth/fluidsynth">FluidSynth</a> (again via <code>ctypes</code>) and the <a href="https://timbrechbill.com/saxguru/Timidity.php">TimGM6mb.sf2</a> sound font providing the instruments.</p>
+</blockquote>
+<p>该乐谱使用 Python 编写， [FluidSynth] (再次通过 <code>ctypes</code>) 和 [TimGM6mb.sf2] 音色库提供乐器。</p>
+<blockquote>
+<p>The captions are rendered <a href="https://github.com/simonw/zero-likes/blob/main/type.js">by this type.js Node script</a>, using <code>OpenSans-ExtraBold.ttf</code> and <code>NotoColorEmoji.ttf</code>. Here’s the list of captions:</p>
+</blockquote>
+<p>这些字幕由 <a href="https://github.com/simonw/zero-likes/blob/main/type.js">这个 type.js Node script</a> 渲染，使用 <code>OpenSans-ExtraBold.ttf</code> 和 <code>NotoColorEmoji.ttf</code>。以下是字幕列表：</p>
+<pre tabindex="0"><code>const captions=[
+ [0,0,925,&#39;THIS KITTEN&#39;,&#39;🥺&#39;],[0,2,1010,&#39;GOT 0 LIKES&#39;,&#39;💔&#39;,&#39;red&#39;],[0,5,1005,&#39;ON HIS BIRTHDAY&#39;,&#39;😭&#39;],
+ [1,0,915,&#39;HE CRIED&#39;,&#39;😭&#39;,&#39;blue&#39;],[1,2,919,&#39;SO HARD...&#39;,&#39;😭&#39;],
+ [2,0,928,&#39;HIS TEARS&#39;,&#39;💦&#39;,&#39;blue&#39;],[2,2,929,&#39;FLOODED&#39;,null],[2,3,932,&#39;DUBAI&#39;,&#39;😱&#39;,&#39;red&#39;],
+ [3,0,982,&#39;THE RICH&#39;,&#39;💸&#39;,&#39;green&#39;],[3,2,982,&#39;ESCAPED&#39;,null],[3,3,982,&#39;ON PRIVATE&#39;,null],[3,5,982,&#39;BANANAS&#39;,&#39;🍌&#39;],
+ [4,0,853,&#39;BUT THIS&#39;,null],[4,2,855,&#39;PELICAN&#39;,&#39;😳&#39;],[4,3,941,&#39;A SINGLE DAD&#39;,null],[4,6,932,&#39;OF 47&#39;,&#39;🤯&#39;],
+ [5,0,939,&#39;PEDALED&#39;,null],[5,1,956,&#39;6,000 MILES&#39;,&#39;🔥&#39;,&#39;green&#39;,[1,3]],[5,4,937,&#39;THROUGH THE TEARS&#39;,&#39;💦&#39;,&#39;blue&#39;],
+ [6,0,973,&#39;JUST TO&#39;,null],[6,2,974,&#39;GIVE HIM...&#39;,null],[7,0,99,&#39;ONE LIKE&#39;,&#39;❤️&#39;],
+ [8,0,922,&#39;20 YEARS LATER&#39;,null],[9,0,886,&#39;THAT KITTEN&#39;,null],[9,2,900,&#39;BECAME...&#39;,&#39;👑&#39;],
+ [10,0,1081,&#39;THE CEO&#39;,&#39;💰&#39;,&#39;green&#39;],[10,4,1081,&#39;OF WATER&#39;,&#39;💧&#39;,&#39;blue&#39;],
+ [11,0,913,&#39;EVERY TIME&#39;,null],[11,2,913,&#39;YOU SCROLL&#39;,&#39;📱&#39;],[12,0,945,&#39;HE FIRES&#39;,&#39;🔥&#39;,&#39;red&#39;],[12,2,949,&#39;A DOLPHIN&#39;,&#39;💔&#39;],
+ [13,0,840,&#39;TYPE “AMEN”&#39;,&#39;🙏&#39;,&#39;green&#39;],[13,2,880,&#39;TO SAVE GARY&#39;,&#39;😭&#39;]
+];
+</code></pre><blockquote>
+<p>There are a lot of component parts to all of this!</p>
+</blockquote>
+<p>这一切都有很多组成部分！</p>
+<blockquote>
+<p>I used “Ultra” mode for the video, and most of my experiments so far with GPT-6.3 Astra—both in ChatGPT Work and in Codex—have used Ultra mode. I’m on the $200/month OpenAI plan and I am finding that the 3x usage allowance for 6.3 compared to 6.2 means defaulting to Ultra is still staying well within my credit budget.</p>
+</blockquote>
+<p>我使用 ‘Ultra’ 模式进行视频录制，到目前为止大部分与 GPT-6.3 Astra——无论是在 ChatGPT Work 还是在 Codex 中——的实验都使用了 Ultra 模式。我订阅了 $200/month 的 OpenAI 计划，我发现 6.3 比 6.2 的 3x 用量允许意味着默认使用 Ultra 仍然完全在我的信用额度范围内。</p>
+<blockquote>
+<h4 id="game-projects-come-with-a-clear-aesthetic">Game projects come with a clear aesthetic</h4>
+</blockquote>
+<h4 id="游戏项目自带清晰的美学">游戏项目自带清晰的美学</h4>
+<blockquote>
+<p>I decided to let it loose on <a href="https://simonwillison.net/2026/Oct/20/battledrones/">my Battle Drones RTS project</a>, which was mainly assembled by Claude Opus 5.5. I fired up Codex and said:</p>
+</blockquote>
+<p>我决定把它释放到[我的 Battle Drones RTS 项目] (<a href="https://simonwillison.net/2026/Oct/20/battledrones/">https://simonwillison.net/2026/Oct/20/battledrones/</a>)，它主要由 Claude Opus 5.5 组装。我启动了 Codex 并说：</p>
+<blockquote>
+<blockquote>
+<p><code>In ~/dev/battledrones start your own worktree branch and be ambitious and wildly creative in improving this game - make it much more fun and give the graphics a significant upgrade too</code></p>
+</blockquote>
+</blockquote>
+<p>在 ~/dev/battledrones 开始你自己的 worktree 分支，大胆创新改进这款游戏，让它更加好玩，并显著提升图形效果</p>
+<blockquote>
+<p>I haven’t merged the branch into main yet, but you can see what it came up with <a href="https://github.com/simonw/battledrones/pull/51">on the PR</a> or <a href="https://d98c2ba2-battledrones.simonw.workers.dev/">via this Cloudflare Pages preview</a>.</p>
+</blockquote>
+<p>我还没有将该分支合并到 main，但你可以查看一下 <a href="https://github.com/simonw/battledrones/pull/51">在 PR 中</a> 或 <a href="https://d98c2ba2-battledrones.simonw.workers.dev/">通过此 Cloudflare Pages 预览</a>。</p>
+<blockquote>
+<p>It’s definitely got more of a sense of “fun” now—it added a weird Afterglow “arcade mode” where you control an individual Goliath, and applied a number of different graphical upgrades—my favorite is the new tire tracks left by the tanks.</p>
+</blockquote>
+<p>现在它确实更有“趣味”了——它加入了一个奇怪的 Afterglow “arcade mode”，让你控制单个 Goliath，并应用了多种不同的图形升级——我最喜欢的是坦克留下的新轮胎痕迹。</p>
+<blockquote>
+<p>It also redesigned the launch screen to look like this:</p>
+</blockquote>
+<p>它还重新设计了启动屏幕，使其看起来像这样：</p>
+<p><img alt="A towering blue robot and the bold, slanted Battle Drones logo fill the left side against a fiery orange sky. A yellow “Play Skirmish” button stands out on the dark menu on the right." loading="lazy" src="https://static.simonwillison.net/static/2026/battle-drones-astra.jpg"></p>
+<blockquote>
+<p>Then David Cramer <a href="https://x.com/zeeg/status/2131913871875281297">shared this image</a> of his game project, also by Astra, saying “I’ve seen a half dozen that look like this today”:</p>
+</blockquote>
+<p>然后大卫·克雷默[分享了这张图片]他的游戏项目，也由 Astra 表示：“我今天看到六个看起来像这个的。”：</p>
+<p><img alt="The bold, slanted Riftfront logo sits above a dark menu with a yellow “Quick Play” button on the left. On the right, an armored figure in a flowing red scarf overlooks a canyon at sunset." loading="lazy" src="https://static.simonwillison.net/static/2026/riftfront.jpeg"></p>
+<blockquote>
+<p>It turns out Astra has a very obvious preferred aesthetic for game projects, which really stands out once you’ve seen a few examples.</p>
+</blockquote>
+<p>事实证明，Astra 对游戏项目有着非常明显的偏好审美，看过几个例子后就会发现它非常突出。</p>
+<blockquote>
+<h4 id="does-it-blend">Does it Blend?</h4>
+</blockquote>
+<h4 id="它能混合吗">它能混合吗？</h4>
+<blockquote>
+<p>I love <a href="https://til.simonwillison.net/llms/blender-coding-agents-macos">trying these models with Blender</a>, so I fired up a fresh Codex session and prompted:</p>
+</blockquote>
+<p>我喜欢<a href="https://til.simonwillison.net/llms/blender-coding-agents-macos">用 Blender 试用这些模型</a>，于是我启动了一个新的 Codex 会话并提示：</p>
+<blockquote>
+<blockquote>
+<p><code>You have Blender on this machine. Use it to create a short extremely realistic 3D video of a kakapo parrot - research online for reference images first</code></p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><code>这台机器上有 Blender。使用它来创建一段短小且极其逼真的 kakapo parrot 3D 视频 - 首先在网上查找参考图片</code></p>
+</blockquote>
+<blockquote>
+<p>I was impressed by the initial frame—really great feathers!—but when I clicked “play”, the face started moving in a way that didn’t seem to connect with the body.</p>
+</blockquote>
+<p>初始帧令我印象深刻——羽毛细节真的很棒！但当我点击“播放”时，面部的运动似乎与身体没有关联。</p>
+<p><video controls="controls" width="1920" height="1080"><source src="https://static.simonwillison.net/static/2026/Kakapo-largest.mp4" type="video/mp4"></video></p>
+<blockquote>
+<p>I opened up the Blender file it had created (130MB! presumably because of all those feathers) and found that it had only bothered with the areas of the bird that would be in the shot:</p>
+</blockquote>
+<p>我打开了它创建的 Blender 文件（约 130MB！大概是因为那些羽毛），发现它只处理了那些会出现在镜头中的鸟的区域：</p>
+<p><img alt="In Blender, the kākāpō’s dense olive-brown feathers stop abruptly above a smooth, dark underside with no legs or feet. Gray ferns and tree trunks surround the bird." loading="lazy" src="https://static.simonwillison.net/static/2026/kakapo-blender.jpg"></p>
+<blockquote>
+<p>I expect I could get a better result if I encouraged Astra to find some videos of Kākāpō and use its video analysis abilities for extra inspiration.</p>
+</blockquote>
+<p>我期望，如果我鼓励 Astra 找到一些 Kākāpō 的视频，并利用其视频分析能力以获取额外的灵感，我能够获得更好的结果。</p>
+<blockquote>
+<h4 id="and-some-stuff-other-people-have-built">And some stuff other people have built</h4>
+</blockquote>
+<h4 id="还有一些其他人建造过的东西">还有一些其他人建造过的东西</h4>
+<blockquote>
+<p>Twitter is <em>flooded</em> with impressive GPT-6.3 Astra 3D projects right now. Here are a few that caught my eye, imported (by Astra driving a browser in Codex) from my Twitter bookmarks:</p>
+</blockquote>
+<p>Twitter <em>flooded</em> with impressive GPT-6.3 Astra 3D projects 现在。这里有一些吸引了我的注意，从我的 Twitter 收藏夹中导入（由 Astra 驱动的浏览器在 Codex 中）：</p>
+<p><img alt="An upside-down view of a domed glasshouse in the garden" loading="lazy" src="https://static.simonwillison.net/static/2026/astra-3d/victornunez-2132140748183109859.jpg"></p>
+<blockquote>
+<p>A 184-acre garden with 38,219 trees in Three.js Victor E. Nunez ( @victornunez ) · December 13, 2026</p>
+</blockquote>
+<p>一个 184 英亩的花园，包含 38,219 棵树 in Three.js Victor E. Nunez ( @victornunez ) · 2026年12月13日</p>
+<p><img alt="Swimmers in the pools beneath the glass roof of San Francisco’s Sutro Baths" loading="lazy" src="https://static.simonwillison.net/static/2026/astra-3d/sharifshameem-2131470229683548483.jpg"></p>
+<blockquote>
+<p>San Francisco’s Sutro Baths recreated in Blender Sharif Shameem ( @sharifshameem ) · December 11, 2026</p>
+</blockquote>
+<p>San Francisco’s Sutro Baths 在 Blender 中重现 Sharif Shameem ( @sharifshameem ) · December 11, 2026</p>
+<p><img alt="Light shafts crossing a ruined indoor pool with peeling tiles and abandoned equipment" loading="lazy" src="https://static.simonwillison.net/static/2026/astra-3d/Dimillian-2131676822584844724-1.jpg"></p>
+<blockquote>
+<p>An abandoned swimming pool you can explore in your browser Thomas Ricouard ( @Dimillian ) · December 12, 2026</p>
+</blockquote>
+<p>你可以在浏览器中探索的废弃游泳池 Thomas Ricouard ( @Dimillian ) · December 12, 2026</p>
+<p><img alt="Waves crashing between Gothic towers and a glowing rose window" loading="lazy" src="https://static.simonwillison.net/static/2026/astra-3d/emollick-2131606595498893821.jpg"></p>
+<blockquote>
+<p>An infinite city of neo-Gothic towers in a stormy ocean Ethan Mollick ( @emollick ) · December 11, 2026</p>
+</blockquote>
+<p>暴风雨海洋中，一座由新哥特式（neo-Gothic）塔楼构成的无限城市 Ethan Mollick ( @emollick ) · 2026 年 12 月 11 日</p>
+<p><img alt="The illuminated towers of the Sagrada Família above Barcelona at dusk" loading="lazy" src="https://static.simonwillison.net/static/2026/astra-3d/krishnerkar-2131877531280347304.jpg"></p>
+<blockquote>
+<p>A time-lapse of the Sagrada Família’s 144-year construction krish ( @krishnerkar ) · December 12, 2026</p>
+</blockquote>
+<p>圣家堂 144 年建设 的 timelapse krish ( @krishnerkar ) · 2026 年 12 月 12 日</p>
+<p><img alt="Multicolored balls bouncing through a spiral of glowing polygonal rings" loading="lazy" src="https://static.simonwillison.net/static/2026/astra-3d/goodside-2131894788362486042.jpg"></p>
+<blockquote>
+<p>From five bouncing balls to a 3D neon maze Riley Goodside ( @goodside ) · December 12, 2026</p>
+</blockquote>
+<p>从五个弹跳的球到 3D 霓虹迷宫 Riley Goodside ( @goodside ) · 2026年12月12日</p>
+<p><img alt="Matt Webb showing the Around the World music video in his browser" loading="lazy" src="https://static.simonwillison.net/static/2026/astra-3d/genmon-2132089244768464967.jpg"></p>
+<blockquote>
+<p>A voice-controlled version of Daft Punk’s “Around the World” Matt Webb ( @genmon ) · December 13, 2026</p>
+</blockquote>
+<p>语音控制版 Daft Punk’s “Around the World” Matt Webb ( @genmon ) · December 13, 2026</p>
+<p><img alt="A gray tabby cat walking across a kitchen floor" loading="lazy" src="https://static.simonwillison.net/static/2026/astra-3d/gabrielchua-2131479019971555620.jpg"></p>
+<blockquote>
+<p>A cat knocking a glass of water off a table Gabriel Chua ( @gabrielchua ) · December 11, 2026</p>
+</blockquote>
+<p>一只猫把水杯从桌子上推倒 Gabriel Chua ( @gabrielchua ) · December 11, 2026</p>
+]]></content:encoded></item><item><title>研究者在苹果未作出回应的情况下发布了iOS零日漏洞。</title><link>https://BradleyZhang.github.io/DualHN/2026-12-16/01-researcher-releases-ios-zero-day-after-no-response-from-apple/</link><pubDate>Wed, 16 Dec 2026 17:30:29 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-16/01-researcher-releases-ios-zero-day-after-no-response-from-apple/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="hotd0g"&gt;hotd0g&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="hotd0g-1"&gt;hotd0g&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;h2 id="tldr"&gt;TLDR&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="tldr-1"&gt;TLDR&lt;/h2&gt;
+&lt;p&gt;本文简要概述了论文的主要贡献和发现。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Hotd0g 是一个适用于 iOS 15.0 至 17.3 (RC) 的沙盒逃逸漏洞。（注：撰写本文时，Hotd0g 仍是一个 0 day 漏洞。一旦该漏洞最终得到修复，本节将进行更新。）&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://github.com/lostfnm/hotd0g">lostfnm/hotd0g</a></p><blockquote>
+<h2 id="hotd0g">hotd0g</h2>
+</blockquote>
+<h2 id="hotd0g-1">hotd0g</h2>
+<blockquote>
+<h2 id="tldr">TLDR</h2>
+</blockquote>
+<h2 id="tldr-1">TLDR</h2>
+<p>本文简要概述了论文的主要贡献和发现。</p>
+<blockquote>
+<p>Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)</p>
+</blockquote>
+<p>Hotd0g 是一个适用于 iOS 15.0 至 17.3 (RC) 的沙盒逃逸漏洞。（注：撰写本文时，Hotd0g 仍是一个 0 day 漏洞。一旦该漏洞最终得到修复，本节将进行更新。）</p>
+<blockquote>
+<p>Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):</p>
+</blockquote>
+<p>Hotd0g 可以读取和写入以下根 以及它们下属的任何移动内容（ 除 Keychain、 TCC 和 live Health 外 ：</p>
+<blockquote>
+<ul>
+<li><code>/private/var/mobile/Containers</code></li>
+<li><code>/private/var/mobile/Media</code></li>
+<li><code>/private/var/mobile/Library</code></li>
+</ul>
+</blockquote>
+<ul>
+<li>/private/var/mobile/Containers</li>
+<li>/private/var/mobile/Media</li>
+<li>/private/var/mobile/Library</li>
+</ul>
+<blockquote>
+<p><code>siriactionsd</code> coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks. It runs as <code>mobile</code> but has a bunch of sandbox exceptions and exposes an XPC interface. It looked interesting enough so I decided to spend some of my time and tokens on it.</p>
+</blockquote>
+<p><code>siriactionsd</code> 协调在 Shortcuts 应用中创建的捷径的运行和同步，以及其他与 Shortcuts 相关的辅助任务。它以 <code>mobile</code> 身份运行，但拥有一大批沙盒例外，并暴露了一个 XPC 接口。它看起来足够有趣，因此我决定花一些时间和 token 在它上面。</p>
+<blockquote>
+<p>In the following I&rsquo;ll describe what I found while exploring VoiceShortcuts and how I managed to chain it with another bug in <code>PhotosFileProvider</code> to largely improve its impact.</p>
+</blockquote>
+<p>在下面 I&rsquo;ll describe what I found while exploring VoiceShortcuts and how I managed to chain it with another bug in <code>PhotosFileProvider</code> to largely improve its impact.</p>
+<blockquote>
+<h2 id="background">Background</h2>
+</blockquote>
+<h2 id="背景">背景</h2>
+<blockquote>
+<p>As you should know processes can mint a sandbox extension which it then consumes to access one specific path/file that&rsquo;s not available otherwise. One of the ways you can actually get one of these extensions is by resolving a bookmark. You give iOS a bookmark, it figures out what it points to and returns a URL with the sandbox extension.</p>
+</blockquote>
+<p>你应该知道，进程可以生成一个沙箱扩展，然后它会使用该扩展来访问一个特定的路径/文件，而在其他情况下无法访问。一种获取这些扩展的方法是通过解析一个书签。当你给 iOS 一个书签时，它推断出它所指向的内容，并返回包含沙箱扩展的 URL。</p>
+<blockquote>
+<p>A bookmark (<code>NSURL</code> bookmark data) is a table of records. What actually matters for us is the FileProvider identifier:</p>
+</blockquote>
+<p>书签（<code>NSURL</code> 书签数据）是一张记录表。对我们来说，真正重要的是 FileProvider 标识符：</p>
+<pre tabindex="0"><code>fp:/&lt;blob&gt;/&lt;provider&gt;/&lt;domain&gt;/&lt;item&gt;
+fp:/&lt;base64 HMAC&gt;/com.apple.CloudDocs.iCloudDriveFileProvider/&lt;domain UUID&gt;/__fp/fs/fileID(58147)
+</code></pre><blockquote>
+<p><code>&lt;blob&gt;</code> is Apple&rsquo;s integrity check on the identifier, a per-app HMAC-SHA256 over the provider/domain/item. This surely works as intended&hellip;</p>
+</blockquote>
+<p><blob> 是 Apple 的完整性检查 identifier，一个每应用的 HMAC-SHA256 覆盖 provider/domain/item。这果然按预期工作。</p>
+<blockquote>
+<p><code>&lt;provider&gt;</code> tells iOS what FileProvider owns that file.</p>
+</blockquote>
+<p><code>&lt;provider&gt;</code> 告诉 iOS 哪个 FileProvider 拥有该文件。</p>
+<blockquote>
+<p><code>&lt;domain&gt;</code> this field lets us pick which domain we want because a provider can serve more than one.</p>
+</blockquote>
+<p><domain> 此字段允许我们选择想要的域，因为提供商可以服务多个。</p>
+<blockquote>
+<p><code>&lt;item&gt;</code> is the file we actually want resolved and will become more interesting once we point it to where we want it:p</p>
+</blockquote>
+<p><code>&lt;item&gt;</code> 是我们实际上希望被解析的文件，一旦我们将它指向目标位置，它将变得更有意义。</p>
+<blockquote>
+<h2 id="the-bug">The bug</h2>
+</blockquote>
+<h2 id="这个-bug">这个 bug</h2>
+<blockquote>
+<p>So how do we get something to resolve one of these for us? Back to <code>siriactionsd</code>.</p>
+</blockquote>
+<p>那么，我们该如何才能让某东西来解决其中一个？回到 <code>siriactionsd</code>。</p>
+<blockquote>
+<p><code>siriactionsd</code> vends the mach service <code>com.apple.siri.VoiceShortcuts.xpc</code> which exports the <code>VCVoiceShortcutManagerXPCInterface</code> with around 70 methods. Particularly interesting is <code>-[VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion:]</code> which takes bookmark data from the caller, resolves it and returns an <code>FPSandboxingURLWrapper</code>.</p>
+</blockquote>
+<p><code>siriactionsd</code> 提供 mach 服务 <code>com.apple.siri.VoiceShortcuts.xpc</code>，该服务导出 <code>VCVoiceShortcutManagerXPCInterface</code>，接口包含约 70 个方法。值得关注的 <code>-[VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion:]</code> 方法从调用方获取 bookmark data，解析它并返回 <code>FPSandboxingURLWrapper</code>。</p>
+<pre tabindex="0"><code>- (void)resolveBookmarkData:(NSData *)bookmarkData
+                 completion:(void (^)(FPSandboxingURLWrapper *, NSError *))completion
+{
+    NSError *error = nil;
+    BOOL stale = NO;
+    NSURL *url = [NSURL URLByResolvingBookmarkData:bookmarkData
+                                           options:0
+                                     relativeToURL:nil
+                               bookmarkDataIsStale:&amp;stale
+                                             error:&amp;error];
+    if (!url) { completion(nil, error); return; }
+
+&gt; [url startAccessingSecurityScopedResource];
+&gt;     NSFileCoordinator *coordinator = [NSFileCoordinator new];
+&gt;     [coordinator coordinateReadingItemAtURL:url options:0 error:&amp;error byAccessor:^(NSURL *u) {
+&gt;         BOOL writable = [u wf_fileIsWritable];
+&gt;         FPSandboxingURLWrapper *wrapper =
+&gt;             [FPSandboxingURLWrapper wrapperWithURL:u readonly:!writable error:&amp;error];
+&gt;         completion(wrapper, error);
+&gt;     }];
+&gt; }
+&gt; ```
+
+```objective-c
+[url startAccessingSecurityScopedResource];
+NSFileCoordinator *coordinator = [NSFileCoordinator new];
+[coordinator coordinateReadingItemAtURL:url options:0 error:&amp;error byAccessor:^(NSURL *u) {
+    BOOL writable = [u wf_fileIsWritable];
+    FPSandboxingURLWrapper *wrapper =
+        [FPSandboxingURLWrapper wrapperWithURL:u readonly:!writable error:&amp;error];
+    completion(wrapper, error);
+}];
+</code></pre><blockquote>
+<p>Interestingly enough this method does not utilize the check that is used for all the other ones, the VCAccessSpecifier, whose allowFileBookmarksAccess property decides whether the calling app is allowed to resolve file bookmarks at all.</p>
+</blockquote>
+<p>值得注意的是，该方法未使用其他所有方法中通用的检查， VCAccessSpecifier 的 allowFileBookmarksAccess 属性决定调用应用是否被允许解析文件书签。</p>
+<blockquote>
+<p>Here is a comparison of the vulnerable <code>VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion:</code> and the very similar but properly gated <code>resolveFilePath:workflowID:completion:</code>.</p>
+</blockquote>
+<p>这是一份关于 <code>VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion:</code> 的漏洞比较，以及与类似但已正确门控的 <code>resolveFilePath:workflowID:completion:</code> 的对比。</p>
+<pre tabindex="0"><code>- (void)resolveFilePath:(NSString *)path
+             workflowID:(NSString *)workflowID
+             completion:(void (^)(FPSandboxingURLWrapper *, NSError *))completion
+{
+    if (![self.accessSpecifier allowFileBookmarksAccess]) {
+        completion(nil, [NSError vc_voiceShortcutErrorWithCode:1011 reason:@&#34;Access was denied&#34;]);
+        return;
+    }
+
+&gt; NSError *error = nil;
+&gt;     NSData *bookmark = [[WFDatabase defaultDatabase]
+&gt;                           bookmarkDataForWorkflowID:workflowID
+&gt;                                                path:[path stringByStandardizingPath]
+&gt;                                               error:&amp;error];
+&gt;     if (!bookmark) { completion(nil, error); return; }
+
+```objc
+NSError *error = nil;
+NSData *bookmark = [[WFDatabase defaultDatabase]
+                      bookmarkDataForWorkflowID:workflowID
+                           path:[path stringByStandardizingPath]
+                              error:&amp;error];
+if (!bookmark) { completion(nil, error); return; }
+</code></pre><blockquote>
+<p>BOOL stale = NO;
+NSURL *url = [NSURL URLByResolvingBookmarkData:bookmark.bookmarkData
+options:0
+relativeToURL:nil
+bookmarkDataIsStale:&amp;stale
+error:&amp;error];
+if (!url) { completion(nil, error); return; }</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-objectivec" data-lang="objectivec"><span class="line"><span class="cl"><span class="kt">BOOL</span> <span class="n">stale</span> <span class="o">=</span> <span class="nb">NO</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="n">NSURL</span> <span class="o">*</span><span class="n">url</span> <span class="o">=</span> <span class="p">[</span><span class="n">NSURL</span> <span class="nl">URLByResolvingBookmarkData</span><span class="p">:</span><span class="n">bookmark</span><span class="p">.</span><span class="n">bookmarkData</span>
+</span></span><span class="line"><span class="cl">                                           <span class="nl">options</span><span class="p">:</span><span class="mi">0</span>
+</span></span><span class="line"><span class="cl">                                     <span class="nl">relativeToURL</span><span class="p">:</span><span class="nb">nil</span>
+</span></span><span class="line"><span class="cl">                               <span class="nl">bookmarkDataIsStale</span><span class="p">:</span><span class="o">&amp;</span><span class="n">stale</span>
+</span></span><span class="line"><span class="cl">                                             <span class="nl">error</span><span class="p">:</span><span class="o">&amp;</span><span class="n">error</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="p">(</span><span class="o">!</span><span class="n">url</span><span class="p">)</span> <span class="p">{</span> <span class="n">completion</span><span class="p">(</span><span class="nb">nil</span><span class="p">,</span> <span class="n">error</span><span class="p">);</span> <span class="k">return</span><span class="p">;</span> <span class="p">}</span>
+</span></span></code></pre></div><blockquote>
+<p>[url startAccessingSecurityScopedResource];
+NSFileCoordinator *coordinator = [NSFileCoordinator new];
+[coordinator coordinateReadingItemAtURL:url options:0 error:&amp;error byAccessor:^(NSURL *u) {
+BOOL writable = [u wf_fileIsWritable];
+FPSandboxingURLWrapper *wrapper =
+[FPSandboxingURLWrapper wrapperWithURL:u readonly:!writable error:&amp;error];
+completion(wrapper, error);
+}];
+}</p>
+<pre tabindex="0"><code></code></pre></blockquote>
+<p>[url startAccessingSecurityScopedResource];
+NSFileCoordinator *coordinator = [NSFileCoordinator new];
+[coordinator coordinateReadingItemAtURL:url options:0 error:&amp;error byAccessor:^(NSURL *u) {
+BOOL writable = [u wf_fileIsWritable];
+FPSandboxingURLWrapper *wrapper =
+[FPSandboxingURLWrapper wrapperWithURL:u readonly:!writable error:&amp;error];
+completion(wrapper, error);
+}];
+}</p>
+<blockquote>
+<p>It differs in two ways, it looks up the bookmark in <code>WFDatabase</code> by <code>workflowID</code> instead of taking it from the caller and it checks <code>allowFileBookmarksAccess</code> first and returns an error when the caller isn&rsquo;t allowed.</p>
+</blockquote>
+<p>它有两点不同，它通过 <code>workflowID</code> 在 <code>WFDatabase</code> 中查找书签，而不是从调用者那里获取，并且它首先检查 <code>allowFileBookmarksAccess</code>，当调用者没有允许时返回错误。</p>
+<blockquote>
+<p>It looks like Apple just forgot to add the check LOL.</p>
+</blockquote>
+<p>看起来 Apple 只是忘记加了检查 LOL。</p>
+<blockquote>
+<p>On top of that <code>siriactionsd</code> also resolves the blob on a path that never actually checks it, so we can keep a real blob, swap the provider and item to anything, and it will still resolve.</p>
+</blockquote>
+<p>此外，<code>siriactionsd</code> 还会解析一个从未被检查过的路径上的 blob，因此我们可以保留真实的 blob，并交换 provider 和 item 到任何地方，它仍然能解析。</p>
+<blockquote>
+<h2 id="escalation">Escalation</h2>
+</blockquote>
+<h2 id="升级">升级</h2>
+<blockquote>
+<p>The obvious first target were iCloud containers but I wanted more impact and the ability to read the apps real data and not just iCloud data containers.</p>
+</blockquote>
+<p>显然的首要目标是 iCloud 容器，但我希望产生更大影响，并能读取应用的真实数据，而不仅仅是 iCloud 数据容器。</p>
+<blockquote>
+<p>This is where <code>PhotosFileProvider</code> comes into the equation, it is vulnerable to a path traversal out of its own tree into <code>/private/var/mobile/Containers</code> and <code>/private/var/mobile/Media</code>. The only thing that actually limits us here are its own sandbox grants. So by changing the provider to <code>PhotosFileProvider</code> and setting the item to <code>&lt;item&gt; = ../../../../Data/Application</code> we now have read and write to the containers of other apps!</p>
+</blockquote>
+<p>在这里 <code>PhotosFileProvider</code> 起关键作用，它存在 path traversal 漏洞，可越过自身树界限访问 <code>/private/var/mobile/Containers</code> 和 <code>/private/var/mobile/Media</code>。唯一限制我们的因素仅是其自身的沙盒权限。因此，将提供者更改为 <code>PhotosFileProvider</code>，并将项目设置为 <code>&lt;item&gt; = ../../../../Data/Application</code>，即可对其他应用的容器进行读写操作！</p>
+<blockquote>
+<p>The same forge also works with <code>LocalStorage</code>. We can hand it an item like <code>fid=&lt;inode&gt;</code> and it resolves the inode and returns the file. For this we use <code>fsgetpath</code>, it turns an inode into its real path and back, so we can now also access <code>/private/var/mobile/Library</code>.</p>
+</blockquote>
+<p>同样的 forge 也与 <code>LocalStorage</code> 一起工作。我们可以把 <code>fid=&lt;inode&gt;</code> 这样的项交给它，它会解析 inode 并返回文件。为此，我们使用 <code>fsgetpath</code>，它将 inode 转换为其真实路径并返回，这样我们现在也可以访问 <code>/private/var/mobile/Library</code>。</p>
+<blockquote>
+<p>I could not figure out if the impact here can be further improved. Feel free to let me know on Discord @lostfnm or submit a PR:)</p>
+</blockquote>
+<p>我无法判断这里的影响是否还能进一步提升。欢迎在 Discord @lostfnm 上告知或提交 PR:)</p>
+<blockquote>
+<h2 id="notes-to-apple">Notes to Apple</h2>
+</blockquote>
+<h2 id="致-apple-的说明">致 Apple 的说明</h2>
+<blockquote>
+<p>I really didn&rsquo;t want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.</p>
+</blockquote>
+<p>我真的不想把这当作 0 day 发布。我知道在它修复之前发布它带来的风险，但你的行为迫使我这么做。</p>
+<blockquote>
+<p>I found and reported this vulnerability on 24/07/2026, that&rsquo;s FIVE months ago! Since then it looks like nothing has happened, the report hasn&rsquo;t moved and the Fall 2026 fix estimate just disappeared one day.</p>
+</blockquote>
+<p>我在 24/07/2026 发现并报告了这个漏洞，那已经是 FIVE 个月前了！自那以后，看起来什么都没有发生，报告一直没有进展，Fall 2026 的修复预估一天突然消失了。</p>
+<blockquote>
+<p>I have not shared this exploit with anyone, yet at least two different people also have it in hand. I wanted to just get a bounty and go down the good path, but I cannot do that anymore. I know that I will not receive a payout if anyone releases this publicly before it&rsquo;s patched, and I will also get no recognition if I am not first to release it.</p>
+</blockquote>
+<p>我还没有与任何人分享这个漏洞，但至少有两个不同的人也掌握着它。我只想通过领取赏金并走上正确的道路，但我已经做不到这一点了。我知道，如果有人在修复之前将其公开，我将不会收到任何支付，而且如果我不是第一个公开它，我也得不到任何认可。</p>
+<blockquote>
+<p>If your system would still award researchers who reported issues first, instead of screwing all of us over, I wouldn&rsquo;t be forced to drop it as a 0 day.</p>
+</blockquote>
+<p>如果你们的系统仍然奖励最先报告问题的研究人员，而不是坑害所有用户，我就不被迫把它当作 0 day 公开披露了。</p>
+]]></content:encoded></item></channel></rss>
