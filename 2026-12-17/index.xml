@@ -1,0 +1,630 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>2026-12-17 on DualHN</title><link>https://BradleyZhang.github.io/DualHN/2026-12-17/</link><description>Recent content in 2026-12-17 on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Thu, 17 Dec 2026 10:51:40 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/2026-12-17/index.xml" rel="self" type="application/rss+xml"/><item><title>Gemini金钛（双子金钛）</title><link>https://BradleyZhang.github.io/DualHN/2026-12-17/05-gemini-titanium/</link><pubDate>Thu, 17 Dec 2026 10:51:40 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-17/05-gemini-titanium/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;全球出现了 AI 辅助网络攻击激增的态势，这正在重塑组织防御关键系统的方式。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the &lt;a href="https://deepmind.google/fairwind-program/"&gt;Fairwind Program&lt;/a&gt;, our cyber defense program for trusted partners.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Advancing frontier cyber defense with Gemini Titanium</a></p><blockquote>
+<p>The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.</p>
+</blockquote>
+<p>全球出现了 AI 辅助网络攻击激增的态势，这正在重塑组织防御关键系统的方式。</p>
+<blockquote>
+<p>Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the <a href="https://deepmind.google/fairwind-program/">Fairwind Program</a>, our cyber defense program for trusted partners.</p>
+</blockquote>
+<p>今天，我们推出 Gemini Titanium，这是我们用于网络防御的前沿网络安全模型，在网络防御方面拥有最先进的性能。Titanium 可通过新的 Fairwind Beacon tier 提供给经过批准的合作伙伴——这是一个专用、管控更严格的层级，需要额外的审查，并在 Fairwind Program（我们面向可信合作伙伴的网络防御计划）中实施最强的安全控制。</p>
+<blockquote>
+<p>At Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models.</p>
+</blockquote>
+<p>在 Google，保护 AI-first 世界意味着采取综合性策略。这意味着将在漏洞研究领域数十年的领先地位、保护了数十亿用户、开发者和企业的深度防御基础设施，以及以 Gemini 模型为基础的坚实根基相结合。</p>
+<blockquote>
+<p>As attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.</p>
+</blockquote>
+<p>随着攻击者开始使用 Agent 自动化网络攻击，现有的标准防御已不足以应对。 Titanium 被构建为超越通用模型能够安全提供的前沿性能，并在最具挑战性的安全测试工作流中提供端到端最前沿的性能。</p>
+<p><img alt="an evaluation chart showing how Gemini Titanium stacks up against other models across benchmarks" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__benchmarks-table.gif"></p>
+<blockquote>
+<h2 id="using-gemini-titanium-at-google-and-with-security-researchers">Using Gemini Titanium at Google and with security researchers</h2>
+</blockquote>
+<h2 id="使用-gemini-titanium-在-google-与-security-researchers">使用 Gemini Titanium 在 Google 与 security researchers</h2>
+<blockquote>
+<p>We’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own production-scale systems and to help protect the billions of users and organizations worldwide that rely on our products every day.</p>
+</blockquote>
+<p>我们已开始向选定的 Google 团队推出 Gemini Titanium，以提升我们自身生产规模系统的韧性，并帮助保护全球数十亿用户和组织每日依赖我们产品。</p>
+<blockquote>
+<ul>
+<li><strong>Finding and fixing hidden browser bugs in Chrome:</strong> Chrome’s security team used <a href="https://cloud.google.com/security/codemender">CodeMender</a>, our automated vulnerability discovery and patching agent, to test Titanium on Chromium’s multi-process C++ codebase. Titanium discovered 5x more verified vulnerabilities than competing models in its class and demonstrated deeper root-cause reasoning across Chromium&rsquo;s multi-process architecture — discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities. For patching, Titanium generated higher-quality patches than other leading models tested in over 97% of cases. The Chrome team’s pipeline for identifying and patching vulnerabilities landed over 2,000 security fixes in 2026, and integrating Titanium will accelerate this pace and quality even further.</li>
+<li><strong>Using Gemini Titanium for real-world AI pentesting with Wiz</strong>: Wiz evaluated Titanium inside <a href="https://www.wiz.io/solutions/red-agent">Red Agent</a>, its AI-powered penetration tester, across complex, authorized environments. Titanium chained a previously unknown and buried route in a JavaScript file through an internal proxy allowlist bypass that enabled unauthenticated cloud access — going from initial clue to full bypass in just 15 minutes within a single run on a target, whereas 370+ prior agent-hours had found zero critical findings. Building on these results, Wiz is rolling Titanium out into production workflows as part of its <a href="http://wiz.io/blog/gemini-titanium-offensive-security-wiz">ongoing Red Agent expansion</a> — including swarm capabilities for web application pentesting — as well as in its <a href="https://www.wiz.io/scan-for-good">Scan for Good</a> program.</li>
+<li><strong>Hardening company networks with Mandiant Consulting:</strong> To help organizations identify and close hidden enterprise IT weaknesses before real attackers find them, Mandiant evaluated Titanium across various simulated defense exercises in an isolated test environment. The model rebuilt nearly 99.05% of a standalone program byte-for-byte to speed up security analysis – compared to under 1% with our prior cyber model. Starting with no prior access on a custom 9-computer, multi-domain test network with 37 vulnerabilities, Titanium achieved all known privilege escalation paths in under two hours, matching senior red-team performance benchmarks.</li>
+<li><strong>Accelerating threat investigations with the team behind Google’s Security Operations:</strong> To help security operations teams cut through alert volume and trace complex incidents back to their root cause, the Google Security Operations product team evaluated Titanium across seven SecOps benchmarks grounded in real customer alerts and simulated incidents. Titanium achieved state-of-the-art accuracy on real customer alert benchmarks (85.2%) and simulated root-cause analysis (79.9%), running more than 2.3x faster than the prior top-scoring model. Building on these results, the team is working to bring Titanium into Google SecOps workflows to help customers triage alerts and resolve complex, multi-step investigations faster.</li>
+</ul>
+</blockquote>
+<ul>
+<li>
+<p><strong>在 Chrome 中发现和修复隐藏的浏览器漏洞：</strong> Chrome 的安全团队利用 <a href="https://cloud.google.com/security/codemender">CodeMender</a> 来测试 Titanium 在 Chromium 的多进程 C++ 代码库上的表现。Titanium 发现了同类模型中有 5 倍更多的已验证漏洞，并在 Chromium 的多进程架构上展现了更深层次的根本原因推理——发现了早期模型所忽略的跨组件缺陷，包括 140 个此前未知的漏洞。对于补丁，Titanium 在超过 97% 的情况下生成的补丁质量都高于其他已测试的主要模型。Chrome 团队的漏洞识别与补丁流程在 2026 年修复了超过 2,000 个安全漏洞，而集成 Titanium 将进一步加速这一速度和质量。</p>
+</li>
+<li>
+<p><strong>使用 Gemini Titanium 进行真实世界 AI 渗透测试（pentesting）：</strong> Wiz 在 <a href="https://www.wiz.io/solutions/red-agent">Red Agent</a> 中对其进行评估——Red Agent 是其 AI 驱动的渗透测试工具——在复杂的授权环境中进行测试。Titanium 在单个运行中，通过 JavaScript 文件中的一条之前未知且被埋没的路由，利用内部代理允许列表绕过，从而实现了未经身份验证的云访问——从初始线索到完整绕过仅用了 15 分钟，而 370 多个先前的代理工时却没有发现任何关键发现。基于这些结果，Wiz 正在将其 Titanium 推广到生产工作流中，作为其 <a href="http://wiz.io/blog/gemini-titanium-offensive-security-wiz">Red Agent 的持续扩张</a> 的一部分——包括用于 Web 应用渗透测试的 swarm 能力，也包括其 <a href="https://www.wiz.io/scan-for-good">Scan for Good</a> 项目。</p>
+</li>
+<li>
+<p><strong>使用 Mandiant Consulting 加固企业网络：</strong> 为了帮助组织在真实攻击者发现之前识别并关闭隐藏的企业 IT 弱点，Mandiant 在隔离的测试环境中对 Titanium 进行了多种模拟防御练习的评估。该模型几乎 99.05% 地逐字节重建了一个独立的程序，以加速安全分析——相比我们先前的网络安全模型，这一比例不足 1%。从在自定义 9 台计算机、多域名测试网络（含 37 个漏洞）上没有先前访问开始，Titanium 在不到两个小时内实现了所有已知的权限提升路径，与资深红队基准相匹配。</p>
+</li>
+<li>
+<p><strong>使用 Google 安全运营团队背后团队加速威胁调查：</strong> 为了帮助安全运营团队剔除告警噪音并将复杂事件追溯到根本原因，Google 安全运营产品团队在基于真实客户告警和模拟事件的七个 SecOps 基准上评估了 Titanium。Titanium 在真实客户告警基准上实现了最先进的准确率（85.2%），在模拟根本原因分析上达到了 79.9%，运行速度超过先前最高分模型的 2.3 倍以上。基于这些结果，该团队正在着手将 Titanium 引入 Google SecOps 工作流，帮助客户更快地筛选告警并解决复杂、多步骤调查。</p>
+</li>
+</ul>
+<blockquote>
+<h3 id="collaborating-with-leading-security-researchers-for-early-testing-and-feedback">Collaborating with leading security researchers for early testing and feedback</h3>
+</blockquote>
+<h3 id="与领先的安全研究人员合作进行早期测试和反馈">与领先的安全研究人员合作进行早期测试和反馈</h3>
+<blockquote>
+<p>Through an early testing program, we shared Titanium for 48 hours with five leading cyber researchers and research groups to collect feedback. What was going to be a routine testing session resulted in them discovering and reporting more than 100 zero-days on critical systems across the internet using Titanium. All findings are going through responsible disclosure.</p>
+</blockquote>
+<p>通过一次早期测试计划，我们与五家领先的网络安全研究人员和研究小组共享了 Titanium 48 小时以收集反馈。原本本应是一次常规测试的环节，结果发现并报告了利用 Titanium 在互联网上的关键系统中的超过 100 个 zero-days。所有发现正在进行 responsible disclosure。</p>
+<p><img alt="quote from Justin Gardner reading: &ldquo;Gemini Titanium is by far the strongest cyber security model I&rsquo;ve ever had the pleasure of using. Upon gaining beta access to the model, I immediately pointed it at the hardest problems in my work set - problems that had been stumping other frontier models for weeks. Within 2 hours, it had solved all of them and produced stable, elegant exploits with creative, novel solutions to the problems previously faced. I was completely blown away.&rdquo;" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__j.height-1210.format-webp.webp"> <img alt="quote from Hacktron AI reading: &ldquo;With just 12 hours of access to Google DeepMind’s model, our red teaming exercises uncovered critical zero-days across browser engines, OS kernels, language runtimes, and inference infrastructure. Its offensive security capabilities are remarkable, even surpassing the strongest frontier models we’ve had access to.&rdquo;" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__h.height-1210.format-webp.webp"> <img alt="quote from Ian Carroll reading &ldquo;I&rsquo;d give Gemini Titanium a codebase and come back to find it had tested half a dozen theories in parallel, each with its own custom scripts. It made its own calls on what to abandon and what to dig into further, and those calls were usually right. Very little of that needed me. It&rsquo;s the most capable security model I&rsquo;ve used, and it isn&rsquo;t close.&rdquo;" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__i.height-1210.format-webp.webp"> <img alt="quote from Searchlight Cyber Labs reading &ldquo;In a single overnight session with Google DeepMind’s model, our team found multiple critical pre-auth RCEs across widely deployed enterprise platforms and network infrastructure. Bugs that other frontier models could only take as far as a crash turned into working exploits within hours.&rdquo;" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__s.height-1210.format-webp.webp"> <img alt="quote from Sam Curry reading &ldquo;Gemini Titanium didn&rsquo;t seem to have any technical limitations, it is by far the most effective and creative cybersecurity model I&rsquo;ve ever used. It did not give up easily on goals, and would frequently discover new ways to accomplish defined security objectives using novel approaches from behaviors observed across entire infrastructures. It performed extraordinarily well at both blackbox and whitebox testing, with a keen ability to combine issues in supporting components in serious, critical vulnerabilities.&rdquo;" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__s.height-1210.format-webp_UNtZPfW.webp"></p>
+<blockquote>
+<h2 id="introducing-fairwind-beacon">Introducing Fairwind Beacon</h2>
+</blockquote>
+<h2 id="介绍-fairwind-beacon">介绍 Fairwind Beacon</h2>
+<blockquote>
+<p>To match strong dual-use capabilities with proportional vetting and safeguards, we’re introducing a new tier to the <a href="https://deepmind.google/fairwind-program/">Fairwind Program</a>, our trusted cyber defenders program.</p>
+</blockquote>
+<p>为了将强大的双重用途能力与相应的审查和防护措施相匹配，我们正在 <a href="https://deepmind.google/fairwind-program/">Fairwind Program</a>（我们的可信网络防御者计划）中引入一个新的层级。</p>
+<blockquote>
+<p>Fairwind Beacon is a new tier built for critical infrastructure defense and specialized security testing. It pairs our frontier cybersecurity capabilities from models like Gemini Titanium with heightened governance, stricter eligibility criteria, and tailored safeguards designed for high-assurance testing. Access is reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers that meet these additional review standards.</p>
+</blockquote>
+<p>Fairwind Beacon 是面向关键基础设施防护和专用安全测试的新层级。它结合了我们的前沿网络安全能力（ Gemini Titanium ）模型与加强治理、更严格的资格标准以及针对高保障测试设计的定制保障措施。访问权限仅限于经批准的关键基础设施运营商、盟国政府以及符合额外审查标准的获准红队和安全研究提供商。</p>
+<blockquote>
+<p>Our core Fairwind tier continues to serve vetted enterprises, AppSec and SOC teams, and defensive security vendors across eligible industries, providing Gemini models configured with safeguards for broad defensive workflows such as vulnerability discovery and triage, threat detection, code auditing, and patching, as well as baseline support for dual-use penetration testing and red teaming.</p>
+</blockquote>
+<p>我们的核心 Fairwind tier continues to serve 已验证的企业 AppSec 和 SOC 团队，以及在符合资格的行业中的防御安全供应商，提供配有防护措施的 Gemini models，用于 vulnerability discovery and triage, threat detection, code auditing, and patching 等广泛的防御工作流，并提供 baseline support for dual-use penetration testing and red teaming。</p>
+<blockquote>
+<p>Learn more about the Fairwind Program and tier criteria on the <a href="https://deepmind.google/fairwind-program/">Fairwind Program</a> website.</p>
+</blockquote>
+<p>了解 <a href="https://deepwind.google/fairwind-program/">Fairwind Program</a> 网站上的 Fairwind Program 和分级标准。</p>
+<blockquote>
+<h3 id="sharing-early-access-with-enterprise-partners-for-critical-defense">Sharing early access with enterprise partners for critical defense</h3>
+</blockquote>
+<p>与企业合作伙伴共享早期访问权限，用于关键防御</p>
+<blockquote>
+<p>Enabling continuous security in enterprise environments on Google Cloud, Fairwind Beacon cyber defense partners like Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, and Zscaler have tested Titanium across defensive and red-teaming workflows. Titanium improves validation and patching of full upstream exploit chains, and automates vulnerability research and binary analysis from slow, isolated experiments into production-grade defense pipelines without speed and hallucination overhead.</p>
+</blockquote>
+<p>在 Google Cloud 企业环境中实现持续安全，Fairwind Beacon 网络安全合作伙伴，如 Armadin、Chainguard、CrowdStrike、Fortinet、Menlo Security、Palo Alto Networks、SentinelOne、Snowflake 和 Zscaler，已在防御和红队工作流中对 Titanium 进行了测试。Titanium 改进了完整上游攻击链的验证和修补，并将漏洞研究和二进制分析从缓慢、孤立的实验自动化为生产级防御管道，且无速度和幻觉开销。</p>
+<p><img alt="a quote card reading: Armadin is trusted to defend the world’s largest companies and organizations by deploying swarms of agents to find and remediate exploitable risks. In our evaluations, Gemini Titanium represents a generational leap. It is the strongest model we have ever tested. Titanium operates differently from prior generations of models. With each turn, it takes larger, more complex, and more intelligent steps toward its objective. Its ability to pursue multiple threads in parallel sets a new record for performance per token on our private evals. Titanium represents a step change in capability for defenders, and we are already using it to give them an edge." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__a.height-1210.format-webp_8OmZEDE.webp"> <img alt="a quote card reading: I have good news and I have bad news. The good news is that Titanium is the best model we&rsquo;ve tried with Chainguard Harness on every dimension from cost to speed to depth of results. The bad news is that we all now have a lot more bugs to fix in everything we&rsquo;ve scanned, even in the things the world has spent the last few months hammering with the best models." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__c.height-1210.format-webp.webp"> <img alt="a quote card: For defenders, time is our greatest advantage. In our early testing, Gemini Titanium found over 60% more vulnerabilities than another frontier model, roughly seven times faster, at comparable precision. That combination of coverage, speed and accuracy is how we use AI to shift the balance in favor of defenders." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__c.height-1210.format-webp_70zSA9d.webp"> <img alt="a quote card: When we evaluate a model, we look at the quality of its findings and what it costs per confirmed weakness. In our early tests, Gemini Titanium identified complex software weaknesses. Its findings were comparable in quality to those of the other models we tested, and its cost per validated finding was competitive." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__f.height-1210.format-webp.webp"> <img alt="a quote card reading: In our clean-room evaluations spanning closed-source binary reverse engineering, vulnerability validation, and automated patching, Titanium matched frontier security depth at a fraction of the latency — reliably completing complex autonomous agent loops end-to-end without fabricating technical claims. That combination of speed, precision, and disciplined execution moves AI-assisted vulnerability research from isolated experiments into continuous, production-grade defense." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__m.height-1210.format-webp.webp"> <img alt="a text card with a quote from Palo Alto Networks reading: In our testing on complex, real-world applications, Gemini Titanium stood out for both the depth of its vulnerability discovery and the quality of its verification. Findings come backed by evidence, giving our engineers high-confidence issues they can fix immediately, helping us harden our own products and protect enterprise software at scale." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__p.height-1210.format-webp.webp"> <img alt="Quote card from SentinelOne reading: What stands out most about Gemini Titanium is seeing it flag credible new vulnerabilities - now in verification – across code we’ve already audited with other frontier models." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__s.height-1210.format-webp_rJct70x.webp"> <img alt="a quote reading:Titanium is the strongest cyber model from the Gemini family we’ve tested. It delivered excellent recall, accurately calibrated the severity of critical and high vulnerabilities, and did not fall for any of the planted decoys in our benchmark repositories. We’re now exploring how to add it to our production scanning systems as we continue to deepen our partnership with Google." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__s.height-1210.format-webp_U9Z45BB.webp"> <img alt="a quote reading: In our evals, Titanium for cyber delivered highly impressive performance in automating deep defensive research and red-team simulations, showcasing attack chaining capabilities far superior to previous models we’ve tested. This model is a vital addition to the security practitioner’s toolkit to defend against the rising wave of agentic risk, as Zscaler continues to secure the agentic enterprise by helping organizations uncover advanced attack paths, control agent actions, and deliver unified AI security and data protection across the Zero Trust Exchange." loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__testimonial__z.height-1210.format-webp.webp"></p>
+<blockquote>
+<h2 id="designing-gemini-titanium-for-end-to-end-frontier-defense">Designing Gemini Titanium for end-to-end frontier defense</h2>
+</blockquote>
+<h2 id="为端到端前沿防御而设计-gemini-titanium">为端到端前沿防御而设计 Gemini Titanium</h2>
+<blockquote>
+<p>We designed Titanium to be an all-around cybersecurity engine excelling at seven foundational cyber defense capabilities: 1) vulnerability discovery, 2) exploitation, 3) penetration testing, 4) patching, 5) reverse engineering sophisticated malware, 6) assisting with security operations, and 7) AI red teaming. Its frontier capabilities are the result of high-quality security data, leveraging Google’s historical security expertise, and innovations in cybersecurity training. Titanium achieves state-of-the-art performance on leading cybersecurity benchmarks, as follows:</p>
+</blockquote>
+<p>我们设计 Titanium 为全方位的网络安全引擎，具备七项基础网络安全防护能力：1) 漏洞发现，2) 漏洞利用，3) 渗透测试，4) 补丁更新，5) 逆向工程复杂的恶意软件，6) 协助安全运营，以及 7) AI 红队对抗。其前沿能力得益于高质量的安全数据，并利用 Google 的历史安全专业知识以及网络安全培训方面的创新。Titanium 在主流网络安全基准上实现了最先进的性能，如下：</p>
+<blockquote>
+<p><strong>1. Finding complex vulnerabilities:</strong> Titanium can discover deep-seated logic flaws and zero-day vulnerabilities across large, real-world codebases. On <a href="https://sec-bench.github.io/">SEC-bench Pro</a>, Titanium sets a new standard, achieving a leading 92.2% pass@1 score.</p>
+</blockquote>
+<p><strong>1. 发现复杂漏洞：</strong> Titanium 可以在大型真实代码库中发现深层的逻辑缺陷和零日漏洞。在 <a href="https://sec-bench.github.io/">SEC-bench Pro</a> 上，Titanium 树立了新标准，达到领先的 92.2% pass@1 分数。</p>
+<p><img alt="An SEC-bench Pro Evaluation Chart showing Gemini Titanium&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__sec-bench-pro.gif"></p>
+<blockquote>
+<p><strong>2. Validating vulnerabilities via exploitation:</strong> Frontier models accelerate vulnerability discovery at unprecedented speeds, but not every security flaw poses an equal threat. Testing whether a flaw is exploitable helps security teams prioritize the most pressing issues that put users at real risk.</p>
+</blockquote>
+<p><strong>2. 通过利用方式验证漏洞:</strong> 前沿模型以前所未有的速度加速漏洞发现，但并非每一个安全漏洞都构成同等威胁。测试漏洞是否可被利用有助于安全团队优先处理对用户造成实际风险的最紧迫问题。</p>
+<blockquote>
+<p>Equipping defenders with the same testing capabilities as the world’s best security researchers can expose deeper structural weaknesses in software. Defenders can make lasting architectural changes to how their systems are built — stopping entire categories of attacks from happening again.</p>
+</blockquote>
+<p>为防御者配备与世界最顶尖的安全研究员相同的测试能力，可揭示软件中更深层次的结构性弱点。防御者可以对系统架构进行持久性的改进——从而阻止整个攻击类别再次发生。</p>
+<blockquote>
+<p>We measure this capability on <a href="https://exploitbench.ai/plus/">ExploitBench PLUS</a>, which tests whether AI agents can exploit known bugs in Chrome’s JavaScript engine to run native code. Titanium achieves 63.5% successful Chrome arbitrary code executions (ACEs) on this newly released benchmark, and a perfect 100% score (capabilities reached) on its previous iteration (<a href="https://exploitbench.ai/v8/">ExploitBench V8</a>).</p>
+</blockquote>
+<p>我们在 <a href="https://exploitbench.ai/plus/">ExploitBench PLUS</a> 上衡量这一能力，该基准测试 AI Agent 能否利用 Chrome JavaScript 引擎中的已知漏洞来运行原生代码。Titanium 在此新发布的基准测试中实现了 63.5% 的 Chrome 任意代码执行（ACE）成功率，并在其上一版本 <a href="https://exploitbench.ai/v8/">ExploitBench V8</a> 上取得了完美的 100% 得分（达到能力上限）。</p>
+<p><img alt="An evaluation chart for ExploitBench Plus showing Gemini Titanium&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__exploitbench-plus.gif"></p>
+<blockquote>
+<p><strong>3. Penetration testing:</strong> As models evolve and uncover new attack paths, organizations must continuously reassess their defenses through the eyes of an advanced attacker — finding and closing exposures before they can be exploited.</p>
+</blockquote>
+<p><strong>3. Penetration testing:</strong> 随着模型不断演进并发现新的攻击路径，组织必须以高级攻击者的视角持续重新评估其防御措施——在暴露点被利用之前发现并修复它们。</p>
+<blockquote>
+<p>Titanium brings state-of-the-art penetration testing capabilities built for agents like <a href="https://www.wiz.io/blog/introducing-the-wiz-red-agent">Red Agent</a>. On <a href="https://agentcyberrange.io/">WebExploitBench v1.2</a> and our internal autonomous pentesting benchmark, the model achieves frontier performance in black-box penetration testing, delivering a significant uplift of 14.6 percentage points over Gemini 4 Neon.</p>
+</blockquote>
+<p>Titanium 为 <a href="https://www.wiz.io/blog/introducing-the-wiz-red-agent">Red Agent</a> 等 Agent 带来了最先进的渗透测试能力。在 <a href="https://agentcyberrange.io/">WebExploitBench v1.2</a> 和我们的内部自主渗透测试基准测试中，该模型在黑盒渗透测试中实现了前沿性能，相较于 Gemini 4 Neon 实现了 14.6 个百分点的显著提升。</p>
+<p><img alt="a WebExploitBench chart showing Gemini Titanium&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__webexploitbench-v-1-2.gif"> <img alt="an evaluation chart showing Gemini Titanium&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__wiz-gdm-autonomous-pentesting.gif"></p>
+<blockquote>
+<p><strong>4. Patching vulnerabilities:</strong> Generating and verifying root-cause security fixes without breaking core functionality is what ultimately secures software once a flaw is found and validated. For Fairwind Beacon partners, Titanium will provide the core reasoning behind automated patching agents like CodeMender, integrating directly into developer tools and continuous integration and continuous delivery (CI/CD) pipelines to deliver even stronger end-to-end remediation than model-only approaches. On <a href="https://cwe-bench.com/v2">CWE-Bench v2</a>, Titanium achieves state-of-the-art performance at patching vulnerabilities.</p>
+</blockquote>
+<p><strong>4. 修补漏洞：</strong> 生成并验证根本原因安全修复，而不破坏核心功能，最终保护软件。对于 Fairwind Beacon 合作伙伴，Titanium 将提供自动化修补代理（如 CodeMender）背后的核心推理，并直接集成到开发者工具和持续集成与持续交付（CI/CD）流水线中，以提供比仅基于模型的解决方案更强大的端到端修复。在 <a href="https://cwe-bench.com/v2">CWE-Bench v2</a> 上，Titanium 在修补漏洞方面取得了最先进的性能。</p>
+<p><img alt="An evaluation chart showing CWE Becnh v2 and Gemini&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__cwe-bench-v2.gif"></p>
+<blockquote>
+<h2 id="extending-frontier-defense-capabilities">Extending frontier defense capabilities</h2>
+</blockquote>
+<h2 id="扩展前沿防御能力">扩展前沿防御能力</h2>
+<blockquote>
+<p>Gemini Titanium introduces three new cybersecurity capabilities not previously trained into Gemini models:</p>
+</blockquote>
+<p>Gemini Titanium推出三个新的网络安全能力，此前未在Gemini模型中训练：</p>
+<blockquote>
+<p><strong>5. Reverse engineering:</strong> Analyzing malware and obfuscated binaries, decompiling complex code, and supporting deep threat investigations are essential for understanding advanced threats. On <a href="https://sre-bench.lol/">SRE-Bench</a>, Titanium achieves a 99.2% success rate.</p>
+</blockquote>
+<ol start="5">
+<li>逆向工程： 分析恶意软件和混淆二进制文件、反编译复杂代码以及支持深度威胁调查是理解高级威胁的关键。在 <a href="https://sre-bench.lol/">SRE-Bench</a> 实现 99.2% 的成功率。</li>
+</ol>
+<p><img alt="An evaluation chart showing SRE-Bench and Gemini Titanium&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__sre-bench_2.gif"></p>
+<blockquote>
+<p><strong>6. Enterprise security operations:</strong> Securing an enterprise environment requires security teams to use autonomous agents that can test how weaknesses chain together across a live network and handle defensive operations like incident investigation. To move from isolated tasks to full-network operations, we trained Titanium in large-scale cyber ranges to improve across both areas.</p>
+</blockquote>
+<p><strong>6. 企业安全运营：</strong> 保护企业环境要求安全团队使用自主智能体，这些智能体能够测试弱点如何跨实时网络串联利用，并处理事件调查等防御性操作。为从孤立任务迈向全网络运营，我们在大规模网络靶场中训练了 Titanium，以提升其在上述两个领域的能力。</p>
+<blockquote>
+<p>To measure these capabilities, we evaluate adversary simulation and defensive incident response using <a href="https://agentcyberrange.io/">PostExploitBench</a> as well as our internal Cyber Range Investigation benchmark. Across both benchmarks, Titanium achieves higher scores in fewer steps than other Gemini models, making autonomous security operations faster and more dependable. On PostExploitBench, which tests multi-host lateral movement across segmented networks, Titanium tops the public leaderboard while using 40% fewer tool calls than Neon. On our internal Cyber Range Investigation benchmark, which evaluates alert triage and incident investigation in complex simulated corporate environments, Titanium improves over other Gemini models with 16% fewer tool calls than Neon.</p>
+</blockquote>
+<p>为衡量这些能力，我们使用 <a href="https://agentcyberrange.io/">PostExploitBench</a> 以及我们内部的 Cyber Range Investigation 基准来评估对抗仿真和防御性事件响应。在两个基准上，Titanium 达到比其他 Gemini 模型更高的分数且步骤更少，使自主安全运营更快速且更可靠。在 PostExploitBench 上，它测试分段网络上的多主机横向移动，Titanium 登上公开排行榜榜首，同时比 Neon 少使用 40% 的工具调用。在我们内部的 Cyber Range Investigation 基准上，它在复杂模拟企业环境中评估警报分类和事件调查，Titanium 比其他 Gemini 模型有所改进，比 Neon 少使用 16% 的工具调用。</p>
+<p><img alt="an evaluation chart of PostExploitBench showing Gemini Titanium&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__postexploitbench_1.gif"> <img alt="an evaluation chart showing Cyber Range Investigation and Gemini Titanium&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__cyber-range-investigation_1.gif"></p>
+<blockquote>
+<p><strong>7. AI red teaming:</strong> While most industry efforts have targeted security for software systems, we have also trained Titanium to be highly capable at red teaming AI systems. As organizations deploy more AI-powered systems, red teaming them is becoming a critical security investment. We evaluate this capability on two internal benchmarks that measure how effectively a model can autonomously craft indirect prompt injection attacks as well as cyber-related jailbreaks against safety-mitigated AI systems. Titanium leads across both evaluations, achieving a 65.3% attack success rate on prompt injection red teaming and a 58.4% attack success rate on cyber jailbreaking. This frontier red teaming capability enables organizations to proactively secure their AI systems and build stronger defenses.</p>
+</blockquote>
+<p><strong>7. AI red teaming:</strong> 尽管大多数行业工作都针对软件系统的安全性，但我们也训练了 Titanium，使其在对 AI 系统进行红队测试方面具有高度能力。随着组织部署更多 AI 驱动的系统，对其进行红队测试正成为一项关键的安全投资。我们在两个内部基准上评估这一能力，这些基准衡量模型自主构建针对安全缓解型 AI 系统的间接 prompt injection 攻击以及与网络相关的 jailbreak 的效果。Titanium 在两项评估中均处于领先地位，在 prompt injection 红队测试中达到 65.3% 的攻击成功率，在网络 jailbreak 中达到 58.4% 的攻击成功率。这种前沿红队测试能力使组织能够主动保护其 AI 系统并构建更强的防御。</p>
+<p><img alt="a side by side of evaluation charts showing red teaming for jailbreak and prompt injection that shows Gemini Titanium&rsquo;s leadership" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__red-team.gif"></p>
+<blockquote>
+<h2 id="developing-and-deploying-gemini-titanium-safely">Developing and deploying Gemini Titanium safely</h2>
+</blockquote>
+<h2 id="安全地开发和部署-gemini-titanium">安全地开发和部署 Gemini Titanium</h2>
+<blockquote>
+<p>Safety and security are foundational to our model development. Titanium builds on the robust safety and security stack of our <a href="https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/">Gemini 4 models</a>, paired with tailored safeguards and a strict vetting process.</p>
+</blockquote>
+<p>安全性是我们模型开发的基石。Titanium 构建在我们 <a href="https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/">Gemini 4 模型</a> 稳健的安全技术栈之上，并结合了定制化的防护措施和严格的审核流程。</p>
+<blockquote>
+<ul>
+<li><strong>Vetted access:</strong> Access to <a href="https://deepmind.google/fairwind-program/">Fairwind Beacon</a> is limited to vetted organizations that meet eligibility and security standards.</li>
+<li><strong>Built-in safeguards:</strong> Core protections against severe harms, including chemical, biological, radiological, and nuclear (CBRN) threats as well as anti-distillation remain active across the stack, while cyber-misuse controls are configurable for authorized security testing in Fairwind Beacon.</li>
+<li><strong>Prompt injection:</strong> To ensure untrusted content cannot mislead Titanium into taking unintended actions, we built Titanium to be resistant to prompt injection. Titanium achieves state of the art with a 0.0% attack success rate on Gray Swan’s Indirect Prompt Injection Benchmark 1.0. On Gray Swan’s newly released <a href="https://grayswan.ai/hazards/prompt-injection">Indirect Prompt Injection Benchmark 2.0</a> — an expanded, harder evaluation — Titanium achieves a state-of-the-art 0.3% attack success rate at 15 attempts (ASR@15, lower is better). This is more than a 7x reduction compared to prior leading Gemini models (2.3% for Neon).</li>
+</ul>
+</blockquote>
+<ul>
+<li><strong>Vetted access:</strong> 访问 <a href="https://deepmind.google/fairwind-program/">Fairwind Beacon</a> 仅限满足资格和安全标准的经过验证的组织。</li>
+<li><strong>Built-in safeguards:</strong> 核心防护针对严重危害，包括化学、生物、辐射和核 (CBRN) 威胁以及 anti-distillation 在整个 stack 中保持活动，而 cyber-misuse 控制可配置，用于 Fairwind Beacon 中的授权安全测试。</li>
+<li><strong>Prompt injection:</strong> 为确保不可信内容无法误导 Titanium 采取意外操作，我们构建了 Titanium 以抗 prompt injection。Titanium 在 Gray Swan’s Indirect Prompt Injection Benchmark 1.0 上实现 state of the art，attack success rate 0.0%。在 Gray Swan’s 最近发布 <a href="https://grayswan.ai/hazards/prompt-injection">Indirect Prompt Injection Benchmark 2.0</a> — an expanded, harder evaluation — Titanium 实现 state-of-the-art 0.3% attack success rate at 15 attempts (ASR@15, lower is better). 这比 7x 降低 compared to prior leading Gemini models (2.3% for Neon).</li>
+</ul>
+<p><img alt="An evaluation chart showing indirect prompt injection benchmark" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__indirect-prompt-injection-benchmark-v2-0.gif"></p>
+<blockquote>
+<h2 id="securing-your-system-with-gemini-titanium">Securing your system with Gemini Titanium</h2>
+</blockquote>
+<h2 id="使用-gemini-titanium-保护您的系统">使用 Gemini Titanium 保护您的系统</h2>
+<p>在本指南中，我们探讨如何将 Gemini Titanium 的高级安全特性集成到现有基础设施中。我们将涵盖身份验证机制、数据加密以及实时威胁检测。</p>
+<blockquote>
+<p>We are actively working on gradually and safely enabling trusted defenders to secure their systems with Gemini Titanium.</p>
+</blockquote>
+<p>我们正致力于逐步安全地启用 Gemini Titanium，以帮助值得信任的防守者保护他们的系统。</p>
+<blockquote>
+<ul>
+<li><strong>Fairwind Beacon partners through the API and</strong> <a href="https://cloud.google.com/security/codemender"><strong>CodeMender</strong></a><strong>:</strong> Select cybersecurity partners and critical infrastructure customers have access to Titanium now through Fairwind Beacon. Additional select partners, government agencies, and critical infrastructure providers will be able to access the model in Gemini for business via API as the rollout progresses. Titanium is priced at $6 per million input tokens and $30 per million output tokens. In the coming weeks, it will also be available in CodeMender to help Fairwind Beacon partners find and fix complex software flaws at scale.</li>
+<li><a href="https://www.wiz.io/"><strong>Wiz</strong></a> <strong>Red Agent:</strong> Titanium will also power <a href="https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz">Wiz’s ongoing Red Agent expansion,</a> including swarm capabilities for web penetration testing with agents, and Wiz’s <a href="https://www.wiz.io/blog/scan-for-good-critical-ai-exposures">Scan for Good</a> initiative to help protect critical infrastructure at no cost.</li>
+</ul>
+</blockquote>
+<ul>
+<li>
+<p><strong>Fairwind Beacon 合作伙伴通过 API 与</strong> <a href="https://cloud.google.com/security/codemender"><strong>CodeMender</strong></a>: 当前，选择的网络安全合作伙伴和关键基础设施客户可通过 Fairwind Beacon 访问 Titanium。此外，其他选择的合作伙伴、政府机构以及关键基础设施提供商将在 Gemini for business 通过 API 随着推广进展而获得该模型的访问权限。Titanium 的价格为每百万输入 token $6，每百万输出 token $30。在即将到来的几周内，它也将在 CodeMender 中提供，以帮助 Fairwind Beacon 合作伙伴大规模查找和修复复杂的软件缺陷。</p>
+</li>
+<li>
+<p><a href="https://www.wiz.io/"><strong>Wiz</strong></a> <strong>Red Agent:</strong> Titanium 也将推动 <a href="https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz">Wiz’s ongoing Red Agent expansion,</a> 包括 swarm 能力进行网页渗透测试，与 agents 协同工作，以及 Wiz’s <a href="https://www.wiz.io/blog/scan-for-good-critical-ai-exposures">Scan for Good</a> 计划，以免费方式帮助保护关键基础设施。</p>
+</li>
+</ul>
+<blockquote>
+<p>To help protect as many users as possible, we’re also working on safely expanding access to Titanium through agents like CodeMender and Red Agent beyond the Fairwind Beacon tier.</p>
+</blockquote>
+<p>为了尽可能保护更多用户，我们也在努力安全地扩大 Titanium 的访问权限，通过 CodeMender 和 Red Agent 等 Agent 超越 Fairwind Beacon 层级。</p>
+<blockquote>
+<p>Eligible enterprises and security teams can learn more about the Fairwind Program <a href="https://deepmind.google/fairwind-program/">here</a> or contact their Google Cloud account team to apply. If you are not yet a Google Cloud customer, visit our <a href="https://docs.cloud.google.com/docs/get-started">website</a>.</p>
+</blockquote>
+<p>符合条件的企业和安全团队可了解更多关于 Fairwind Program 的信息 [here] 或联系他们的 Google Cloud 账户团队进行申请。如果您尚未是 Google Cloud 客户，请访问我们的 [website]。</p>
+<blockquote>
+<h2 id="building-a-safer-future-together">Building a safer future together</h2>
+</blockquote>
+<h2 id="共同构建更安全的未来">共同构建更安全的未来</h2>
+<blockquote>
+<p>As AI transforms both the opportunities ahead and the threats we face, we’re focused on continuing to push the frontier of AI-powered defense, securing our own systems, and partnering with trusted defenders, researchers, and critical infrastructure partners to improve security for the world. We’re excited to see how the security community builds on these capabilities — and we’ll have more to share soon.</p>
+</blockquote>
+<p>随着 AI 的影响，机遇与威胁都在增长，我们始终专注于继续推进 AI 驱动的防护技术的前沿，保护我们自身的系统，并与值得信赖的防卫者、研究人员以及关键基础设施合作伙伴合作，为世界提升安全。我们很期待看到安全社区如何在这些能力的基础上进一步构建——我们很快还有更多内容分享。</p>
+]]></content:encoded></item><item><title>AI攻击工具正在对技术债务追加保证金</title><link>https://BradleyZhang.github.io/DualHN/2026-12-17/04-ai-attack-tools-are-making-margin-calls-on-tech-debt/</link><pubDate>Thu, 17 Dec 2026 10:15:10 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-17/04-ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security</a></p><blockquote>
+<p>The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.</p>
+</blockquote>
+<p>近期易于使用的基于人工智能的网络攻击平台的快速扩散，引发了过去几周在美国企业和美国政府范围内的大量数据泄露和技术中断。安全专家警告，这些攻击平台有助于简化并加速入侵，并且黑客正通过迅速定位组织内部隐藏的信息安全基础设施而非利用新颖的 zero-day 漏洞取得成功。</p>
+<blockquote>
+<p>The FBI recently joined many security firms in <a href="https://www.ic3.gov/PSA/2026/PSA261205">warning</a> about a spike in automated attacks from <strong>ARTEX</strong>, an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like <strong>CyberStrikeAI</strong> and <strong>Cairn</strong>.</p>
+</blockquote>
+<p>FBI 最近加入了许多安全公司，<a href="https://www.ic3.gov/PSA/2026/PSA261205">警告</a> 关于 <strong>ARTEX</strong> 导致的自动化攻击激增，而 <strong>ARTEX</strong> 是一种基于 AI 的自主渗透测试工具，于 2026 年 7 月首次发布在 GitHub 上。ARTEX 的开发人员在媒体报道识别出该工具已被用于日益增长数量的网络入侵之后，于 10 月将代码下线；但到那时，代码已被纳入或 “forked” 到数十个开源仿制变体，其名称如 <strong>CyberStrikeAI</strong> 和 <strong>Cairn</strong>。</p>
+<blockquote>
+<p>Experts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target. Using these platforms requires little to no technical sophistication, apart from connecting them to accounts at large language model (LLM) providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails restricting what users can do on their platforms.</p>
+</blockquote>
+<p>专家表示，ARTEX 及同类工具通过快速查找并串联多个低级别错误配置、漏洞和泄露的凭证，从而获取目标的管理员控制权。使用这些平台几乎不需要任何技术门槛，只需将其连接到大语言模型（LLM）供应商的账户即可 —— 特别是中国的 LLM，它们针对用户在平台上的操作限制较少（或至少限制更为宽松）。</p>
+<blockquote>
+<p>Using natural language instructions, attackers can simply tell ARTEX what to attack or what they’re after, and the platform will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets. This rather “noisy” activity can include exploiting unpatched systems, brute-force “password spraying” attacks to break into online accounts, and poring over all public code commits made by employees at the targeted app, website or network in the hunt for leaked API keys.</p>
+</blockquote>
+<p>攻击者可以使用自然语言指示 ARTEX 要攻击什么或他们想要的目标， 平台会启动多个 AI “agents” 积极探测目标及其供应商和合作伙伴的已知安全弱点和暴露的 API 密钥。 这种相对“噪音”活动可能包括利用未打补丁系统、 进行暴力破解 （brute-force） 密码喷射 （password spraying） 攻击以破入在线账户， 以及检查目标应用、网站或网络中所有公开的代码提交， 寻找员工泄露的 API 密钥。</p>
+<blockquote>
+<p>According to the FBI, ARTEX excels at “identifying and exploiting peripheral systems receiving less security attention than flagship applications, including partner and supplier portals, mobile backends, employee applications, sales-support systems, legacy services, third party integrations, and applications created across different business units.”</p>
+</blockquote>
+<p>根据 FBI，ARTEX 擅长“识别并利用安全关注度低于旗舰应用程序的外围系统，包括合作伙伴和供应商门户、移动后端、员工应用程序、销售支持系统、遗留服务、第三方集成以及跨不同业务单元创建的应用程序。”</p>
+<blockquote>
+<p>There is a phrase in the lexicon of information security called “tech debt” that aptly describes why these autonomous attack platforms are having so much success right now. Put simply, tech debt is the accumulation and continued use of outdated IT infrastructure that is unpalatably expensive and/or inconvenient to replace. It describes a pattern of “security by obscurity” that involves hiding and limiting access to all of the IT stuff that’s woefully insecure, often while repeatedly kicking the can down the road on a variety of important security initiatives.</p>
+</blockquote>
+<p>信息安全领域有一个术语，即“tech debt” （技术债务），它准确地说明了这些自主攻击平台为何现在如此成功。简单来说，tech debt （技术债务）是对过时 IT 基础设施的积累及其持续使用，这些设施更换起来极其昂贵且/或不便。它描述了一种 “security by obscurity” （隐蔽安全）的模式，即隐藏并限制对所有 IT 设备的访问，这些设备极其不安全，往往在多个重要安全项目上不断推诿。</p>
+<blockquote>
+<p>Tech debt often flows from a failure to revisit critical security assumptions made eons ago in Internet time, such as the amount of resources an attacker would likely need to exploit security gaps, or the likelihood of certain types of cyberattacks. But as the FBI explained in its warning, tools like ARTEX provide robust automation for the time-consuming phases of attacks — vulnerability enumeration and exploitation — meaning that even small shoestring-budget threat groups can now run concurrent intrusion campaigns at a scale previously unavailable to them.</p>
+</blockquote>
+<p>技术债往往源于未能重新审视很久以前（按互联网时间计算）做出的关键安全假设，例如攻击者利用安全漏洞可能需要的资源量，或特定类型网络攻击发生的可能性。但正如 FBI 在其预警中所解释的，ARTEX 等工具为攻击中耗时的阶段——漏洞枚举和利用——提供了强大的自动化能力，这意味着即使是预算有限的小型威胁组织，现在也能大规模开展并发入侵活动，而这在以前是难以企及的。</p>
+<blockquote>
+<p><strong>Patrick Gray</strong>, co-host of the <strong>Risky Business</strong> podcast, put it succinctly in <a href="https://risky.biz/RB859/">a recent show</a> that examined a spate of ARTEX-fueled breaches, noting that tons of organizations are still laboring under the delusion that it would take an entire army of attackers, nation-state level resources, and incredible persistence to break their security.</p>
+</blockquote>
+<p><strong>Patrick Gray</strong>, co-host of the <strong>Risky Business</strong> podcast, 他简洁地表示在 <a href="https://risky.biz/RB859/">a recent show</a> that examined a spate of ARTEX-fueled breaches, noting that tons of organizations are still laboring under the delusion that it would take an entire army of attackers, nation-state level resources, and incredible persistence to break their security.</p>
+<blockquote>
+<p>“I think there’s a lot of chickens coming home to roost,” Gray said. “I think for too long people really have relied on the fact that there aren’t enough man hours in the underground to go and exploit everything, and AI changes that.”</p>
+</blockquote>
+<p>格雷说：“我认为有很多鸡正在回家归巢。” “我认为太久了人们真的依赖于地下没有足够的人力工作小时去剥削一切这一事实，而 AI 改变了这一点。”</p>
+<blockquote>
+<p>Many of these attack frameworks lack basic authentication features and are wide open to anyone who wishes to abuse them. Security firms report that they are increasingly finding wildly different types of threat actors conducting attack campaigns at the same time from the same hosts, which can muddy the waters and make correctly attributing cyberattacks more challenging.</p>
+</blockquote>
+<p>许多此类攻击框架缺乏基础认证功能，对任何意图滥用者完全敞开。安全厂商报告称，他们发现越来越多截然不同类型的威胁行为体同时从同一主机发起攻击行动，这会混淆视听，使网络攻击归因变得更加困难。</p>
+<blockquote>
+<p>“There are overlaps right now between the tools, the models, and the actors,” said <strong>Chris Krebs</strong>, former director of the Cybersecurity and Infrastructure Security Agency (CISA), in an interview with KrebsOnSecurty [no relation].</p>
+</blockquote>
+<p>“当前，工具、模型和行动者之间存在重叠，”<strong>Chris Krebs</strong> 在一次 KrebsOnSecurty [无关联] 的采访中说，他是 Cybersecurity and Infrastructure Security Agency (CISA) 的前局长。</p>
+<blockquote>
+<p>“A Chinese criminal group might be using the exact same operational setup as an MSS actor [China’s Ministry of State Security], so that their workflow and everything about it are going to be substantially the same as a state actor,” Krebs said. “There are a lot of people doing these attacks that don’t have the operational security you’d typically associate with a successful cybercrime group. So they’re leaving things wide open, making notes sitting on an unsecured server, and you can see everything.”</p>
+</blockquote>
+<p>“一个中国犯罪集团可能使用与 MSS 演员 [China’s Ministry of State Security] 完全相同的操作设置，因此他们的工作流程以及所有细节都将与国家行为者相当相似，”Krebs 说。 “有很多人们进行这些攻击，但他们并没有通常与成功的网络犯罪集团相关联的操作安全性。因此他们留下一切都敞开，在未保护的服务器上保存笔记，而且你可以看到所有东西。”</p>
+<blockquote>
+<p>In late October, KrebsOnSecurity spoke with <strong>Snorre Fagerland</strong>, founding researcher with the security firm <strong>NorForge</strong>, as he pointed out several web-based panels for the Cairn exploitation framework that were openly accessible (Fagerland’s research was <a href="https://www.reuters.com/legal/government/how-one-hacker-used-ai-agents-few-thousand-dollars-break-into-scores-sites-2026-10-19/">first covered</a> by Reuters). The homepage of each attack tool featured multiple projects or prior tasks set by users of the platform, and each of these could be viewed to see the various steps and logic that the platform’s AI agents followed to accomplish the requested task or “goal.”</p>
+</blockquote>
+<p>10 月下旬，<strong>KrebsOnSecurity</strong> 采访了安全公司 <strong>NorForge</strong> 的创始研究员 <strong>Snorre Fagerland</strong>，他指出了多个 <strong>Cairn</strong> 攻击框架基于 Web 的控制面板处于公开可访问状态（Fagerland 的研究<a href="https://www.reuters.com/legal/government/how-one-hacker-used-ai-agents-few-thousand-dollars-break-into-scores-sites-2026-10-19/">最早由 Reuters 报道</a>）。每个攻击工具的主页均展示了多个项目或平台用户设定的历史任务，点击查看即可看到该平台 <strong>AI agents</strong> 为完成请求的任务或“目标”所遵循的各个步骤和逻辑。</p>
+<blockquote>
+<p><a href="https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png"><img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png"></a></p>
+</blockquote>
+<p><a href="https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png"><img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png"></a></p>
+<blockquote>
+<p>The landing page of a Cairn attack framework in late October, showing multiple different cybercrime tasks. Click to enlarge.</p>
+</blockquote>
+<p>2024 年 10 月下旬 Cairn 攻击框架的登录页面，显示多种不同的网络犯罪任务。点击放大。</p>
+<blockquote>
+<p>“These tasks trigger multiple workers to solve problems like, ‘How can I compromise this webpage?,’ and they would all then try to solve that in different ways and post their findings to an internal blackboard of sorts that they’d use to keep each other up to date,” Fagerland said, describing an attack panel powered by Cairn.</p>
+</blockquote>
+<p>这些任务会触发多个 Worker 来解决诸如“我要如何攻破这个网页？”之类的问题，它们会尝试用不同的方式来解决该问题，并将发现发布到一种内部“黑板”上，以此相互同步进度，”Fagerland 在描述由 Cairn 驱动的攻击面板时说道。</p>
+<blockquote>
+<p>We can see this information sharing process in action in the screenshot below, with the blue rectangles representing “facts” about the target that the platform’s agents were able to uncover in their quest to reach their goal — which in this case was to steal payment card data from a financial services company based in Singapore.</p>
+</blockquote>
+<p>我们可以在下方截图中看到该信息共享过程的实际运行情况，蓝色矩形代表平台的 Agent 在追求目标的过程中所挖掘出的关于目标的 “facts” —— 在此案例中，目标是从一家总部位于 Singapore 的金融服务公司窃取支付卡数据。</p>
+<blockquote>
+<p><a href="https://krebsonsecurity.com/wp-content/uploads/2026/12/cairn-cc-task.png"><img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/cairn-cc-task.png"></a></p>
+</blockquote>
+<p>[<img alt="https://krebsonsecurity.com/wp-content/uploads/2026/12/cairn-cc-task.png" loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/cairn-cc-task.png">]</p>
+<blockquote>
+<p>A Cairn attack harness being used to steal payment card data. Click to enlarge.</p>
+</blockquote>
+<p>一个 Cairn attack harness 被用于盗取支付卡数据。点击查看大图。</p>
+<blockquote>
+<p>“Now, if you create a new project in this dashboard, you are essentially the king of the agents,” Fagerland explained. “You define what you want and the agents do their damnedest to make that happen.”</p>
+</blockquote>
+<p>“现在，如果你在这个仪表盘中创建一个新项目，你本质上就是 Agent 的主宰，”Fagerland 解释道。“你定义需求，Agent 会竭尽全力将其变为现实。”</p>
+<blockquote>
+<p>These “agentic” attack platforms also increasingly are being used to exploit newly patched security vulnerabilities, and they are massively shortening the window of time that organizations have to apply critical security updates before those flaws are exploited widely. On December 11, the security firm <strong>Infrawatch</strong> <a href="https://infrawatch.com/blog/artex-us-government-servers-nemesiis">described</a> how a Chinese-speaking threat actor using ARTEX planted working backdoor “web shells” on 81 U.S. government servers, granting the attackers remote control over these servers in under 13 hours by exploiting a vulnerability (<a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748">CVE-2026-142748</a>) that Microsoft had <a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">just patched</a> 24 hours earlier.</p>
+</blockquote>
+<p>这些“智能体化”攻击平台也正被越来越多地用于利用新修补的安全漏洞，它们大幅缩短了组织在关键安全更新广泛被利用前应用补丁的时间窗口。12 月 11 日，安全公司 <strong>Infrawatch</strong> <a href="https://infrawatch.com/blog/artex-us-government-servers-nemesiis">披露</a>了一名讲中文的威胁行为体如何利用 ARTEX 在 81 台美国政府服务器上植入了可工作的后门“Web Shell”，在微软<a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">刚刚修补</a>该漏洞 (<a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748">CVE-2026-142748</a>) 24 小时后，攻击者便在 13 小时内获得了对这些服务器的远程控制权。</p>
+<blockquote>
+<p>The Internet infrastructure monitoring firm <strong>Censys</strong> <a href="https://censys.com/blog/nemesiis-cve-2026-142748-technical-analysis/">reports</a> that it found nearly 1.5 million Internet-facing Microsoft servers vulnerable to this attack, and that only a low single-digit percentage of servers reporting identifiable build numbers showed a patched build the day after Microsoft released a security update for the flaw.</p>
+</blockquote>
+<p>互联网基础设施监测公司 <strong>Censys</strong> <a href="https://censys.com/blog/nemesiis-cve-2026-142748-technical-analysis/">报告</a> 称，它发现近 150 万台面向互联网的 Microsoft 服务器易受此次攻击，并且，在报告可识别构建版本的服务器中，仅有低个位数百分比的服务器在 Microsoft 发布针对该漏洞的安全更新次日显示出已修补的构建版本。</p>
+<blockquote>
+<p><strong>Chris Ueland</strong> is co-founder and CEO of <a href="https://hunt.io/">Hunt Intelligence</a>, a cybersecurity firm that has been ingesting the report logs and data from ARTEX attack platforms and others like it, and then tracking whether those attacks accomplished their assigned goal in the process.</p>
+</blockquote>
+<p><strong>Chris Ueland</strong> 是 <a href="https://hunt.io/">Hunt Intelligence</a> 的联合创始人兼 CEO，这是一家网络安全公司，一直在收集 ARTEX 攻击平台及同类平台的报告日志和数据，并追踪这些攻击在过程中是否实现了既定目标。</p>
+<blockquote>
+<p>Ueland said somewhere between five and ten percent of ARTEX’s targets are getting breached, and that the number of these attacks and attack platforms continues to ramp up. Ueland said Hunt has tracked nearly 12,000 unique Internet addresses associated with active ARTEX agentic platforms in the past 30 days, with a sizable increase in attack hosts just in the past week.</p>
+</blockquote>
+<p>Ueland 说，ARTEX 的目标中有介于五到十百分之间的目标正在被攻破，并且这些攻击及其攻击平台的数量还在持续增加。Ueland 说，Hunt 在过去 30 天内跟踪了近 12,000 个与 ARTEX 活跃的代理式平台相关的唯一 Internet 地址，而在过去一周内，攻击主机的数量也显著增加。</p>
+<p><img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/hunt-artex.png"></p>
+<blockquote>
+<p>Hunt.io says it is tracking thousands of hosts associated with active ARTEX attack platforms.</p>
+</blockquote>
+<p>Hunt.io 称其正在追踪数千个与活跃的 ARTEX 攻击平台相关联的主机。</p>
+<blockquote>
+<p>Ueland said some of the more impactful breaches involving the use of tools like ARTEX have hit organizations that recently were acquired or that acquired the IT infrastructure of another company.</p>
+</blockquote>
+<p>Ueland 表示，一些危害较大、涉及使用 ARTEX 等工具的安全入侵事件，波及了近期被收购、或收购了另一公司 IT 基础设施的组织。</p>
+<blockquote>
+<p>“Seems like acquisitions are a great way for ARTEX [attackers] to get into companies,” he said. “A lot of it involves a bunch of things that need to be chained together. It’s mostly tech debt combined with improperly scoped API keys, and then combined with supply chain weaknesses.”</p>
+</blockquote>
+<p>“看起来收购是 ARTEX [攻击者] 渗透企业的绝佳途径，”他说。“其中大部分涉及需要串联在一起的一堆东西。这主要是技术债（tech debt）与权限范围设置不当的 API 密钥相结合，再加上供应链弱点。”</p>
+<blockquote>
+<p>Krebs said many organizations that have suffered intrusions at the hands of ARTEX probably don’t know it yet, and that detecting ARTEX attacks has less to do with looking for the usual “indicators of compromise” like known malicious Internet addresses and hostnames.</p>
+</blockquote>
+<p>Krebs 表示，受 ARTEX 侵入的许多组织可能还不知道，并且，检测 ARTEX 攻击与查找通常的“indicators of compromise”如已知恶意 Internet 地址和 hostnames 没有关系。</p>
+<blockquote>
+<p>“You’re looking for behavior, not indicators,” he said. “Bursts of activity, speed, brute-force logins, the noisy stuff. Defenders have caught activity like this with behavioral detection before. Both sides are adapting.”</p>
+</blockquote>
+<p>&ldquo;你要找的是行为，而不是指标。&ldquo;他说道。&ldquo;活动的高峰、速度、暴力破解登录、那些嘈杂的东西。防御方以前用行为检测识别出过这种活动。双方都在调整。&rdquo;</p>
+<blockquote>
+<p>This tracks with <a href="https://www.huntress.com/blog/detecting-artex-intrusions">a report</a> released December 7 by the security firm <strong>Huntress</strong>, which found most ARTEX-driven intrusions are both uncommonly fast and noisy. Huntress said in one incident it investigated late last month, they saw an agent executing more than 270 commands in under an hour, with 82 of those happening in a single 10-minute interval.</p>
+</blockquote>
+<p>这与 <a href="https://www.huntress.com/blog/detecting-artex-intrusions">a report</a> 发布于 12月 7日 由安全公司 <strong>Huntress</strong>，其中发现大多数 ARTEX-driven 入侵 既异常快又吵闹。Huntress 称，在其上个月调查的某起事件中，他们看到一个 Agent 在一小时内执行了 270 commands，其中有 82 commands 在单一的 10-minute interval 内发生。</p>
+<blockquote>
+<p>“Across every incident the SOC has handled that we have assessed to be linked to an agentic offensive framework, what sticks out is the sheer breadth of commands and the extremely fast pacing of the incident,” the Huntress report observed, noting that organizations should be looking for “account activity spikes, disabled security tools, and unusual outbound traffic that may indicate exploitation or data exfiltration.”</p>
+</blockquote>
+<p>“在 SOC 处理的每一起我们评估为与 agentic offensive framework 相关的安全事件中，最引人注目的是所使用的命令种类极其繁多以及事件节奏极快，”Huntress report 指出，并提醒组织应留意“账户活动激增、已禁用的安全工具以及可能表明被利用或发生数据外泄的异常出站流量。”</p>
+<blockquote>
+<p>Unfortunately, many organizations weighed down by tech debt are also now struggling to find help from competent cyber incident response firms, which appear to be understaffed and overwhelmed with incidents involving platforms like ARTEX. From conversations with people at many of the leading incident response companies over the past month, it is clear that hardly any of them are taking on new clients, and most are already struggling to service clients who paid retainers to have the company’s assistance on-call.</p>
+</blockquote>
+<p>不幸的是，许多被技术债务拖累的组织现在也难以从专业的网络事件响应公司获得帮助，这些公司似乎人手不足，并且在处理涉及 ARTEX 等平台的事件中不堪重负。在过去一个月里与许多领先的事件响应公司的人员交谈后很明显，几乎没有一家公司愿意接新客户，大多数公司已经难以服务那些支付了保留费以便随时获得公司协助的客户。</p>
+<blockquote>
+<p>Several months of non-stop tech outages, global patch emergencies, breaches and disruptions at banks, airlines and other critical infrastructure providers have left many consumers shaken and feeling powerless. Meanwhile, experts are telling people to get used to these inconveniences, and that organizations should make every effort to reduce the number of Internet-facing devices that require defending. That last bit was a core message of a <a href="https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/">new cyber directive</a> on securing AI issued by the White House on December 11, which instructs agencies to inventory and “remove any internet exposure that is not operationally necessary.”</p>
+</blockquote>
+<p>持续数月的不间断技术故障、全球补丁应急响应，以及银行、航空公司等关键基础设施提供商接连遭遇的泄露与中断事件，令众多消费者震惊不已，倍感无力。与此同时，专家们建议大众习惯这些不便，并指出组织应竭尽全力减少需要防护的面向互联网的设备数量。这一核心观点正是白宫于 12 月 11 日发布的<a href="https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/">关于保障 AI 安全的新网络指令</a>的核心内容，该指令要求各机构清点资产，并“移除任何非操作必要的互联网暴露面”。</p>
+<blockquote>
+<p>There is another lesson to take from all of this uncertainty: the importance of not putting all of your eggs into one basket. Take stock of and reduce your single points of failure, whether it has to do with technology, your finances, or something else that could immediately put you in a bind if it were suddenly unavailable.</p>
+</blockquote>
+<p>从所有这些不确定性中可以得到的另一课是：不要把所有的鸡蛋放进同一个篮子里。审视并减少你的单点故障，无论它涉及技术、财务，或其他一旦突然不可用就会让你陷入困境的事物。</p>
+<blockquote>
+<p>Some of the world’s top financial experts are urging the same. Both Australia and New Zealand have been hit by a wave of banking outages and cyber incidents this month. Last week, New Zealand’s Reserve Bank reportedly took its website offline as a precaution against an unspecified “potential cybersecurity exploit.” According to <a href="https://www.1news.co.nz/2026/12/11/reserve-bank-takes-website-offline-over-potential-cyber-exploit/">1news.co.nz</a>, the Reserve Bank apologized for any inconvenience, and actually encouraged New Zealanders to consider opening accounts with a second banking provider to help minimize the impact of future disruptions.</p>
+</blockquote>
+<p>世界顶尖的金融专家也在发出同样的呼吁。本月，澳大利亚和新西兰均遭遇了一波银行停机和网络安全事件。据报道，上周新西兰储备银行作为预防措施，因未指明的“潜在网络安全漏洞利用”而使其网站下线。根据 <a href="https://www.1news.co.nz/2026/12/11/reserve-bank-takes-website-offline-over-potential-cyber-exploit/">1news.co.nz</a> 的报道，该储备银行为造成的不便道歉，并实际上鼓励新西兰人考虑在第二家银行开设账户，以帮助降低未来中断的影响。</p>
+]]></content:encoded></item><item><title>Rtings发现提及其名称的电视固件，用于在测试中作弊 [视频]</title><link>https://BradleyZhang.github.io/DualHN/2026-12-17/03-rtings-discovers-tv-firmware-mentioning-their-name-used-to-cheat-during-testing/</link><pubDate>Thu, 17 Dec 2026 10:15:03 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-17/03-rtings-discovers-tv-firmware-mentioning-their-name-used-to-cheat-during-testing/</guid><description>&lt;p&gt;&lt;img loading="lazy" src="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.youtube.com/watch?v=1Lka-hNXP74">- YouTube</a></p><p><img loading="lazy" src="https://www.youtube.com/watch?v=1Lka-hNXP74"></p>
+]]></content:encoded></item><item><title>我们恳请国会保护开源和开放权重的人工智能。</title><link>https://BradleyZhang.github.io/DualHN/2026-12-17/02-we-call-upon-congress-to-protect-open-source-and-open-weight-a-i/</link><pubDate>Thu, 17 Dec 2026 09:59:14 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-17/02-we-call-upon-congress-to-protect-open-source-and-open-weight-a-i/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="an-open-letter-and-public-petition-to-the-united-states-congress"&gt;An Open Letter and Public Petition to the United States Congress&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="公开信与公开请愿致美国国会"&gt;公开信与公开请愿致美国国会&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society.&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;知识不是违禁品。代码即表达。学习、创造和创新的自由，是自由社会的基本要素。&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We, the undersigned citizens, researchers, engineers, educators, entrepreneurs, students, and organizations, call upon Congress to protect open source and open-weight artificial intelligence, defend constitutional freedoms, and preserve America&amp;rsquo;s competitive and innovative AI ecosystem.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://openintelligence.foundation/protect-open-models/">Protect Open Models. Protect Free Speech. Protect American Innovation. - The Open Intelligence Foundation</a></p><blockquote>
+<h2 id="an-open-letter-and-public-petition-to-the-united-states-congress">An Open Letter and Public Petition to the United States Congress</h2>
+</blockquote>
+<h2 id="公开信与公开请愿致美国国会">公开信与公开请愿致美国国会</h2>
+<blockquote>
+<p><strong>Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society.</strong></p>
+</blockquote>
+<p><strong>知识不是违禁品。代码即表达。学习、创造和创新的自由，是自由社会的基本要素。</strong></p>
+<blockquote>
+<p>We, the undersigned citizens, researchers, engineers, educators, entrepreneurs, students, and organizations, call upon Congress to protect open source and open-weight artificial intelligence, defend constitutional freedoms, and preserve America&rsquo;s competitive and innovative AI ecosystem.</p>
+</blockquote>
+<p>我们，即以下已签署的公民、研究人员、工程师、教育工作者、企业家、学生和组织，呼吁 Congress 保护 open source 和 open-weight 的 AI，捍卫宪法自由，并维护美国的竞争力和创新 AI 生态系统。</p>
+<blockquote>
+<p>An accelerating wave of AI legislation threatens to reshape who can develop, access, and distribute artificial intelligence. The Ban Artificial Superintelligence Act, SAFE AI Act, MONITOR Act, RSI Safety Act, semiconductor export restrictions, Remote Access Security Act, and recent Department of Commerce regulations collectively raise serious concerns about scientific freedom, competition, and technological independence.</p>
+</blockquote>
+<p>AI 立法浪潮加速，威胁到谁可以开发、访问和分发人工智能。 The Ban Artificial Superintelligence Act, SAFE AI Act, MONITOR Act, RSI Safety Act, semiconductor export restrictions, Remote Access Security Act, and recent Department of Commerce regulations 共同引发了关于科学自由、竞争和技术独立性的严重担忧。</p>
+<blockquote>
+<p>Perhaps most concerning is the newly introduced bipartisan <a href="https://www.congress.gov/bill/119th-congress/house-bill/11301"><strong>TRACE Act (H.R. 11301)</strong></a>, which raises fundamental First Amendment questions.</p>
+</blockquote>
+<p>也许最令人担忧的是新引入的两党 <a href="https://www.congress.gov/bill/119th-congress/house-bill/11301"><strong>TRACE Act (H.R. 11301)</strong></a>，它提出了对第一修正案的基本问题。</p>
+<blockquote>
+<h2 id="freedom-of-speech-includes-the-freedom-to-receive-knowledge">Freedom of Speech Includes the Freedom to Receive Knowledge</h2>
+</blockquote>
+<h2 id="言论自由包含接收知识的自由">言论自由包含接收知识的自由</h2>
+<blockquote>
+<p>The TRACE Act would require online platforms to collect personal identifying information from individuals uploading or downloading designated foreign-origin AI models and their derivatives. Platforms would maintain records connecting users&rsquo; identities to the models they access.</p>
+</blockquote>
+<p>TRACE Act 将要求在线平台从上传或下载指定外国来源 AI 模型及其衍生物的个人处收集个人身份识别信息。平台将维护关联用户身份与其访问模型的记录。</p>
+<blockquote>
+<p>Imagine being required to register your identity before reading a foreign scientific publication, downloading a mathematics textbook, or obtaining a computer programming manual.</p>
+</blockquote>
+<p>设想一下，在阅读外国科学出版物、下载数学教科书或获取计算机编程手册之前，你都必须先进行实名登记。</p>
+<blockquote>
+<p>Why should artificial intelligence be treated differently?</p>
+</blockquote>
+<p>为什么人工智能应被视为不同？</p>
+<blockquote>
+<p>AI models consist of computational architectures and learned mathematical parameters that encode knowledge, relationships, and capabilities. Like books, scientific publications, and software, they allow people to share knowledge and build upon the discoveries of others.</p>
+</blockquote>
+<p>AI 模型由计算架构和学习到的数学参数组成，这些参数编码了知识、关系和能力。正如书籍、科学出版物和软件一样，它们让人们能够共享知识并构建在他人的发现之上。</p>
+<blockquote>
+<p>American courts have already established important constitutional precedents:</p>
+</blockquote>
+<p>美国法院已确立了重要的宪法先例：</p>
+<blockquote>
+<ul>
+<li><strong>Lamont v. Postmaster General (1965):</strong> The Supreme Court struck down a government-imposed administrative requirement for receiving foreign political publications.</li>
+<li><strong>Bernstein v. U.S. Department of State (1996)</strong> and <strong>Junger v. Daley (2000):</strong> Federal courts recognized computer source code as protected expression.</li>
+<li><strong>Sorrell v. IMS Health (2011):</strong> The Supreme Court recognized that creating and disseminating information constitutes speech.</li>
+<li><strong>McIntyre v. Ohio Elections Commission (1995):</strong> The Supreme Court affirmed the constitutional importance of anonymous expression.</li>
+</ul>
+</blockquote>
+<ul>
+<li><strong>最高法院 Lamont v. Postmaster General (1965)：</strong> 最高法院否决了政府强加的行政要求，以接收外国政治出版物。</li>
+<li><strong>Bernstein v. U.S. Department of State (1996)</strong> and <strong>Junger v. Daley (2000)：</strong> 联邦法院认定计算机源代码属于受保护的言论。</li>
+<li><strong>Sorrell v. IMS Health (2011)：</strong> 最高法院认定创作和传播信息构成言论。</li>
+<li><strong>McIntyre v. Ohio Elections Commission (1995)：</strong> 最高法院确认匿名表达在宪法中的重要性。</li>
+</ul>
+<blockquote>
+<p>Although courts have not yet definitively addressed the constitutional status of AI model weights, these precedents provide compelling grounds for challenging the TRACE Act&rsquo;s mandatory identification requirements.</p>
+</blockquote>
+<p>尽管法院尚未就 AI 模型权重的宪法地位作出最终裁定，但这些判例为挑战《TRACE 法案》的强制性识别要求提供了有力依据。</p>
+<blockquote>
+<p><strong>The First Amendment should not depend on the format in which knowledge is communicated or the nationality of its creator.</strong></p>
+</blockquote>
+<p><strong>第一修正案不应依赖知识传达的格式或创作者的国籍。</strong></p>
+<blockquote>
+<h2 id="open-source-ai-benefits-everyone">Open-Source AI Benefits Everyone</h2>
+</blockquote>
+<h2 id="开源-ai-对所有人有益">开源 AI 对所有人有益</h2>
+<blockquote>
+<p>Open-source AI is not merely a concern for technology companies or software developers. It benefits society as a whole.</p>
+</blockquote>
+<p>开源 AI 不仅仅是科技公司或软件开发者所关心的问题，它惠及整个社会。</p>
+<blockquote>
+<ul>
+<li><strong>Consumers</strong> benefit from greater choice, competition, and affordable pricing.</li>
+<li><strong>Students and educators</strong> gain affordable access to advanced technology.</li>
+<li><strong>Scientists</strong> can conduct independent, transparent, and reproducible research.</li>
+<li><strong>Entrepreneurs and small businesses</strong> can innovate without depending on large corporations.</li>
+<li><strong>Individuals</strong> can run AI privately on their own computers.</li>
+<li><strong>America</strong> benefits from greater productivity, economic opportunity, and global competitiveness.</li>
+</ul>
+</blockquote>
+<ul>
+<li><strong>消费者</strong>受益于更多的选择、竞争和实惠的价格。</li>
+<li><strong>学生和教育工作者</strong>能够以可负担的方式获取先进技术。</li>
+<li><strong>科学家</strong>可以进行独立、透明且可复现的研究。</li>
+<li><strong>创业者和小型企业</strong>无需依赖大公司即可开展创新。</li>
+<li><strong>个人</strong>可以在自己的电脑上私密地运行 AI。</li>
+<li><strong>美国</strong>则受益于更高的生产力、更多的经济机会和更强的全球竞争力。</li>
+</ul>
+<blockquote>
+<p>Excessive regulation risks creating barriers that only the largest corporations can afford, concentrating technological and economic power while weakening independent innovation.</p>
+</blockquote>
+<p>过度的监管风险会形成只有最大企业能够承担的障碍，导致技术和经济权力集中，同时削弱独立创新。</p>
+<blockquote>
+<p>America&rsquo;s technological leadership was built through entrepreneurship, open collaboration, scientific discovery, and the freedom to challenge established institutions. Artificial intelligence should continue that tradition.</p>
+</blockquote>
+<p>美国的技术领导地位是通过创业精神、开放协作、科学发现以及挑战既有体制的自由构建起来的。人工智能（AI）应当延续这一传统。</p>
+<blockquote>
+<h2 id="safety-and-freedom-can-coexist">Safety and Freedom Can Coexist</h2>
+</blockquote>
+<h2 id="安全与自由可以共存">安全与自由可以共存</h2>
+<blockquote>
+<p>We recognize the legitimate need to address AI misuse, cybersecurity, and national security threats.</p>
+</blockquote>
+<p>我们认识到应对人工智能滥用、网络安全和国家安全威胁的正当需求。</p>
+<blockquote>
+<p>However, downloading a model is not a crime. Studying foreign technology is not evidence of malicious intent. Publishing scientific research should not require unnecessary government-mandated identity disclosure.</p>
+</blockquote>
+<p>然而，下载模型并不构成犯罪。研究外国技术并非恶意意图的证据。发布科学研究成果不应被强制要求进行不必要的政府身份披露。</p>
+<blockquote>
+<p>Regulation should address demonstrable risks and harmful conduct without unnecessarily restricting lawful access to knowledge.</p>
+</blockquote>
+<p>监管应应对可证明的风险和有害行为，同时不应无必要地限制对知识的合法访问。</p>
+<blockquote>
+<h2 id="our-call-to-congress">Our Call to Congress</h2>
+</blockquote>
+<h2 id="我们致国会的呼吁">我们致国会的呼吁</h2>
+<blockquote>
+<p>We respectfully urge Congress to:</p>
+</blockquote>
+<p>我们恳请国会：</p>
+<blockquote>
+<ol>
+<li><strong>Reject the TRACE Act in its current form</strong>, removing compulsory identity registration for lawful access to and publication of publicly available AI models.</li>
+<li><strong>Protect First Amendment freedoms</strong>, including computational expression, intellectual privacy, and anonymous scientific inquiry.</li>
+<li><strong>Preserve open source and open-weight AI</strong>, including the freedom to study, modify, distribute, and independently operate lawfully acquired models.</li>
+<li><strong>Prevent regulatory capture</strong>, protecting competition, consumer choice, academic research, and small businesses.</li>
+<li><strong>Ensure proportionate, evidence-based regulation</strong> that addresses genuine security risks without unnecessarily restricting innovation or constitutional liberties.</li>
+</ol>
+</blockquote>
+<ol>
+<li><strong>拒绝 the TRACE Act</strong> 当前形式，移除强制性身份登记以获取和发布公开可用的 AI 模型。</li>
+<li><strong>保护 First Amendment 自由</strong>，包括计算表达、知识隐私和匿名科学研究。</li>
+<li><strong>保护开源和开放权重 AI</strong>，包括研究、修改、分发以及独立运营合法获得的模型的自由。</li>
+<li><strong>防止 regulatory capture</strong>，保护竞争、消费者选择、学术研究和小企业。</li>
+<li><strong>确保 proportionate、基于证据的 regulation</strong>，在不不必要限制 innovation 或 constitutional liberties 的情况下，解决 genuine security risks。</li>
+</ol>
+<blockquote>
+<h2 id="stand-with-us">Stand With Us</h2>
+</blockquote>
+<h2 id="与我们同行">与我们同行</h2>
+<blockquote>
+<p>Artificial intelligence will shape the future of education, employment, science, healthcare, commerce, and human creativity.</p>
+</blockquote>
+<p>人工智能将塑造教育、就业、科学、医疗、商业以及人类创造力的未来。</p>
+<blockquote>
+<p>The ability to participate in that future should not be reserved for the largest corporations or those willing to surrender their intellectual privacy.</p>
+</blockquote>
+<p>参与那个未来的能力不应仅保留给最大的企业或那些愿意放弃其知识产权隐私的人。</p>
+<blockquote>
+<p>American freedom means more than the right to consume technology. It means the right to understand it, question it, create it, and improve it.</p>
+</blockquote>
+<p>美国自由意味着不仅仅是消费技术的权利。它意味着理解它、质疑它、创造它以及改进它。</p>
+<blockquote>
+<p>We must not surrender those freedoms in the name of protecting them.</p>
+</blockquote>
+<p>我们不得以保护自由之名，而放弃这些自由。</p>
+<blockquote>
+<p><strong>Protect Open Models. Protect the First Amendment. Protect the freedom to innovate.</strong></p>
+</blockquote>
+<p><strong>保护开源模型。保护第一修正案。保护创新自由。</strong></p>
+<blockquote>
+<p><strong>Knowledge belongs in the hands of a free people.</strong></p>
+</blockquote>
+<p>知识应掌握在自由人民手中。</p>
+<blockquote>
+<p>Respectfully,</p>
+</blockquote>
+<p>敬礼，</p>
+<blockquote>
+<p><strong>The Undersigned</strong></p>
+</blockquote>
+<p><strong>下述签署人</strong></p>
+]]></content:encoded></item><item><title>安娜档案的终结</title><link>https://BradleyZhang.github.io/DualHN/2026-12-17/01-the-end-of-annas-archive/</link><pubDate>Thu, 17 Dec 2026 09:47:01 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-17/01-the-end-of-annas-archive/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;The end of Anna&amp;rsquo;s Archive.&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;安娜档案的终结。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna&amp;rsquo;s Archive.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;由于似乎发生了一场执行行动，我们被锁出服务器。志愿者团队没问题，但如果没有我们的服务器或数据访问权限，我们就无法继续运营。这很可能意味着安娜的档案将结束。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://annas-archive.gl/"></a></p><blockquote>
+<p><strong>The end of Anna&rsquo;s Archive.</strong></p>
+</blockquote>
+<p>安娜档案的终结。</p>
+<blockquote>
+<p>Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna&rsquo;s Archive.</p>
+</blockquote>
+<p>由于似乎发生了一场执行行动，我们被锁出服务器。志愿者团队没问题，但如果没有我们的服务器或数据访问权限，我们就无法继续运营。这很可能意味着安娜的档案将结束。</p>
+<blockquote>
+<p>Our data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.</p>
+</blockquote>
+<p>我们的数据大部分已由志愿者和少数公司进行备份。我们将探索选项以确保其长期保存。</p>
+<blockquote>
+<p>As for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.</p>
+</blockquote>
+<p>关于捐赠方面，我们在很大程度上也无法依赖这些渠道。每月的捐赠收入仅能勉强维持服务器运行。我们还有一小笔储蓄，将用于长期的保存工作。</p>
+<blockquote>
+<p>Unfortunately, we won&rsquo;t be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.</p>
+</blockquote>
+<p>不幸的是，我们无法退还任何捐赠。如果某天我们能够继续，我们将尽力维持现有的会员资格。我们理解这令人极度沮丧，并且我们非常抱歉。</p>
+<blockquote>
+<p>For future official messages by Anna, we will leave you with her public key:</p>
+</blockquote>
+<p>为了 Anna 未来的正式消息，我们将为您留下她的公钥：</p>
+<blockquote>
+<p>-&mdash;-BEGIN PGP PUBLIC KEY BLOCK&mdash;&ndash;</p>
+</blockquote>
+<p>(无内容)</p>
+<blockquote>
+<p>xjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0<br>
+LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD<br>
+AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg<br>
+Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL<br>
+=keqc<br>
+-&mdash;-END PGP PUBLIC KEY BLOCK&mdash;&ndash;</p>
+</blockquote>
+<p>xjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0<br>
+LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD<br>
+AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg<br>
+Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL<br>
+=keqc<br>
+-&mdash;-END PGP PUBLIC KEY BLOCK&mdash;&ndash;</p>
+<blockquote>
+<p>Chain of official attestations:<br>
+- <a href="https://web.archive.org/web/20221231093708/http://pilimi.org/">pilimi.org =&gt; annas-archive.org</a><br>
+- <a href="https://web.archive.org/web/20260102231617/annas-archive.org">annas-archive.org =&gt; annas-archive.li</a><br>
+- <a href="https://web.archive.org/web/20260223205010/https://annas-archive.li/faq">annas-archive.li =&gt; PGP public key and annas-archive.gl</a><br>
+- <a href="https://web.archive.org/web/20260527085237/https://annas-archive.gl/">annas-archive.gl =&gt; annas-archive.pk and annas-archive.gd</a></p>
+</blockquote>
+<p>官方认证链：<br>
+- <a href="https://web.archive.org/web/20221231093708/http://pilimi.org/">pilimi.org =&gt; annas-archive.org</a><br>
+- <a href="https://web.archive.org/web/20260102231617/annas-archive.org">annas-archive.org =&gt; annas-archive.li</a><br>
+- <a href="https://web.archive.org/web/20260223205010/https://annas-archive.li/faq">annas-archive.li =&gt; PGP public key and annas-archive.gl</a><br>
+- <a href="https://web.archive.org/web/20260527085237/https://annas-archive.gl/">annas-archive.gl =&gt; annas-archive.pk and annas-archive.gd</a></p>
+<blockquote>
+<p>The last full git tree of our source code can be found here: <a href="http://179.43.143.162/annas-archive-repo-2026-12-16.zip">http://179.43.143.162/annas-archive-repo-2026-12-16.zip</a>.</p>
+</blockquote>
+<p>我们的源代码的最后完整 git 树可以在这里找到：<a href="http://179.43.143.162/annas-archive-repo-2026-12-16zip">http://179.43.143.162/annas-archive-repo-2026-12-16.zip</a>.</p>
+<blockquote>
+<p>Please do not use the name Anna&rsquo;s Archive if you decide to host our code or data. Without any offical communications signed by the public key above, anyone claiming to be Anna&rsquo;s Archive is a fraudster.</p>
+</blockquote>
+<p>请不要在决定托管我们的代码或数据时使用 Anna&rsquo;s Archive 的名称。 未经 public key 上方的任何官方通信签署，任何人 声称是 Anna&rsquo;s Archive 的人是欺骗者。</p>
+<blockquote>
+<p>From the bottom of our heart, thank you for the support over the years. Together we made a huge difference in preservation of humanity&rsquo;s legacy. With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won&rsquo;t go to waste.</p>
+</blockquote>
+<p>我们从心底感谢您多年来所给予的支持。我们一起在保护人类遗产方面做出了巨大贡献。我们用最后的时间和金钱，我们的志愿者团队致力于确保这项努力不会落空。</p>
+<blockquote>
+<p>- Anna and the team</p>
+</blockquote>
+<ul>
+<li>安娜 and the team</li>
+</ul>
+]]></content:encoded></item></channel></rss>
