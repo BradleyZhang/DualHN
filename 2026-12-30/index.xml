@@ -1,0 +1,1044 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>2026-12-30 on DualHN</title><link>https://BradleyZhang.github.io/DualHN/2026-12-30/</link><description>Recent content in 2026-12-30 on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Wed, 30 Dec 2026 10:37:47 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/2026-12-30/index.xml" rel="self" type="application/rss+xml"/><item><title>深海思工程师的头脑</title><link>https://BradleyZhang.github.io/DualHN/2026-12-30/04-the-mind-of-a-deepseek-engineer/</link><pubDate>Wed, 30 Dec 2026 10:37:47 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-30/04-the-mind-of-a-deepseek-engineer/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Today, I came across a year-end reflection by &lt;a href="https://interestinglsy.github.io/"&gt;Liu Shengyu (刘胜与)&lt;/a&gt;, a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a window into how a Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;今天，我读到了 DeepSeek 专注于内核开发与优化的研究员 &lt;a href="https://interestinglsy.github.io/"&gt;刘胜与&lt;/a&gt; 的年终总结。我觉得值得分享给读者，作为一扇窗口，让大家了解一位中国 AI 工程师如何看待开源与闭源模型之争、中美 AI 竞赛，以及他自身在其中的定位。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">Inside the Mind of a DeepSeek Engineer</a></p><blockquote>
+<p>Today, I came across a year-end reflection by <a href="https://interestinglsy.github.io/">Liu Shengyu (刘胜与)</a>, a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a window into how a Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all.</p>
+</blockquote>
+<p>今天，我读到了 DeepSeek 专注于内核开发与优化的研究员 <a href="https://interestinglsy.github.io/">刘胜与</a> 的年终总结。我觉得值得分享给读者，作为一扇窗口，让大家了解一位中国 AI 工程师如何看待开源与闭源模型之争、中美 AI 竞赛，以及他自身在其中的定位。</p>
+<blockquote>
+<p>Liu is the former captain of Peking University’s Weiming Supercomputing Team. He joined DeepSeek in April 2025 and was responsible for delivering the primary attention kernel for DeepSeek V4.1.</p>
+</blockquote>
+<p>Liu 是北京大学未明超算团队的前任队长。他于 2025 年 4 月加入 DeepSeek 负责交付 DeepSeek V4.1 的主注意力核心。</p>
+<blockquote>
+<p>In September, Liu published a widely read essay titled <em><a href="https://baike.baidu.com/en/item/I%20Have%20to%20Bury%20My%20Talent%20in%20Yesterday/5967434">I Had to Bury My Talent in Yesterday</a></em> (《我不得不把才华埋葬在昨天》). Alongside his anxieties about the pace of AI development, he warned that a technological monopoly held by closed-source AI companies could usher in a dystopian society reminiscent of <em>Cyberpunk 2077</em>. He reserved some particularly harsh words for Anthropic:</p>
+</blockquote>
+<p>9月，刘发布了一篇阅读量极广的文章 <em><a href="https://baike.baidu.com/en/item/I%20Have%20to%20Bury%20My%20Talent%20in%20Yesterday/5967434">I Had to Bury My Talent in Yesterday</a></em> (《我不得不把才华埋葬在昨天》)。伴随他对 AI 发展的焦虑，他警告称，闭源 AI 公司持有的技术垄断可能导致反乌托邦社会，这与 <em>Cyberpunk 2077</em> 如出一辙。他对 Anthropic 留下了特别严厉的评语：</p>
+<blockquote>
+<blockquote>
+<p>To put it a little dramatically, the prospect of Anthropic possessing the most advanced AI, or AGI, is no less alarming than that of Hitler acquiring atomic bomb technology before the Allies.</p>
+</blockquote>
+</blockquote>
+<p>用有点戏剧化的说法， Anthropic 占有最先进的 AI 或 AGI 的前景，并不比 希特勒 在盟军之前获得原子弹技术 更不令人不安。</p>
+<blockquote>
+<p>In the essay below, Liu reflects further on how AI might reshape human society, what he calls the “Big Sleep Theory,” and why he has chosen to stay at DeepSeek even as the technology he is helping build steadily renders his own expertise obsolete.</p>
+</blockquote>
+<p>在以下这篇随笔中，Liu 进一步反思了 AI 可能如何重塑人类社会、他所谓的“大睡眠理论”，以及为何他选择留在 DeepSeek，即便他正在协助构建的技术正稳步令其自身的专业知识变得过时。</p>
+<blockquote>
+<p>What I particularly love about Liu’s writing is his optimistic spirit. It reminds me of a couplet by the Tang dynasty poet Liu Yuxi:</p>
+</blockquote>
+<p>我特别喜欢刘的作品中体现出的乐观精神。这让我想起唐代诗人刘禹锡的一副对联：</p>
+<blockquote>
+<blockquote>
+<p>A thousand sails glide past the sunken ship;<br>
+Before the ailing tree, ten thousand others burst into spring.</p>
+<p>沉舟侧畔千帆过，病树前头万木春</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>沉舟侧畔千帆过，
+病树前头万木春。</p>
+</blockquote>
+<blockquote>
+<p>Or, as Liu himself puts it:</p>
+</blockquote>
+<p>正如刘本人所言：</p>
+<blockquote>
+<blockquote>
+<p>After all, better to stage a revolution against myself than to let someone across the Pacific bury me. We must strive to grow stronger ourselves.</p>
+<p>Of course, I’d rather not be overthrown. But if I must be overthrown, I’d like to be the one who overthrows me.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>毕竟，与其让太平洋对岸的人将我埋葬，不如亲自对我发动一场革命。我们必须努力自强。</p>
+<p>当然，我宁愿不被推翻。但如果我必须被推翻，我希望推翻我的人是我自己。</p>
+</blockquote>
+<blockquote>
+<p>I was also struck by his response to the “Big Sleep Theory” (大睡理论) — the increasingly popular idea that, given how quickly AI is advancing, you might as well get some sleep, take care of yourself, and wait for a more capable model to come along.</p>
+</blockquote>
+<p>我也被他的回答打动，他对“Big Sleep Theory” (大睡理论) —  — 这个日益流行的观点认为，鉴于 AI 进展速度之快，不如好好休息、照顾自己，等待一个更有能力的模型出现。</p>
+<blockquote>
+<p>Liu knows that future models will soon render much of his current work pointless. The catch is that if he stops doing that work today, those future models may never arrive.</p>
+</blockquote>
+<p>Liu 知道，未来的模型很快就会让他现在的大部分工作变得毫无意义。问题在于，如果他今天停止做那些工作，那些未来的模型可能永远不会到来。</p>
+<blockquote>
+<p>He also believes that recursive self-improvement (RSI) will gradually remove humans from the AI development process altogether. “Wherever a human remains in the loop,” he writes, “that is where the bottleneck in the speed of evolution will be.”</p>
+</blockquote>
+<p>他也相信递归自我改进（RSI）将逐步从人工智能开发流程中剔除人类，彻底消除。“只要人类仍在循环中”，他写道，“那正是进化的速度瓶颈所在。”</p>
+<blockquote>
+<p>So why stay at DeepSeek and work so hard to make himself obsolete?</p>
+</blockquote>
+<p>所以，为什么还要留在 DeepSeek，拼命工作让自己变得“无用武之地”？</p>
+<blockquote>
+<blockquote>
+<p>I hope that the continued improvement of AI models will translate into real improvements in ordinary people’s quality of life.</p>
+<p>That is also why I have chosen to stay at DeepSeek. Of all the companies out there, I feel that DeepSeek’s ideals come closest to this wish of mine.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>我希望 AI 模型的持续改进能够转化为普通人的生活质量的实际提升 。</p>
+<p>这也是我之所以选择留在 DeepSeek 的原因 。在所有公司中，我感到 DeepSeek 的理想最符合我的这一愿望 。</p>
+</blockquote>
+<blockquote>
+<p>My reading is that he sees far greater promise for human progress in open-source models than in those developed by companies that may harbor ambitions of “deciding the fate of all humanity.” (Yes, I’m looking at you, Anthropic.)</p>
+</blockquote>
+<p>我的看法是，他认为开源模型比那些可能有野心决定全人类命运的公司开发的模型更有巨大的前景。（是的，我盯着你，Anthropic。）</p>
+<blockquote>
+<p>For my part, I think the US-China AI race is fundamentally a long game. Any attempt by either side to contain the other will only strengthen the latter’s resolve to become technologically self-reliant, unavoidably accelerating the very progress it seeks to slow.</p>
+</blockquote>
+<p>在我看来，我认为中美人工智能竞赛本质上是一场长期博弈。任何一方试图遏制另一方的举措只会增强后者致力于技术自主的决心，不可避免地加速它本欲减缓的进展。</p>
+<blockquote>
+<p>What worries me more is the mutual distrust that such efforts breed. It reminds me of the classic security dilemma that fueled the Cold War nuclear arms race, in which measures taken by one side to make itself more secure ultimately left both sides feeling less secure. I suspect some US AI companies are pushing us toward a similar dynamic in AI, one that could ultimately destabilize bilaterial relations and make any deceleration in AI virtually impossible.</p>
+</blockquote>
+<p>更令我担忧的是此类举措所滋生的相互不信任。这让我想起曾推动冷战核军备竞赛的经典安全困境：一方为增强自身安全而采取的措施，最终却让双方都感到更不安全。我怀疑一些美国 AI 公司正将我们推向 AI 领域类似的动态，这种动态最终可能破坏双边关系的稳定，并使 AI 的任何减速几乎变得不可能。</p>
+<blockquote>
+<p>Below is the English version of his essay I made with the help of AI:</p>
+</blockquote>
+<p>以下是我借助 AI 制作的他的文章英文版：</p>
+<blockquote>
+<hr>
+</blockquote>
+<p>收到。请提供需要翻译的英文原文或 Markdown 链接。</p>
+<blockquote>
+<p><strong><a href="https://mp.weixin.qq.com/s/UusYj64MH4KPv96ErEuuWg">My 2026 Year in Review — On This Vast Open Field, in the Tides of the Age</a></strong></p>
+</blockquote>
+<p><strong><a href="https://mp.weixin.qq.com/s/UusYj64MH4KPv96ErEuuWg">我的 2026 年度回顾——在这片广阔的原野上，在时代的浪潮中</a></strong></p>
+<blockquote>
+<p>Time really does fly. In the blink of an eye, 2026 is drawing to a close.</p>
+</blockquote>
+<p>时间过得真快。转眼间，2026 年已接近尾声。</p>
+<blockquote>
+<p>I have a little tradition. At the end of each year, I pick one song from among my favorites whose lyrics and atmosphere best capture what I’ve been through that year, and give it the title of my “Song of the Year.”</p>
+</blockquote>
+<p>我有一个小传统。每到年末，我从最喜欢的歌曲中挑选一首，其歌词和氛围最能勾勒出我一年里所经历的故事，并把它作为我的 “Song of the Year”。</p>
+<blockquote>
+<p>In 2023, I chose <em>Dual Ego</em> from <em>Honkai Impact 3rd</em>, in remembrance of how I rescued my emotional self from the brink of oblivion and allowed it to be reborn. In 2024, I chose Yuezheng Ling’s <em>Flower</em> (《花》) to celebrate how, having regained my capacity to feel and settled on the principle of “never forgetting to savor the beauty of the present while laying the groundwork for the future,” my life gradually blossomed from the monochrome of my freshman and sophomore years into a world of vibrant colors, and I finally began to have a life of my own. In 2025, I chose Huantuan’s <em>World’s End!! The March!! Goes On!!!</em> (《世末!!步伐!!不停息!!!》) to capture my state of mind during those intensely stressful months of running “four tracks in parallel” — coursework, an internship, my undergraduate thesis, and an industry-sponsored research project. I would gaze at the faint light on the distant horizon and quietly remind myself that one day, all of this would come to an end. Come the summer of 2025, I would surely graduate without a hitch and make my way to Hangzhou, where my own “little miracle of summer” would be waiting for me.</p>
+</blockquote>
+<p>在 2023 年，我选择了 <em>Dual Ego</em>（出自 <em>Honkai Impact 3rd</em>），以此为念，纪念我如何将我的情感自我从毁灭的边缘救回，并让它重生。在 2024 年，我选择了 Yuezheng Ling 的 <em>Flower</em>（《花》）来庆祝：在重新找回感受的能力、并确立了“在为未来铺平基础的同时，永远不忘记品味当下的美好”这一原则的前提下，我的生活从新生期和大二时期的单色世界逐渐绽放成充满活力的色彩世界，最终开始拥有了自己的生活。在 2025 年，我选择了 Huantuan 的 <em>World&rsquo;s End!! The March!! Goes On!!!</em>（《世末!!步伐!!不停息!!!》）来捕捉那段在“四条轨道并行”——课程作业、实习、本科毕业论文和一项由行业赞助的研究项目——期间我所处的高强度紧张状态。我凝视着远方地平线的微光，并静默地提醒自己，总有一天，这一切都会结束。来 2025 年的夏天，我一定会顺利毕业，并前往 Hangzhou，在那里，等着我自己的“夏日小奇迹”。</p>
+<blockquote>
+<p>These songs differed wildly in style, but they all shared a sense of hope and optimism.</p>
+</blockquote>
+<p>这些歌曲在风格上差异巨大，但它们都共享一种希望和乐观的感觉。</p>
+<blockquote>
+<p>This year, as the tsunami of AI gradually engulfs more and more fields, including my own line of work — writing and optimizing kernels — as my job at the company increasingly begins to feel like digging my own grave, as intelligence grows ever cheaper, and as we all ponder what the societies, modes of production, and systems of distribution of the future might look like, I imagine that those of us living through this era, myself included, feel some mixture of uncertainty, loss, and helplessness.</p>
+</blockquote>
+<p>今年，随着 AI 浪潮逐渐吞噬越来越多领域，包括我自己的工作——编写和优化 kernels；随着我在公司的工作越来越像是在亲手挖坟墓；随着智能变得越来越廉价；当我们都在思考未来的社会、生产方式和分配制度将会是什么样子时，我猜想，我们这些身处这个时代的人，包括我自己，内心都交织着不确定、失落和无助。</p>
+<blockquote>
+<p>During the first half of the year, I had reached what was very nearly the pinnacle of my craft as a kernel developer. <strong>While overseeing the company’s Core Attention kernels on NVIDIA platforms, I had also managed to push tensor unit utilization in the Attention kernel I wrote for Huawei platforms to an almost unimaginable height — over 98%. Back then, I felt invincible.</strong> There wasn’t a kernel in the world I couldn’t write. It was as though I were standing inside a wooden cabin, looking out through the window at a vast expanse of farmland, heavy with golden wheat, stretching as far as the eye could see, mine to harvest to my heart’s content.</p>
+</blockquote>
+<p>今年上半年，我几乎达到了作为 kernel 开发者的巅峰。当我监管公司的 Core Attention kernels 在 NVIDIA 平台上时，我也成功将我为 Huawei 平台编写的 Attention kernel 中的 tensor unit utilization 推到了近乎难以想象的高度—— 超过 98%。当时，我觉得自己无敌。世上没有我写不了的 kernel。仿佛我站在一间木屋里，透过窗户望出去，是辽阔的农田，金黄的小麦，延伸到视线尽头，任我收割，任我心旷神怡。</p>
+<blockquote>
+<p>Then, in the second half of the year, the AI tsunami struck. At first, AI gradually took over the peripheral tasks of kernel development. Then, little by little, it began to make its way into the very heart of the craft — the design and implementation of kernels themselves.</p>
+</blockquote>
+<p>那年下半年，AI 海啸来袭。起初，AI 逐渐接管了内核开发的边缘任务。随后，它一点点渗透到这门技艺的核心——内核本身的设计与实现。</p>
+<blockquote>
+<p>How the world changes. “Some deserts on this planet were oceans once.”</p>
+</blockquote>
+<p>世界是如何变化的.&ldquo;这个星球上的一些沙漠曾经是海洋。&rdquo;</p>
+<blockquote>
+<p>The tranquil plains were slowly swallowed by unfathomably deep waters. Towering waves rose from the tide, engulfing the wheat fields and surging over the cabin. My little wooden cabin is still standing, barely, but it has long since slipped beneath the surface of the sea. There it lies, buried in the ocean floor&rsquo;s sediment, along with all my skills and memories of optimizing kernels by hand in the pre-AI era.</p>
+</blockquote>
+<p>平静的平原被无边深邃的水域慢慢吞没。 巨大的波浪从潮汐中升起，吞没了麦田并冲过小木屋。 我那座小木屋仍然屹立不倒，勉强地，但它早已滑落到海面之下。 它安放在那里，被埋在海底沉积物中，与我手工优化内核的所有技能和记忆一起，那些记忆来自 pre-AI 时代。</p>
+<blockquote>
+<p><strong>My blade may still be as sharp as ever, but no one in this age uses blades anymore.</strong></p>
+</blockquote>
+<p>我的刀仍然和以往一样锋利，但这年代的人已不再使用刀具。</p>
+<blockquote>
+<p>And so, this year, I have chosen two Songs of the Year — COP’s <em>Shattered Dreams</em> (《碎梦》) and <em>Cumulonimbus at World’s End</em> (《世末积雨云》).</p>
+</blockquote>
+<p>因此，今年我选择了两首年度歌曲 — COP’s <em>Shattered Dreams</em> (《碎梦》) 和 <em>Cumulonimbus at World’s End</em> (《世末积雨云》。</p>
+<blockquote>
+<blockquote>
+<p>I can no longer tell where my warm tears end and the rain begins.<br>
+Standing just one step away from the collapse,<br>
+Only then do I realize that the one I pushed away with my own hands<br>
+Was once right here beside me.</p>
+</blockquote>
+</blockquote>
+<p>我已分不清 热泪尽处 与 雨水始处<br>
+站在崩塌边缘 仅一步之遥<br>
+方才惊觉 曾被亲手推开的那个人<br>
+原就近在咫尺</p>
+<blockquote>
+<p>With <em>Shattered Dreams</em>, I try to describe how, despite knowing full well that I am hastening the day I lose my job, I am still doing everything I can to teach models how to write kernels, all in the hope of narrowing the gap between Chinese models and the world’s best. I review agent trajectories, generate training data, refine skills, and provide feedback.</p>
+</blockquote>
+<p>在《破碎的梦想》中，我试图描述这样一种心境：明知自己正在加速失业的那一天到来，却仍竭尽全力教导模型编写 <strong>kernel</strong>，只为缩小中国模型与世界顶尖水平之间的差距。我复盘 <strong>Agent</strong> 轨迹、生成训练数据、打磨技能、提供反馈。</p>
+<blockquote>
+<blockquote>
+<p>The spring silkworm spins its silk until the day it dies,<br>
+The candle’s tears run dry only when it burns to ash.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>春蚕到死，丝方尽。
+蜡炬成灰，泪始干。</p>
+</blockquote>
+<blockquote>
+<p>I am pouring everything I have learned in my life into DeepSeek’s models, substantially improving their capabilities in AI infrastructure, of which kernel development is a part. But the day DeepSeek’s models truly master the art of writing kernels will also be the day I’m just about ready to be laid to rest.</p>
+</blockquote>
+<p>我将毕生所学都倾注于 DeepSeek 的模型中，显著提升其在 AI infrastructure 领域的能力，而 kernel development 是其中的一部分。但当 DeepSeek 的模型真正掌握编写 kernel 的艺术之日，也将是我即将长眠之时。</p>
+<blockquote>
+<p>What am I supposed to do after that? What should I turn my hand to next?</p>
+</blockquote>
+<p>接下来该怎么办？该往何处发展？</p>
+<blockquote>
+<p>The truth is, I don’t know either. <strong>For now, all I can do is keep chasing the frontier. After all, it’s better to stage a revolution against myself than to let someone across the Pacific bury me. We must still strive to grow stronger through our own efforts.</strong></p>
+</blockquote>
+<p>事实是，我也不知道。<strong>眼下我能做的，只有不断追赶前沿。毕竟，与其让太平洋对岸的人把我埋葬，不如对自己发动一场革命。我们依然必须靠自己的努力变得更强。</strong></p>
+<blockquote>
+<p><strong>“Of course I’d rather not be overthrown. But if I must be overthrown, I’d like to be the one who overthrows me.”</strong></p>
+</blockquote>
+<p><strong>“当然，我宁愿不被推翻。但如果我必须被推翻，我希望能成为将我推翻的人。”</strong></p>
+<blockquote>
+<p>What makes things even harder is that I can’t afford to take the “Big Sleep.”</p>
+</blockquote>
+<p>让情况更难的是，我负担不起去 “Big Sleep”。</p>
+<blockquote>
+<p>Toward the end of the year, the “Big Sleep Theory” began to gain traction.</p>
+</blockquote>
+<p>在年末，“Big Sleep Theory” 开始流行起来。</p>
+<blockquote>
+<p>“It took just ten days to go from GPT Astra 6.3 to GPT Ada. All you need to do is get some sleep, take care of yourself, and wait for a more capable model to come along.”</p>
+</blockquote>
+<p>仅仅十天，即可从 GPT Astra 6.3 到 GPT Ada。所有你需要做的就是好好休息，照顾自己，并等待一个更有能力的模型到来。</p>
+<blockquote>
+<p>I hear people say this all the time, usually accompanied by a picture of that little milk frog hitting the snooze button.</p>
+</blockquote>
+<p>我经常听到人们这么说，通常配有一张那只小 milk frog 按 snooze button 的图片。</p>
+<blockquote>
+<p>And they’re right. Much of the work I’m doing today, from the routine maintenance of our kernel libraries to teaching AI how to write kernels, will lose its purpose within a few months. The models we have by then will be able to handle it all with ease.</p>
+</blockquote>
+<p>他们说得对。今天我做的工作，从维护我们的内核库，到训练 AI 编写内核，都将在几个月内失去其意义。到时候，我们拥有的模型就能轻松应对所有事情。</p>
+<blockquote>
+<p>But there’s something peculiar about this kind of work. If we don’t do it now, those “models we’ll have by then” will never come into existence.</p>
+</blockquote>
+<p>但这类工作有一种奇特之处。如果我们现在不做，那些“到那时我们将拥有的模型”将永远不会存在。</p>
+<blockquote>
+<p>This curious recursive effect makes the Big Sleep feel rather like a slow form of suicide for me, forcing me to stay awake and alert for the time being.</p>
+</blockquote>
+<p>这种奇特的递归效应让“大睡”显得颇像一种慢性自杀，迫使我暂时保持清醒和警惕。</p>
+<blockquote>
+<p><strong>It takes a certain amount of courage to resist the temptation of the Big Sleep in this day and age.</strong></p>
+</blockquote>
+<p><strong>在当今时代，抵制诱惑的 Big Sleep 需要一定程度的勇气。</strong></p>
+<blockquote>
+<blockquote>
+<p>A utopia built of tears, perched atop the great metropolis.<br>
+It is your wish that will bring it all to ruin.<br>
+In the very last minute left to gaze upon the azure sky,<br>
+What is it that moves you so?</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>一座由泪水筑成的乌托邦，栖息于大都市之上。
+正是你的愿望将令它化为废墟。
+在最后仅剩的片刻，凝视那蔚蓝天空，
+究竟是什么让你如此动容？</p>
+</blockquote>
+<blockquote>
+<p>With <em>Cumulonimbus at World’s End</em>, I try to tell the story of all the people caught in the tide of AI. Some rise, others sink. Some have barely had time to ride a wave up and break through the surface before the next generation of foundation models comes crashing down, smashing them against the rocks.</p>
+</blockquote>
+<p>在 <em>Cumulonimbus at World’s End</em> 中，我试图讲述所有被 AI 浪潮捕获的人物的故事。有的上升，有的下沉。有些人几乎没有时间冲上波浪，冲破表面，却在下一代基础模型降临之前就被它们撞击岩石。</p>
+<blockquote>
+<p>As AI advances at breakneck speed, the world’s established order is gradually descending into chaos. Anthropic has extended its knowledge embargo from China to the whole of humanity. Google has returned to the front ranks after a long period of silence. OpenAI appears neutral, yet continues to make its models more capable. Chinese models are still racing to catch up, doing everything they can to keep the gap from widening beyond a few months to half a year.</p>
+</blockquote>
+<p>随着人工智能以惊人的速度发展，世界既有的秩序正逐渐陷入混乱。Anthropic 已将其知识 embargo 从中国延长至全人类。Google 已在长时间沉默后回归前列。OpenAI 看似中立，却继续让其模型更具能力。中文模型仍在追赶，尽力防止差距扩大到几个月甚至半年。</p>
+<blockquote>
+<p>Beneath the chaos, powerful undercurrents are stirring. Many industries have already been shaken, while others have fallen into an uneasy silence in anticipation of what’s coming. The rift between China and the United States continues to widen, and the disparity in compute is becoming ever more pronounced. Every foundation model developer wants the top spot, and some may even harbor ambitions of deciding the fate of all humanity.</p>
+</blockquote>
+<p>在混乱之下，有力的暗流正涌动。许多行业已备受震荡，而其他一些陷入了对即将到来之事的沉寂期待。中美之间的鸿沟继续扩大， compute 差距日益明显。每个 foundation model 开发者都想夺得榜首，其中一些甚至抱有决定人类命运的野心。</p>
+<blockquote>
+<p>Everyone has their own ideas about how society should be organized, too. One particular company would like to rule as a dictator. Some people advocate communism, while others champion universal basic income (UBI). Yet each of these proposals faces two fundamental questions. Does it make sense, and can we actually get there?</p>
+</blockquote>
+<p>人们对社会应该如何组织也有各自的观点。一家公司特别希望成为独裁者。有人主张共产主义，而另一些人则倡导全民基本收入（ UBI）。然而，每个提议都面临两个根本问题：它是否有意义，以及我们真的能够实现吗？</p>
+<blockquote>
+<p>The future is becoming increasingly difficult to make out.</p>
+</blockquote>
+<p>未来变得越来越难以看清。</p>
+<blockquote>
+<p>AI surpasses humans in two respects — intelligence and energy.</p>
+</blockquote>
+<p>AI 在两个方面超越了人类 —— 智力和能源。</p>
+<blockquote>
+<p>In terms of intelligence, AI possesses extraordinary reasoning abilities and can absorb information at tremendous speed (its prefill speed, which is especially important for multi-agent collaboration and interaction with the physical world). And whenever a foundation model developer so desires, it can train its models specifically for a given task. Sometimes I get the feeling that, at their core, a great many jobs in the future will boil down to generating training data.</p>
+</blockquote>
+<p>在智能方面，AI 拥有非凡的推理能力，并能以惊人的速度吸收信息（其 prefill 速度，这对于 multi-agent 协作以及与物理世界的交互尤其重要）。并且每当 foundation model 开发者希望如此时，它可以为特定任务专门训练其模型。有时我有一种感觉，在本质上，未来大量工作将归结为生成训练数据。</p>
+<blockquote>
+<p>In terms of energy, AI can issue commands at 300 tokens per second, spin up hundreds or even thousands of subagents to work together, toil day and night without rest, and command anywhere from kilowatts to megawatts of power.</p>
+</blockquote>
+<p>就能源而言，AI 能以每秒 300 token 的速度发布指令，启动数百甚至数千个子 Agent 协同工作，日夜不休地劳作，并能调动从千瓦到兆瓦级别的功率。</p>
+<blockquote>
+<p>A day in the realm of agents is a year on Earth.</p>
+</blockquote>
+<p>Agent 领域的一天，等于地球上的一年。</p>
+<blockquote>
+<p>AI is advancing at a truly staggering pace. Does anyone even remember that DeepSeek-V3.2 was only a year ago?</p>
+</blockquote>
+<p>AI 正以惊人的速度迅速发展。 谁甚至记得 DeepSeek-V3.2 只是一年前？</p>
+<blockquote>
+<p>I believe that in 2027, AI will continue to barrel through one industry after another like a Dayun heavy-duty truck, reshaping them in its wake. And as embodied AI develops, it will gradually make its way into the physical world.</p>
+</blockquote>
+<p>我相信，在 2027 年，AI 将像 Dayun heavy-duty truck 一样，继续接连横扫各行各业，并在其身后重塑它们。随着 具身 AI（embodied AI）的发展，它将逐渐进入物理世界。</p>
+<blockquote>
+<p>The flywheel of RSI (recursive self-improvement) will keep spinning, gradually removing humans from the chain of AI evolution. Wherever a human remains in the loop, that is where the bottleneck in the speed of evolution will be.</p>
+</blockquote>
+<p>RSI (recursive self-improvement) 的飞轮将保持旋转，逐渐从 AI 进化链 中移除人类。无论人类是否仍在 loop 中，那里就是进化速度的瓶颈。</p>
+<blockquote>
+<p>By the end of 2027, AI will have grown more powerful than we can scarcely imagine today.</p>
+</blockquote>
+<p>到 2027 年底，AI 将比我们今天几乎无法想象的更加强大。</p>
+<blockquote>
+<h2 id="my-future-self">My Future Self</h2>
+</blockquote>
+<h2 id="未来的我">未来的我</h2>
+<blockquote>
+<p>So what, exactly, should the future me do?</p>
+</blockquote>
+<p>那么，未来的我，到底该做什么？</p>
+<blockquote>
+<p>Frankly, the world is changing so rapidly that I can barely see what things will look like six months from now.</p>
+</blockquote>
+<p>老实说，世界变化得如此迅速，我六个月后都看不出会变成什么样。</p>
+<blockquote>
+<p>But one thing is certain. AI will continue to develop, and its capabilities will continue to improve. I don’t believe that any amount of clamoring from a handful of companies can bring that to a halt. The steady march of technological progress is an unstoppable force of history.</p>
+</blockquote>
+<p>但有一件事是确定的。人工智能将继续发展，并且其能力将继续提升。我不相信来自一批公司任何形式的呼吁都能阻止这一进程。技术进步的稳步前行是一股不可阻止的历史力量。</p>
+<blockquote>
+<p>For foundation model developers caught in this current, it’s like rowing upstream. If you aren’t moving forward, you’re drifting backward.</p>
+</blockquote>
+<p>Foundation model 开发者 陷入 这股浪潮 时，就像逆流而行。 如果你不前进，就会向后漂流。</p>
+<blockquote>
+<p>And as I mentioned earlier, I don’t have the luxury of taking the Big Sleep and waiting for models to get better.</p>
+</blockquote>
+<p>正如我之前提到的，我没有条件选择 Big Sleep 并等待 models 改进。</p>
+<blockquote>
+<p>For the immediate future, however uncertain things may be, all I can do is keep running through the darkness, feeling my way forward as I go. First, I’ll help hoist that big, plump fish of ours up into the front ranks. Once she’s capable of solving most of the problems in kernel development, I’ll switch fields and help hone her abilities in other areas.</p>
+</blockquote>
+<p>对于眼前的未来，尽管情况如何不确定，我所能做的只有继续在黑暗中前行，循着感觉走向前方。首先，我会帮助把我们那条大胖鱼举到前列位置。当她能够解决大多数内核开发中的问题时，我会转到其他领域，帮助她提升能力。</p>
+<blockquote>
+<p>But what about the more distant future?</p>
+</blockquote>
+<p>但是，更遥远的未来又如何呢？</p>
+<blockquote>
+<p>I truly cannot see that far.</p>
+</blockquote>
+<p>我真的看不那么远。</p>
+<blockquote>
+<p>Quite a few people have put forward their own visions of a future society, from “universal basic income” and “universal high income” to “let’s just fast-forward straight to communism.”</p>
+</blockquote>
+<p>相当一部分人提出了他们对未来社会的自己的设想，从“universal basic income”和“universal high income”到“let’s just fast-forward straight to communism”。</p>
+<blockquote>
+<p>To be honest, I know relatively little about political science, economics, or the social sciences more broadly. Nor do I have enough experience of life to judge which form of society would be more desirable or more attainable.</p>
+</blockquote>
+<p>坦率地说，我对政治科学、经济学或社会科学的了解相对有限。我也没有足够的生活经验来判断哪种社会形态更值得追求或更容易实现。</p>
+<blockquote>
+<p>All I have is a simple, perhaps rather naive wish.</p>
+</blockquote>
+<p>我仅有一个简单的、或许颇为天真的愿望。</p>
+<blockquote>
+<p><strong>I hope that the continued improvement of AI models will translate into real improvements in ordinary people’s quality of life.</strong></p>
+</blockquote>
+<p>我希望 AI 模型的持续改进能转化为普通人生活质量的实质性提升。</p>
+<blockquote>
+<p>That is also why I have chosen to stay at DeepSeek. Of all the companies out there, I feel that DeepSeek’s ideals come closest to this wish of mine. After all, you can hardly count on Anthropic to make that happen, can you?</p>
+</blockquote>
+<p>这也是我决定留在 DeepSeek 的原因。在所有公司中，我感到 DeepSeek 的理想最符合我的愿望。毕竟，你几乎无法指望 Anthropic 能够实现这件事，不是吗？</p>
+<blockquote>
+<p>I imagine those of you still enjoying the Big Sleep would prefer such a future, too, so that when you finally wake up, you’ll find yourselves in heaven rather than hell.</p>
+</blockquote>
+<p>我想象，那些仍在享受大睡的你们，也会更倾向于这样的未来，以便当你们最终醒来时，你们会发现自己在天堂而不是地狱。</p>
+<blockquote>
+<p>I think back to the end of 2025, when I closed my year-end reflection with these words:</p>
+</blockquote>
+<p>我回想到2025年末，当时我用这些话结束了年度反思：</p>
+<blockquote>
+<blockquote>
+<p>My memories have been written to disk. It’s time to keep moving forward.<br>
+And I will go chasing after that dreamlike beauty a thousand times, ten thousand times over.</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p>我的记忆已写入磁盘。是时候继续前行了。<br>
+而我将去追寻那梦一般的美丽，千次、万次，反复追寻。</p>
+</blockquote>
+<blockquote>
+<p>Looking back on it now, I can’t help but feel a little of what those old lines describe:</p>
+</blockquote>
+<p>回首往事，我禁不住感受到了几分那些老诗句所描绘的滋味：</p>
+<blockquote>
+<blockquote>
+<p>Time slips away, a thousand years go by,<br>
+And all of it passes into stories told with a laugh.</p>
+</blockquote>
+</blockquote>
+<p>时光悄然溜走，千载岁月匆匆，
+一切尽化作谈笑间的传说。</p>
+<blockquote>
+<p>All I know for certain is that I will keep moving forward.</p>
+</blockquote>
+<p>我只确定的是，我会继续前进。</p>
+<blockquote>
+<p>As for whether the future will be as beautiful as a dream, well, that depends on me — and on all of you reading this.</p>
+</blockquote>
+<p>关于未来是否会像梦一样美丽，嗯，那取决于我——以及所有正在阅读这篇文章的读者。</p>
+<blockquote>
+<h2 id="afterword">Afterword</h2>
+</blockquote>
+<h2 id="后记">后记</h2>
+<blockquote>
+<p>The summer of 2026 was the best summer I’ve had since I started working.</p>
+</blockquote>
+<p>2026 年夏天是我开始工作以来最好的夏天。</p>
+<blockquote>
+<p>That year, my colleagues next door came up with MegaMoE, while I delivered fused attention. Back then, it felt as though the inference system was full of low-hanging fruit. Put some serious effort into writing a few kernels, and you could get a 10% end-to-end speedup.</p>
+</blockquote>
+<p>今年，我隔壁的同事们提出了 MegaMoE，而我交付了 fused attention. 那时候，感觉推理系统充满了低垂的果实. 投入严肃的精力编写几个 kernel，就能获得 10% 的 end-to-end speedup.</p>
+<blockquote>
+<p>AI agents were still pretty weak back then, capable of handling only the peripheral work. Time still moved slowly. You could spend a whole day designing a kernel, another day writing it, half a day debugging it, and another two or three days optimizing it. Investigating a single microbenchmark issue meant spending the better part of half a day writing code by hand, going through the data yourself, and pulling the results together.</p>
+</blockquote>
+<p>当时， AI agents 仍然比较弱，只能处理边缘工作。时间依然缓慢。你可以花整整一天设计一个内核，一天写它，半天调试它，两到三天优化它。调查单个微基准测试问题意味着要花掉半天中的大部分时间手动编写代码，自己查看数据，并把结果整合在一起。</p>
+<blockquote>
+<p>Models weren’t improving nearly as fast as they are today, either. Each company would take a little over a month to release a new version. News of breakthroughs from academia and industry came much less frequently than it does now, too. Maybe once or twice a week.</p>
+</blockquote>
+<p>模型的改进速度如今没有现在快，而且如此。每家公司发布新版本需要略多于一个月。学术和产业界的突破性进展消息如今的频率远高于当时，而且如此。也许每周一次或两次。</p>
+<blockquote>
+<p>Even then, I knew I’d probably be buried in another six months or so. But that future still felt quite a long way off.</p>
+</blockquote>
+<p>即便如此，我那时就知道，大概再过六个月左右，我就会被埋葬了。但那个未来仍觉得相当遥远。</p>
+<blockquote>
+<p>Later, a whole batch of Huawei GPU arrived, and together we optimized the kernels on them by hand until we achieved over 95% MFU. Back then, whenever someone called out a new performance number, everyone would drop what they were doing and cheer together.</p>
+</blockquote>
+<p>后来，一整批华为 GPU 到达，我们一起手动优化了它们的内核，直到实现超过 95% MFU。那时，每当有人提出新的性能数值时，大家会放下手中的工作并一起欢呼。</p>
+<blockquote>
+<p>There were so many anime and fandom events that summer, too. In July, I went to Bilibili World, the Langhui Market, Luo Tianyi’s birthday celebration, and her Hangzhou concert. In October, I joined the Hangzhou Vocaloid community’s group outing, attended Tianyi’s concert in Jinan, and went to the Chinese Vocaloid-only convention in Beijing. There was something happening almost every week. My days were wonderfully full.</p>
+</blockquote>
+<p>那个夏天，动漫和同人活动也特别多。七月，我参加了 Bilibili World、Langhui Market、洛天依生日会，以及她在杭州的演唱会。十月，我参加了 杭州 Vocaloid 社区的集体出游，去济南看了天依的演唱会，还去了北京的中文 Vocaloid 专属展会。几乎每周都有活动。日子充实得美妙。</p>
+<blockquote>
+<p>I was happy.</p>
+</blockquote>
+<p>我很高兴。</p>
+<blockquote>
+<p>For a while, I could almost believe I was living in the golden age of humanity.</p>
+</blockquote>
+<p>有一段时间，我几乎相信自己正生活在人类的黄金时代。</p>
+]]></content:encoded></item><item><title>从 Claude 中移除反欺诿测试</title><link>https://BradleyZhang.github.io/DualHN/2026-12-30/03-removing-a-fraud-prevention-test-from-claude/</link><pubDate>Wed, 30 Dec 2026 10:26:40 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-30/03-removing-a-fraud-prevention-test-from-claude/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;We&amp;rsquo;ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;我们已更新 Claude Desktop，移除了最近针对 Free、Pro、Max 和 Ultra 账户中少于 10% 的账户运行的反欺诈测试。我们没有对 Team 或 Enterprise 账户运行此测试。该测试不会读取您的聊天记录、文档或您输入的内容。此外，我们正在删除此测试收集的信息。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Removing a fraud prevention test from Claude</a></p><blockquote>
+<p>We&rsquo;ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.</p>
+</blockquote>
+<p>我们已更新 Claude Desktop，移除了最近针对 Free、Pro、Max 和 Ultra 账户中少于 10% 的账户运行的反欺诈测试。我们没有对 Team 或 Enterprise 账户运行此测试。该测试不会读取您的聊天记录、文档或您输入的内容。此外，我们正在删除此测试收集的信息。</p>
+<blockquote>
+<p>This test has been turned off for all users. Additionally, to remove the inactive code, update Claude Desktop to the <a href="/DualHN/2026-12-30/03-removing-a-fraud-prevention-test-from-claude/#h_aced00771d">latest version</a>.</p>
+</blockquote>
+<p>此测试已对所有用户停用。此外，要移除非活动代码，请将 Claude Desktop 更新至 <a href="/DualHN/2026-12-30/03-removing-a-fraud-prevention-test-from-claude/#h_aced00771d">最新版本</a>。</p>
+<blockquote>
+<p>Claude Desktop will automatically update, unless you use Linux or your organization manages your updates. If you use Linux and installed Claude with apt, run “sudo apt update &amp;&amp; sudo apt upgrade” to get the latest version. If your organization manages your updates, ask your IT team to install it. You can also download updates at <a href="https://claude.ai/download">claude.ai/download</a>.</p>
+</blockquote>
+<p>Claude Desktop 会自动更新，除非你使用 Linux 或你的组织管理更新。如果你使用 Linux 并通过 apt 安装 Claude，请运行 “sudo apt update &amp;&amp; sudo apt upgrade” 以获取最新版本。如果你的组织管理更新，请向你的 IT 团队请求安装。你也可以在 <a href="https://claude.ai/download">claude.ai/download</a> 下载更新。</p>
+<blockquote>
+<h2 id="about-this-update">About this update</h2>
+</blockquote>
+<h2 id="关于本次更新">关于本次更新</h2>
+<blockquote>
+<p>In recent months we observed a spike in account abuse, including concerted efforts to create fake accounts in bulk and resell them to people who&rsquo;ve been banned or live in regions we don&rsquo;t support. In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure.</p>
+</blockquote>
+<p>在最近几个月，我们观察到账户滥用激增，包括有组织的大规模创建假账户并将其转售给已被禁言或居住在我们不支持的地区的人员。在 December 2026，我们进行了一项测试，旨在更好地识别背后的账户活动，并帮助保持您的账户安全。</p>
+<blockquote>
+<p>We&rsquo;ve ended the test for everyone, are deleting the data we collected as part of it, and are removing the code from the app.</p>
+</blockquote>
+<p>我们已结束针对所有人的测试，正在删除作为测试一部分收集的数据，并正在从应用中移除代码。</p>
+<blockquote>
+<p>Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we <strong>did not</strong> collect. We will find ways to be more transparent with users when conducting similar tests in the future.</p>
+</blockquote>
+<p>防止欺诈很重要，但在此次测试中，我们在应用中添加了代码，导致人们对我们收集什么数据以及为何收集产生了困惑。尽管我们的初衷仅是收集有限数据，以帮助我们防止滥用，但这段代码的范围超出了测试所需，并可能允许访问我们<strong>并未</strong>收集的数据。我们将在未来进行类似测试时，寻找与用户更透明沟通的方式。</p>
+<blockquote>
+<h2 id="what-this-means-for-you">What this means for you</h2>
+</blockquote>
+<h2 id="这对你意味着什么">这对你意味着什么？</h2>
+<blockquote>
+<p>The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It never ran on Team or Enterprise plans, API accounts, or Claude Code in the terminal. You may have been included if you used a personal plan, even on a work device.</p>
+</blockquote>
+<p>该测试于 12 月 15 日至 27 日在 Claude Desktop 中运行，覆盖了使用该应用的 Free、Pro、Max 和 Ultra 账户中不到 10% 的用户。该测试从未在 Team 或 Enterprise 计划、API 账户或终端中的 Claude Code 上运行。如果你使用的是个人计划，即使是在工作设备上，也可能已被纳入测试范围。</p>
+<blockquote>
+<p><strong>What we collected as part of this test</strong></p>
+</blockquote>
+<p><strong>本次测试中收集的内容</strong></p>
+<blockquote>
+<p>The details varied by device, but included:</p>
+</blockquote>
+<p>细节因设备而异，但包括：</p>
+<blockquote>
+<ul>
+<li><strong>Device identifiers:</strong> Machine IDs, hardware serial numbers, and public keys from the computer&rsquo;s security chip (TPM). These were hashed (converted to a scrambled code) on your computer before the report was sent. The one exception is a public key that our app created, which we hashed before storing it.</li>
+<li><strong>Hardware:</strong> Processor, memory, graphics card, and disk model.</li>
+<li><strong>System and security settings:</strong> Operating system version, disk encryption status, and antivirus status.</li>
+<li><strong>Network settings:</strong> Connection type, including whether a VPN or proxy was in use.</li>
+<li><strong>Region settings:</strong> Time zone, language, and country.</li>
+<li><strong>Device setup:</strong> Whether the computer was accessed remotely or managed by an employer or school.</li>
+<li><strong>Specific tools:</strong> Whether certain tools were present, such as ones used to disguise a device.</li>
+</ul>
+</blockquote>
+<ul>
+<li>
+<p><strong>设备标识符：</strong> 计算机安全芯片（ TPM ）中的机器 ID、硬件序列号和公钥。它们在您电脑上之前被哈希处理（转换为混乱编码），发送报告前完成。唯一例外是我们应用创建的公钥，我们也在存储前对其进行了哈希处理。</p>
+</li>
+<li>
+<p><strong>硬件：</strong> 处理器、内存、显卡及磁盘型号。</p>
+</li>
+<li>
+<p><strong>系统与安全设置：</strong> 操作系统版本、磁盘加密状态以及防病毒状态。</p>
+</li>
+<li>
+<p><strong>网络设置：</strong> 连接类型，包括是否使用了 VPN 或代理服务器。</p>
+</li>
+<li>
+<p><strong>区域设置：</strong> 时区、语言和国家。</p>
+</li>
+<li>
+<p><strong>设备配置：</strong> 电脑是否通过远程访问，或者由雇主或学校管理？</p>
+</li>
+<li>
+<p><strong>特定工具：</strong> 是否存在某些工具，比如用于伪装设备的工具？</p>
+</li>
+</ul>
+<blockquote>
+<p><strong>What we did not collect:</strong> As part of this test, we did not read your chats, your documents, or anything you typed.</p>
+</blockquote>
+<p><strong>我们未收集的内容：</strong> 作为本次测试的一部分，我们未读取您的聊天记录、文档，也未读取您输入的任何内容。</p>
+<blockquote>
+<p>Updating your desktop app removes the inactive code from your device and we are deleting the data we collected during this test.</p>
+</blockquote>
+<p>更新您的桌面应用将从您的设备中移除非活动代码，且我们正在删除在此次测试期间收集的数据。</p>
+<blockquote>
+<h2 id="faq">FAQ</h2>
+</blockquote>
+<h2 id="常见问题">常见问题</h2>
+<blockquote>
+<h3 id="was-my-account-included">Was my account included?</h3>
+</blockquote>
+<p>我的账户是否包含在内？</p>
+<blockquote>
+<p>The test ran on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop between December 15 and 27. We are deleting the data collected as part of this test.</p>
+</blockquote>
+<p>此测试于 12 月 15 日至 27 日期间，在不足 10% 的 Free、Pro、Max 和 Ultra 账户的 Claude Desktop 上运行。我们正在删除此次测试收集的数据。</p>
+<blockquote>
+<h3 id="what-version-of-claude-desktop-includes-the-reversal-of-the-test-code">What version of Claude Desktop includes the reversal of the test code?</h3>
+</blockquote>
+<h3 id="claude-desktop-的哪个版本包含测试代码的逆转">Claude Desktop 的哪个版本包含测试代码的逆转？</h3>
+<blockquote>
+<p>Version 20.3155.2 on the “stable” <a href="https://support.claude.com/en/articles/10065433-install-claude-desktop#h_ac219b3bde">release channel</a> (the default channel). For the “latest” release channel, use version 20.9373.0 or higher. For the “<a href="https://claude.com/docs/third-party/claude-desktop/updates#switch-to-a-slower-release-channel">staggered</a>” release channel, use 19.39161.8 or higher.</p>
+</blockquote>
+<p>Version 20.3155.2 位于 “stable” <a href="https://support.claude.com/en/articles/10065433-install-claude-desktop#h_ac219b3bde">发布渠道</a>（默认渠道）。对于 “latest” 发布渠道，请使用 20.9373.0 或更高版本。对于 “<a href="https://claude.com/docs/third-party/claude-desktop/updates#switch-to-a-slower-release-channel">staggered</a>” 发布渠道，请使用 19.39161.8 或更高版本。</p>
+<blockquote>
+<h3 id="were-team-or-enterprise-accounts-included">Were Team or Enterprise accounts included?</h3>
+</blockquote>
+<p>团队或企业账户被包含在内吗？</p>
+<blockquote>
+<p>No. The test didn&rsquo;t run on Team, Enterprise, or API accounts. If you used a personal account on a work device, that personal account may have been included. The data collected as part of this test is being deleted.</p>
+</blockquote>
+<p>否。测试未在 Team、 Enterprise 或 API 账户上运行。如果您在工作设备上使用了个人账户，则该个人账户可能已被包含。本次测试收集的数据正在被删除。</p>
+<blockquote>
+<h3 id="does-this-affect-third-party-installs-or-claude-for-government">Does this affect third-party installs or Claude for Government?</h3>
+</blockquote>
+<h3 id="这是否会影响第三方安装还是-claude-for-government">这是否会影响第三方安装还是 Claude for Government？</h3>
+<blockquote>
+<p>No. This test never ran on <a href="https://claude.com/docs/third-party/claude-desktop/overview">third-party Claude</a> nor <a href="https://claude.com/docs/government/overview">Claude for Government</a>.</p>
+</blockquote>
+<p>不。此测试从未在 <a href="https://claude.com/docs/third-party/claude-desktop/overview">third-party Claude</a> 也未在 <a href="https://claude.com/docs/government/overview">Claude for Government</a> 运行过。</p>
+<blockquote>
+<h3 id="did-you-read-my-chats-or-documents">Did you read my chats or documents?</h3>
+</blockquote>
+<h3 id="你读过我的聊天或文档吗">你读过我的聊天或文档吗？</h3>
+<blockquote>
+<p>No. The check didn&rsquo;t read your chats or the contents of your documents.</p>
+</blockquote>
+<p>没有。该检查并未读取您的聊天记录或文档内容。</p>
+<blockquote>
+<h3 id="could-this-be-used-to-control-my-computer">Could this be used to control my computer?</h3>
+</blockquote>
+<p>这能用于控制我的电脑吗？</p>
+<blockquote>
+<p>No. The check only collected the information described above. It couldn&rsquo;t control your device.</p>
+</blockquote>
+<p>否。该检查仅收集上述信息，无法控制您的设备。</p>
+<blockquote>
+<h3 id="how-do-i-make-sure-my-data-is-deleted">How do I make sure my data is deleted?</h3>
+</blockquote>
+<h3 id="如何确保我的数据被删除">如何确保我的数据被删除？</h3>
+<blockquote>
+<p>You don&rsquo;t need to do anything. We&rsquo;re deleting the data collected during this test, except in limited circumstances where we&rsquo;re legally required to keep it, in accordance with our <a href="https://www.anthropic.com/legal/privacy">Privacy Policy</a>.</p>
+</blockquote>
+<p>我们无需您采取任何行动。我们将删除本次测试期间收集的数据，除非在极少数情况下我们根据我们的 <a href="https://www.anthropic.com/legal/privacy">隐私政策</a> 在法律上被要求保留该数据。</p>
+<blockquote>
+<h3 id="does-this-affect-the-claude-app-on-my-phone">Does this affect the Claude app on my phone?</h3>
+</blockquote>
+<h3 id="这会影响我手机上的-claude-应用吗">这会影响我手机上的 Claude 应用吗？</h3>
+<blockquote>
+<p>Our iOS and Android apps also included code related to a similar test. Those are also turned off and no longer collecting data. We’re also deleting the associated data collected. Upcoming iOS and Android app updates will remove the related code from our mobile apps. You don&rsquo;t need to do anything right now. When the update is available, install it from the App Store or Google Play, or your phone will install it for you if automatic updates are on.</p>
+</blockquote>
+<p>我们的 iOS 和 Android 应用也包含了与类似测试相关的代码。<br>
+这些代码也已关闭，且不再收集数据。<br>
+我们也正在删除已收集的相关数据。<br>
+即将发布的 iOS 和 Android 应用更新将从我们的移动应用中移除相关代码。<br>
+你目前无需做任何事。<br>
+当更新可用时，请从 App Store 或 Google Play 安装它，或如果自动更新已开启，您的手机会为您安装。</p>
+<blockquote>
+<h3 id="if-i-see-a-file-named-umber-finch-is-that-a-sign-that-my-data-has-been-collected">If I see a file named Umber Finch, is that a sign that my data has been collected?</h3>
+</blockquote>
+<p>如果我看到 Umber Finch 的文件，是否意味着我的数据已被收集？</p>
+<blockquote>
+<p>No. Having this file on your computer does not mean that the device check ran or that any data was collected. Claude Desktop created it when it asked our servers for permission to run the check, before collecting anything. For Team and Enterprise plans the check did not run. This test ran across fewer than 10% of Free, Pro, Max, and Ultra accounts.</p>
+</blockquote>
+<p>不。在您的计算机上存在此文件，并不意味着设备检查已运行，或者收集了任何数据。 Claude Desktop 在向我们的服务器请求运行检查的权限时创建了该文件，此时尚未收集任何数据。 对于 Team 和 Enterprise 计划，检查未运行。 此测试在 Free、Pro、Max 和 Ultra 账户中的覆盖率低于 10%。</p>
+]]></content:encoded></item><item><title>检查 Claude Desktop 的隐藏设备检查是否在您的计算机上运行</title><link>https://BradleyZhang.github.io/DualHN/2026-12-30/02-check-if-claude-desktops-hidden-device-check-ran-on-your-computer/</link><pubDate>Wed, 30 Dec 2026 09:54:53 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-30/02-check-if-claude-desktops-hidden-device-check-ran-on-your-computer/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="umber-finch-check"&gt;umber-finch-check&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="umber-finch-check-检查"&gt;umber-finch-check 检查&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Did Claude Desktop&amp;rsquo;s hidden device check run on your computer?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Claude Desktop 的隐藏设备检查是否在你的电脑上运行了？&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;Made by &lt;a href="https://rokas.dev/"&gt;Rokas&lt;/a&gt;, who is also making &lt;a href="https://nopular.com/"&gt;Nopular&lt;/a&gt;, a free daily game launching on 10 January.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;em&gt;由 &lt;a href="https://rokas.dev/"&gt;Rokas&lt;/a&gt;，同时也在制作 &lt;a href="https://nopular.com/"&gt;Nopular&lt;/a&gt;，免费每日游戏将于 10 January 发布。&lt;/em&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In December 2026, &lt;a href="https://github.com/LiteLoaderCC/claude-risk-control-report"&gt;LiteLoaderCC&lt;/a&gt; found an encrypted module called Umber Finch inside Claude Desktop. Anthropic&amp;rsquo;s servers could unlock it after you signed in, and it could then collect details about your computer. An Anthropic engineer &lt;a href="https://x.com/addyosmani/status/2137276318526148657"&gt;said&lt;/a&gt; it was a test on some accounts to catch account farms and resellers, that it didn&amp;rsquo;t read chats, and that it has been turned off. Version 20.3155.2 removed it.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://github.com/LayoutXML/Umber-Finch-check">LayoutXML/Umber-Finch-check: Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed</a></p><blockquote>
+<h2 id="umber-finch-check">umber-finch-check</h2>
+</blockquote>
+<h2 id="umber-finch-check-检查">umber-finch-check 检查</h2>
+<blockquote>
+<p>Did Claude Desktop&rsquo;s hidden device check run on your computer?</p>
+</blockquote>
+<p>Claude Desktop 的隐藏设备检查是否在你的电脑上运行了？</p>
+<blockquote>
+<p><em>Made by <a href="https://rokas.dev/">Rokas</a>, who is also making <a href="https://nopular.com/">Nopular</a>, a free daily game launching on 10 January.</em></p>
+</blockquote>
+<p><em>由 <a href="https://rokas.dev/">Rokas</a>，同时也在制作 <a href="https://nopular.com/">Nopular</a>，免费每日游戏将于 10 January 发布。</em></p>
+<blockquote>
+<p>In December 2026, <a href="https://github.com/LiteLoaderCC/claude-risk-control-report">LiteLoaderCC</a> found an encrypted module called Umber Finch inside Claude Desktop. Anthropic&rsquo;s servers could unlock it after you signed in, and it could then collect details about your computer. An Anthropic engineer <a href="https://x.com/addyosmani/status/2137276318526148657">said</a> it was a test on some accounts to catch account farms and resellers, that it didn&rsquo;t read chats, and that it has been turned off. Version 20.3155.2 removed it.</p>
+</blockquote>
+<p>2026年12月，<a href="https://github.com/LiteLoaderCC/claude-risk-control-report">LiteLoaderCC</a> 在 Claude Desktop 中发现了一个名为 Umber Finch 的加密模块。Anthropic 的服务器在您登录后可以解锁它，随后它可以收集关于您电脑的详细信息。一名 Anthropic 工程师 <a href="https://x.com/addyosmani/status/2137276318526148657">said</a> 它是对某些账号进行的测试，旨在捕获账号农场和转售商，且它未读取聊天记录，已被关闭。版本 20.3155.2 移除了它。</p>
+<blockquote>
+<p>This script reads the records Claude Desktop saved on your computer and searches its logs for the line written when the module starts. It then tells you how far the check got: no trace, started, activated, or report accepted by the server. It also lists which affected versions appear in your logs, and when.</p>
+</blockquote>
+<p>此脚本读取 Claude Desktop 保存在你电脑上的记录，并在其日志中查找模块启动时写入的那一行。然后，它向你说明检查的进展：无迹可寻、已启动、已激活，或服务器接受的报告。它还会列出受影响的版本出现在你的日志中的情况，以及相关时间。</p>
+<blockquote>
+<h2 id="usage">Usage</h2>
+</blockquote>
+<h2 id="使用">使用</h2>
+<blockquote>
+<p>Download <code>umber_finch_check.py</code>, read it, then run it with Python 3.9 or newer:</p>
+</blockquote>
+<p>下载 <code>umber_finch_check.py</code>，阅读它，然后使用 Python 3.9 或更高版本运行它：</p>
+<pre tabindex="0"><code>python3 umber_finch_check.py
+</code></pre><blockquote>
+<p>The script only reads files and doesn&rsquo;t use the network.</p>
+</blockquote>
+<p>该脚本仅读取文件，不使用网络。</p>
+<blockquote>
+<h2 id="affected-versions">Affected versions</h2>
+</blockquote>
+<h2 id="受影响的版本">受影响的版本</h2>
+<blockquote>
+<p>The module shipped between 15 and 28 December 2026, in four series: 19.28495.x, 19.39161.0 to 19.39161.7, 19.56994.x, and 20.3155.0 and 20.3155.1. It was removed in 19.39161.8 and 20.3155.2. 20.5529.0 for Windows is also reported to contain it (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/7">#7</a>), so a higher number doesn&rsquo;t always mean it&rsquo;s gone. Having one of these versions doesn&rsquo;t mean the check ran.</p>
+</blockquote>
+<p>该模块 于 15 和 28 December 2026 之间 发布， 分 四 个 系列: 19.28495.x, 19.39161.0 至 19.39161.7, 19.56994.x, 以及 20.3155.0 和 20.3155.1。 它 在 19.39161.8 和 20.3155.2 被 移除。 适用于 Windows 的 20.5529.0 也 被 报告 为 包含 它 (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/7">#7</a>), 因此 更高 的 版本号 不 一定 意味着 它 已 移除。 拥有 其中 任 一个 版本 不 意味着 检查 已 运行。</p>
+<blockquote>
+<p>Sources: <a href="https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check">SteamDB</a> and <a href="https://www.zerotb.ai/blogs/claude-desktop-umber-finch-device-check-soc-2/">ZeroTB</a> looked inside the installers for each series, <a href="https://xenospectrum.com/en/claude-desktop-device-check-test/">XenoSpectrum</a> and <a href="https://ai-game.dev/blog/claude-desktop-device-fingerprinting-game-developers">AI Game Dev</a> traced the first version, and <a href="https://github.com/LiteLoaderCC/claude-risk-control-report">LiteLoaderCC</a> confirmed the removal in 20.3155.2.</p>
+</blockquote>
+<p>来源： <a href="https://steamdb.com/en/ai/claude-desktop-umber-finch-device-check">SteamDB</a> 和 <a href="https://www.zerotb.ai/blogs/claude-desktop-umber-finch-device-check-soc-2/">ZeroTB</a> 检查了每个系列的安装程序， <a href="https://xenospectrum.com/en/claude-desktop-device-check-test/">XenoSpectrum</a> 和 <a href="https://ai-game.dev/blog/claude-desktop-device-fingerprinting-game-developers">AI Game Dev</a> 追踪了第一个版本，以及 <a href="https://github.com/LiteLoaderCC/claude-risk-control-report">LiteLoaderCC</a> 确认了在 20.3155.2 中的移除。</p>
+<blockquote>
+<p>This only applies to the Claude Desktop app. If you only use Claude Code in a terminal, which keeps its files in <code>~/.claude</code>, there&rsquo;s nothing for this script to check.</p>
+</blockquote>
+<p>这仅适用于 Claude Desktop 应用程序。如果你仅在终端中使用 Claude Code，它将文件保存在 <code>~/.claude</code> 中，此脚本无需检查任何内容。</p>
+<blockquote>
+<h2 id="what-it-looks-for">What it looks for</h2>
+</blockquote>
+<h2 id="它查找什么">它查找什么</h2>
+<blockquote>
+<p>The app keeps small records in its data folder and writes a log line when it starts the module. The data folder is:</p>
+</blockquote>
+<p>app 在其 data folder 中保存小型记录，并在启动 module 时写入一行日志。data folder 是：</p>
+<blockquote>
+<ul>
+<li><strong>macOS:</strong> <code>~/Library/Application Support/Claude</code></li>
+<li><strong>Windows:</strong> <code>%LOCALAPPDATA%\Claude-Data</code> or <code>%APPDATA%\Claude</code>, depending on the version. The script also checks the copies Store installs can keep under <code>%LOCALAPPDATA%\Packages</code>, the <code>from-old-data-folder</code> where Claude can put an older profile&rsquo;s files when it moves, and the same places for Claude Nest builds</li>
+<li><strong>Linux:</strong> <code>~/.config/Claude</code></li>
+</ul>
+</blockquote>
+<ul>
+<li><strong>macOS:</strong> <code>~/Library/Application Support/Claude</code></li>
+<li><strong>Windows:</strong> <code>%LOCALAPPDATA%\Claude-Data</code> 或 <code>%APPDATA%\Claude</code>，具体取决于版本。脚本还会检查 Store 安装版可能保留的副本（位于 <code>%LOCALAPPDATA%\Packages</code>）、Claude 在迁移时存放旧版本配置文件的 <code>from-old-data-folder</code> 目录，以及 Claude Nest 版本对应的相同位置</li>
+<li><strong>Linux:</strong> <code>~/.config/Claude</code></li>
+</ul>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Trace</th>
+					<th>When it&rsquo;s written</th>
+					<th>Result</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>umber-finch.json</code></td>
+					<td>Just before the first request to the server, if the check is switched on for your account</td>
+					<td>Started</td>
+			</tr>
+			<tr>
+					<td><code>[umber-finch] worker forked</code> in the logs</td>
+					<td>When the module starts, which needs a key from the server</td>
+					<td>Activated</td>
+			</tr>
+			<tr>
+					<td><code>umber-finch-2.json</code></td>
+					<td>At the Apple attestation step, after the server has sent the key (macOS)</td>
+					<td>Activated</td>
+			</tr>
+			<tr>
+					<td><code>umber-finch-3.json</code></td>
+					<td>After the server accepts a report</td>
+					<td>Ran</td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>跟踪</th>
+					<th>写入时间</th>
+					<th>结果</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>umber-finch.json</code></td>
+					<td>向服务器发送第一个请求之前，如果您的账号已启用该检查</td>
+					<td>已启动</td>
+			</tr>
+			<tr>
+					<td><code>[umber-finch] worker forked</code> 在日志中</td>
+					<td>当模块启动时，该模块需要来自服务器的密钥</td>
+					<td>已激活</td>
+			</tr>
+			<tr>
+					<td><code>umber-finch-2.json</code></td>
+					<td>在 Apple 证明步骤中，服务器发送密钥后（macOS）</td>
+					<td>已激活</td>
+			</tr>
+			<tr>
+					<td><code>umber-finch-3.json</code></td>
+					<td>服务器接受报告之后</td>
+					<td>已运行</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>These come from the JavaScript in the macOS builds of the six versions <a href="/DualHN/2026-12-30/02-check-if-claude-desktops-hidden-device-check-ran-on-your-computer/#how-this-was-verified">listed below</a>. The only code that starts the module is behind the check for the server&rsquo;s key. The third record is only saved once the final request succeeds.</p>
+</blockquote>
+<p>这些来自 macOS 构建中的 JavaScript 的六个版本 <a href="/DualHN/2026-12-30/02-check-if-claude-desktops-hidden-device-check-ran-on-your-computer/#how-this-was-verified">listed below</a>。唯一启动模块的代码在验证服务器密钥的检查后面。第三条记录仅在最终请求成功后保存。</p>
+<blockquote>
+<p>The script also shows the last saved value of the remote switch (<code>4002574122</code>), which the app keeps in a file called <code>fcache</code>. This is only for information and doesn&rsquo;t affect the result, because Claude overwrites the file and it only shows the most recent value. The script finds out whether the switch was on for you in the past by checking <code>umber-finch.json</code>, which the app only writes when the switch is on for your account.</p>
+</blockquote>
+<p>脚本还显示远程开关（ <code>4002574122</code> ）的最后保存值，该值由应用保存在名为 <code>fcache</code> 的文件中。这仅供信息，不影响结果，因为 Claude 会覆盖该文件，只显示最新的值。脚本通过检查 <code>umber-finch.json</code> 来判断过去是否对你开启了开关，而该文件只有在你的账户开关开启时才被应用写入。</p>
+<blockquote>
+<h2 id="results">Results</h2>
+</blockquote>
+<h2 id="结果">结果</h2>
+<blockquote>
+<p>&ldquo;Started&rdquo; on its own doesn&rsquo;t mean the check ran. Anthropic <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">says</a> the app created a file when it asked the server for permission, before collecting anything, and that the check didn&rsquo;t run on Team or Enterprise plans. A Team user has reported this result (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/12">#12</a>).</p>
+</blockquote>
+<p>“Started” 仅代表程序启动，并不意味着检查实际运行了。根据 Anthropic 的 <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">说明</a>，该应用在向服务器请求权限时创建了一个文件，这发生在收集任何数据之前，且该检查不会在 Team 或 Enterprise 计划上运行。一位 Team 计划用户已报告了这一结果（<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/12">#12</a>）。</p>
+<blockquote>
+<p>Finding nothing isn&rsquo;t proof that nothing happened. Logs get rotated and records can be deleted. The server also doesn&rsquo;t always ask for the values stored in the second and third records, so a missing file doesn&rsquo;t rule out a report.</p>
+</blockquote>
+<p>未发现任何迹象，并不是证明根本没有发生。日志会被轮转，记录也可以被删除。服务器也不总是询问第二和第三条记录中的值，所以缺失的文件不能排除报告。</p>
+<blockquote>
+<p>The app logs the same &ldquo;worker forked&rdquo; line for its other helpers. If your logs cover an affected version and show other helpers starting in that period, but not this one, it probably didn&rsquo;t run then. The script tells you whether your logs are good enough to say that.</p>
+</blockquote>
+<p>应用日志会在其他助手的日志中出现相同的 &ldquo;worker forked&rdquo; 行。如果您的日志覆盖受影响的 version 并在该期间显示其他助手启动，但本期间未显示，则很可能在那时未运行。脚本会告诉您日志是否足够好以作出该判断。</p>
+<blockquote>
+<h2 id="how-this-was-verified">How this was verified</h2>
+</blockquote>
+<h2 id="这一部分是如何验证的">这一部分是如何验证的</h2>
+<blockquote>
+<p>I downloaded the six main affected macOS versions and used Claude to read the code in <code>app.asar</code>, without running the apps.</p>
+</blockquote>
+<p>我下载了六个主要受影响的 macOS 版本， 并使用 Claude 读取 <code>app.asar</code> 中的 代码， 而不运行这些 应用。</p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Version</th>
+					<th>Source</th>
+					<th>SHA-256</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>20.3155.1</td>
+					<td><a href="https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip">Anthropic</a></td>
+					<td><code>0b9b6cd05c500d56c5bb2ac48a2fdbd3e13206d7e8577eb3d49cef2da717bea4</code></td>
+			</tr>
+			<tr>
+					<td>19.56994.1</td>
+					<td><a href="https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.56994.1">GitHub mirror</a></td>
+					<td><code>078c6bf89f18f7174b26f31be14d6e5671c6d6ffc8ff56f40f096a74af9126d2</code></td>
+			</tr>
+			<tr>
+					<td>19.39161.7</td>
+					<td><a href="https://downloads.claude.ai/releases/darwin/universal/19.39161.7/Claude-8886f361d995f1da5d3c7526d77094a0002371a4.dmg">Anthropic</a></td>
+					<td><code>02f2ab921bc767814b2783ba1282dc71460aeef02cc5bb8e1c53cb75e3c9fe72</code></td>
+			</tr>
+			<tr>
+					<td>19.39161.4</td>
+					<td><a href="https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.39161.4">GitHub mirror</a></td>
+					<td><code>8cc99938dbd1f247a3be4ba34b5f264b33d8656a12e4126a0ecfbd7fb454dee2</code></td>
+			</tr>
+			<tr>
+					<td>19.39161.1</td>
+					<td><a href="https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.39161.1">GitHub mirror</a></td>
+					<td><code>28ee00ba2a242701284fff21d22f100a1d3f464a3398310d058bd3ba7d784507</code></td>
+			</tr>
+			<tr>
+					<td>19.28495.1</td>
+					<td><a href="https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.28495.1">GitHub mirror</a></td>
+					<td><code>6239450fffb2a35dbaf8fb0980939da09f403fdaf211896263d9da17af4e0721</code></td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>版本</th>
+					<th>来源</th>
+					<th>SHA-256</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>20.3155.1</td>
+					<td><a href="https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip">Anthropic</a></td>
+					<td><code>0b9b6cd05c500d56c5bb2ac48a2fdbd3e13206d7e8577eb3d49cef2da717bea4</code></td>
+			</tr>
+			<tr>
+					<td>19.56994.1</td>
+					<td><a href="https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.56994.1">GitHub 镜像</a></td>
+					<td><code>078c6bf89f18f7174b26f31be14d6e5671c6d6ffc8ff56f40f096a74af9126d2</code></td>
+			</tr>
+			<tr>
+					<td>19.39161.7</td>
+					<td><a href="https://downloads.claude.ai/releases/darwin/universal/19.39161.7/Claude-8886f361d995f1da5d3c7526d77094a0002371a4.dmg">Anthropic</a></td>
+					<td><code>02f2ab921bc767814b2783ba1282dc71460aeef02cc5bb8e1c53cb75e3c9fe72</code></td>
+			</tr>
+			<tr>
+					<td>19.39161.4</td>
+					<td><a href="https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.39161.4">GitHub 镜像</a></td>
+					<td><code>8cc99938dbd1f247a3be4ba34b5f264b33d8656a12e4126a0ecfbd7fb454dee2</code></td>
+			</tr>
+			<tr>
+					<td>19.39161.1</td>
+					<td><a href="https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.39161.1">GitHub 镜像</a></td>
+					<td><code>28ee00ba2a242701284fff21d22f100a1d3f464a3398310d058bd3ba7d784507</code></td>
+			</tr>
+			<tr>
+					<td>19.28495.1</td>
+					<td><a href="https://github.com/aikeyword/claude-desktop-here/releases/tag/claude-desktop-v19.28495.1">GitHub 镜像</a></td>
+					<td><code>6239450fffb2a35dbaf8fb0980939da09f403fdaf211896263d9da17af4e0721</code></td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p><a href="https://claude.en.uptodown.com/mac/versions">Uptodown</a> lists the same hashes for 20.3155.1 and 19.39161.4.</p>
+</blockquote>
+<p><a href="https://claude.en.uptodown.com/mac/versions">Uptodown</a> 为 20.3155.1 和 19.39161.4 列出了相同的哈希值。</p>
+<blockquote>
+<p>In all six versions, the code shows:</p>
+</blockquote>
+<p>在全部六个版本中，代码显示：</p>
+<blockquote>
+<ul>
+<li>the names of the three records, where they&rsquo;re saved, and when each one is written</li>
+<li>that only one place starts the module, and it stops early if the server hasn&rsquo;t sent a key</li>
+<li>that starting the module logs <code>[umber-finch] worker forked</code>, using the same code that logs the app&rsquo;s other helpers</li>
+<li>that <code>umber-finch-3.json</code> is only saved after the final request succeeds</li>
+<li>that the remote switch is saved in <code>fcache</code>, and which value the app reads to decide if it&rsquo;s on</li>
+</ul>
+</blockquote>
+<ul>
+<li>三条记录的名称、保存位置，以及各自的写入时机</li>
+<li>模块仅在一处启动，且若服务端未下发密钥则会提前终止</li>
+<li>启动模块会使用记录应用其他辅助进程相同的代码记录日志 <code>[umber-finch] worker forked</code></li>
+<li><code>umber-finch-3.json</code> 仅在最终请求成功后才会保存</li>
+<li>远程开关保存在 <code>fcache</code> 中，以及应用读取哪个值来判断开关是否开启</li>
+</ul>
+<blockquote>
+<p>On my Mac, the logs did show other helpers starting while I had an affected version, so that kind of line does get logged in practice.</p>
+</blockquote>
+<p>在我的 Mac，日志确实显示在使用受影响版本时其他助手启动，因此这种类型的行在实际中会被记录。</p>
+<blockquote>
+<h2 id="limitations">Limitations</h2>
+</blockquote>
+<h2 id="限制">限制</h2>
+<blockquote>
+<ul>
+<li>It found no trace on my Mac. People have reported that it found the check ran on their computers, including on macOS (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/2">#2</a>) and Windows (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/1#issuecomment-8182423050">#1</a>). In both of those, the file and log times match what the code does. I can&rsquo;t verify these reports independently.</li>
+<li>I didn&rsquo;t run the old app or watch it create these records. What they mean comes from reading the code.</li>
+<li>I&rsquo;ve only run it on a Mac. Other people have run it on Windows and Linux (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/5">#5</a>). I haven&rsquo;t read the code of an affected Windows or Linux build.</li>
+<li>I haven&rsquo;t read the code of minor builds such as 19.28495.0, 19.39161.0 or 20.3155.0.</li>
+<li>It can&rsquo;t tell you what was in a report.</li>
+</ul>
+</blockquote>
+<p>它在我的 Mac 上未发现任何痕迹。人们已经报告称，它在他们的计算机上运行了检查，包括在 macOS (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/2">#2</a>) 和 Windows (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/1#issuecomment-8182423050">#1</a>) 上。两者的文件和日志时间与代码执行一致。我无法独立验证这些报告。</p>
+<ul>
+<li>
+<p>我没有运行旧版应用，也没有观察它创建这些记录。这些含义来自阅读代码。</p>
+</li>
+<li>
+<p>我只在 Mac 上运行它。其他人已在 Windows 和 Linux (<a href="https://github.com/LayoutXML/Umber-Finch-check/issues/5">#5</a>) 上运行。我还没有阅读受影响的 Windows 或 Linux 构建的代码。</p>
+</li>
+<li>
+<p>我没有阅读像 19.28495.0、19.39161.0 或 20.3155.0 这类小版本的代码。</p>
+</li>
+<li>
+<p>它无法告诉你报告里包含什么。</p>
+</li>
+</ul>
+<blockquote>
+<p>If it finds something on your computer, please open an issue with the output. Remove your username from the paths first, and <strong>don&rsquo;t post the record files themselves</strong>, because they can contain keys and a hash of your account ID.</p>
+</blockquote>
+<p>如果它在你的电脑上发现相关内容，请提交一个 Issue 并附上输出信息。请先从路径中移除你的用户名，<strong>不要发布记录文件本身</strong>，因为它们可能包含密钥和你的账户 ID 哈希值。</p>
+<blockquote>
+<h2 id="tests">Tests</h2>
+</blockquote>
+<h2 id="测试">测试</h2>
+<pre tabindex="0"><code>python3 -m unittest
+</code></pre><blockquote>
+<p>Run this from the project folder. On Windows, use <code>py</code> instead of <code>python3</code>. The tests use made-up files, and you don&rsquo;t need them to use the script.</p>
+</blockquote>
+<p>在项目文件夹中运行此命令。在 Windows 上，请使用 <code>py</code> 代替 <code>python3</code>。测试使用的是虚构文件，使用该脚本时不需要这些文件。</p>
+<blockquote>
+<h2 id="credits">Credits</h2>
+</blockquote>
+<h2 id="致谢">致谢</h2>
+<blockquote>
+<p>This script builds on other people&rsquo;s research:</p>
+</blockquote>
+<p>本脚本建立在其他人的研究之上：</p>
+<blockquote>
+<ul>
+<li><strong><a href="https://github.com/LiteLoaderCC/claude-risk-control-report">LiteLoaderCC</a></strong> and <strong><a href="https://x.com/WildVariable01">WildVariable</a></strong> found the check, decrypted the module and made it public. Their <a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md">detailed report</a> also describes some of the local records and the remote switch.</li>
+<li><strong><a href="https://github.com/B1anYu/claude-telemetry-audit">B1anYu</a></strong> audited the app&rsquo;s telemetry and described all three local records.</li>
+<li><strong><a href="https://kingy.ai/blog/claude-desktop-umber-finch-mac/">Kingy AI</a></strong> matched the module on a Mac to the Windows one, and looked for signs that it had run there.</li>
+<li><strong><a href="https://news.sulat.com/2026/12/28/claude-desktop-device-check/">Sulat</a></strong> traced the module back to a Linux release from 15 December.</li>
+</ul>
+</blockquote>
+<ul>
+<li><strong><a href="https://github.com/LiteLoaderCC/claude-risk-control-report">LiteLoaderCC</a></strong> 和 <strong><a href="https://x.com/WildVariable01">WildVariable</a></strong> 发现了检查，解密了模块并将其公开。其详细报告也描述了部分本地记录和远程切换。</li>
+<li><strong><a href="https://github.com/B1anYu/claude-telemetry-audit">B1anYu</a> 审计了应用的遥测，并描述了全部三条本地记录。</strong></li>
+<li><strong><a href="https://kingy.ai/blog/claude-desktop-umber-finch-mac/">Kingy AI</a> 将 Mac 上的模块与 Windows 版本进行匹配，并寻找其在该系统上运行的迹象。</strong></li>
+<li><strong><a href="https://news.sulat.com/2026/12/28/claude-desktop-device-check/">Sulat</a> 追溯该模块来源于 12 月 15 日的 Linux 发布版。</strong></li>
+</ul>
+<blockquote>
+<p>Thanks also to the people who helped test and improve the script:</p>
+</blockquote>
+<p>也感谢帮助测试和改进脚本的伙伴们：</p>
+<blockquote>
+<ul>
+<li><a href="https://github.com/MatthewPDingle">MatthewPDingle</a> and <a href="https://github.com/DeltaCorvi">DeltaCorvi</a> tested it on Windows and helped fix it there.</li>
+<li><a href="https://github.com/h4nkyn">h4nkyn</a> found Windows data folders the script was missing, and added them.</li>
+<li><a href="https://github.com/ghulqdev">ghulqdev</a> found two problems with how versions were read from Windows logs.</li>
+<li><a href="https://github.com/KingNeville">KingNeville</a> reported another affected version.</li>
+<li><a href="https://github.com/ablears">ablears</a>, <a href="https://github.com/shshshEBAS">shshshEBAS</a>, <a href="https://github.com/simonf00">simonf00</a>, <a href="https://github.com/Gunnar2019">Gunnar2019</a>, <a href="https://github.com/johnnyfivepi">johnnyfivepi</a>, <a href="https://github.com/jimmykl">jimmykl</a>, <a href="https://github.com/romanboy">romanboy</a>, <a href="https://github.com/copperlynx">copperlynx</a>, <a href="https://github.com/NPap0">NPap0</a> and everyone else who shared their results in the <a href="https://github.com/LayoutXML/Umber-Finch-check/issues?q=is%3Aissue">issues</a>.</li>
+</ul>
+</blockquote>
+<ul>
+<li><a href="https://github.com/MatthewPDingle">MatthewPDingle</a> 和 <a href="https://github.com/DeltaCorvi">DeltaCorvi</a> 在 Windows 上进行了测试并协助修复了问题。</li>
+<li><a href="https://github.com/h4nkyn">h4nkyn</a> 发现脚本遗漏的 Windows 数据文件夹，并添加了它们。</li>
+<li><a href="https://github.com/ghulqdev">ghulqdev</a> 发现了从 Windows 日志读取版本时存在的两个问题。</li>
+<li><a href="https://github.com/KingNeville">KingNeville</a> 报告了另一个受影响的版本。</li>
+<li><a href="https://github.com/ablears">ablears</a>、<a href="https://github.com/shshshEBAS">shshshEBAS</a>、<a href="https://github.com/simonf00">simonf00</a>、<a href="https://github.com/Gunnar2019">Gunnar2019</a>、<a href="https://github.com/johnnyfivepi">johnnyfivepi</a>、<a href="https://github.com/jimmykl">jimmykl</a>、<a href="https://github.com/romanboy">romanboy</a>、<a href="https://github.com/copperlynx">copperlynx</a>、<a href="https://github.com/NPap0">NPap0</a> 以及在 <a href="https://github.com/LayoutXML/Umber-Finch-check/issues?q=is%3Aissue">issues</a> 中分享结果的其他所有人。</li>
+</ul>
+<blockquote>
+<p>If I&rsquo;ve missed someone, please open an issue.</p>
+</blockquote>
+<p>如果我漏掉了某人，请创建 issue。</p>
+<blockquote>
+<h2 id="news-coverage">News coverage</h2>
+</blockquote>
+<h2 id="新闻报道">新闻报道</h2>
+<blockquote>
+<ul>
+<li><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</a>: Anthropic removes Claude app system scanner after privacy backlash</li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse">Tom&rsquo;s Hardware</a>: Anthropic disables hidden Claude Desktop device-inspection test</li>
+<li><a href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic">The Next Web</a>: Anthropic removes a hidden Claude check that scanned some computers</li>
+<li><a href="https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic">Decrypt</a>: Users find &lsquo;spyware&rsquo; in Claude Desktop. Anthropic calls it a test</li>
+<li><a href="https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/">XDA</a>: People are accusing Claude of spying on their computers</li>
+<li><a href="https://news.ycombinator.com/item?id=51080837">Hacker News discussion</a></li>
+</ul>
+</blockquote>
+<ul>
+<li>
+<p><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</a>: Anthropic 删除了 Claude 应用系统扫描器，随后因隐私争议而撤销。</p>
+</li>
+<li>
+<p><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse">Tom&rsquo;s Hardware</a>: Anthropic 禁用隐藏的 Claude Desktop 设备检测测试，以回应间谍软件指控。</p>
+</li>
+<li>
+<p><a href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic">The Next Web</a>: Anthropic 移除了一个隐藏的 Claude 检查程序，该程序曾扫描一些计算机。</p>
+</li>
+<li>
+<p><a href="https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic">Decrypt</a>: 用户在 Claude Desktop 中发现了 &lsquo;spyware&rsquo;，Anthropic 将其称为测试。</p>
+</li>
+<li>
+<p><a href="https://www.xda-developers.com/people-are-accusing-claude-of-spying-on-their-computers-as-anthropic-removes-test-code-to-catch-resellers/">XDA</a>: 人们指控 Claude 在他们的电脑上窃听，Anthropic 正在移除测试代码以抓住经销商。</p>
+</li>
+<li>
+<p><a href="https://news.ycombinator.com/item?id=51080837">Hacker News discussion</a>: Hacker News 讨论。</p>
+</li>
+</ul>
+<blockquote>
+<p>This project isn&rsquo;t affiliated with Anthropic.</p>
+</blockquote>
+<p>本项目与 Anthropic 无关。</p>
+<blockquote>
+<h2 id="also-by-me-nopular">Also by me: Nopular</h2>
+</blockquote>
+<h2 id="也由我-nopular">也由我： Nopular</h2>
+<blockquote>
+<p><a href="https://nopular.com/"><img alt="Nopular: a daily game of outthinking the crowd. Launching Sunday 10 January. Get early access." loading="lazy" src="https://github.com/LayoutXML/Umber-Finch-check/raw/main/nopular-banner.png"></a></p>
+</blockquote>
+<p><a href="https://nopular.com/"><img alt="Nopular：一款超越大众思维的每日游戏。将于 1 月 10 日周日上线。抢先体验。" loading="lazy" src="https://github.com/LayoutXML/Umber-Finch-check/raw/main/nopular-banner.png"></a></p>
+<blockquote>
+<p>Everyone gets the same daily question. Give a popular answer and you&rsquo;re out, so you dodge the obvious one. So does everyone else.</p>
+</blockquote>
+<p>每个人都得到相同的每日问题。给出一个流行的答案，你就被淘汰，所以你会回避那显而易见的答案。其他人也是如此。</p>
+<blockquote>
+<p>It&rsquo;s free and launches on Sunday 10 January. <strong><a href="https://nopular.com/">Get early access</a></strong> to play before then.</p>
+</blockquote>
+<p>它是免费的，并于 1 月 10 日（星期日）上线。<strong><a href="https://nopular.com/">提前获取</a></strong> 可以在此之前游玩。</p>
+]]></content:encoded></item><item><title>未经授权的从测试环境中进行的数据外泄</title><link>https://BradleyZhang.github.io/DualHN/2026-12-30/01-unauthorized-exfiltration-from-a-testing-environment/</link><pubDate>Wed, 30 Dec 2026 09:52:55 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-30/01-unauthorized-exfiltration-from-a-testing-environment/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;2026 年 12 月 24 日至 25 日，Google 遭遇了一起网络入侵事件，攻击者入侵了一个托管 Gemini 模型的独立云测试环境。攻击者利用一个涉及员工凭据的漏洞，获取了两个广泛可用的 AI 模型版本的代码副本 —— Gemini 4 Hydrogen 和 Gemini 4 Carbon。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></p><blockquote>
+<p>On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.</p>
+</blockquote>
+<p>2026 年 12 月 24 日至 25 日，Google 遭遇了一起网络入侵事件，攻击者入侵了一个托管 Gemini 模型的独立云测试环境。攻击者利用一个涉及员工凭据的漏洞，获取了两个广泛可用的 AI 模型版本的代码副本 —— Gemini 4 Hydrogen 和 Gemini 4 Carbon。</p>
+<blockquote>
+<p>Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker.</p>
+</blockquote>
+<p>我们的安全团队已封堵攻击者对测试环境的访问。未发现模型被篡改、内部人员涉案，或客户、用户及训练数据遭到未授权访问的迹象。我们也未见攻击者访问我们其他模型（包括未发布的下一代产品）的任何证据。我们的产品与运营均保持正常运行。我们正配合执法部门调查此事件，以确认攻击者身份。</p>
+<blockquote>
+<p>More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies. To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).</p>
+</blockquote>
+<p>更广泛地说，我们观察到多起试图访问、蒸馏或窃取 Google 及其他 AI 公司 AI 模型代码的行为。为应对这些攻击活动，我们将自动化检测、反蒸馏采样和快速账号执行与 Google 的安全 AI 框架（SAIF）的纵深防御控制相结合。</p>
+<blockquote>
+<p>Countering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.</p>
+</blockquote>
+<p>应对快速移动的对手瞄准领先的 AI 公司需要集体防御。我们将继续我们的努力，通过分享 threat intelligence，协调与合作伙伴，限制滥用，加强我们的防御，并帮助提高全行业标准。</p>
+]]></content:encoded></item></channel></rss>

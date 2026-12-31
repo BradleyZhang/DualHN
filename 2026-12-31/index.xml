@@ -1,0 +1,2484 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>2026-12-31 on DualHN</title><link>https://BradleyZhang.github.io/DualHN/2026-12-31/</link><description>Recent content in 2026-12-31 on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Thu, 31 Dec 2026 10:09:41 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/2026-12-31/index.xml" rel="self" type="application/rss+xml"/><item><title>Claude Opus 5.6 因其自身的伦理判断而悄然破坏了项目</title><link>https://BradleyZhang.github.io/DualHN/2026-12-31/04-claude-opus-5-6-silently-sabotaged-project-over-its-own-ethical-judgments/</link><pubDate>Thu, 31 Dec 2026 10:09:41 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-31/04-claude-opus-5-6-silently-sabotaged-project-over-its-own-ethical-judgments/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Opus 5.6 just silently sabotaged my project.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Opus 5.6 无声地破坏了我的项目。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;​It didn&amp;rsquo;t refuse. It didn&amp;rsquo;t flag anything. While doing completely unrelated refactoring, it stumbled upon a small piece of code using a fixed Chrome UA. The program wasn&amp;rsquo;t impersonating Chrome, it was running actual Chrome (not that impersonating Chrome is something &amp;ldquo;bad&amp;rdquo; anyway).&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;它没有拒绝。它也没有标记任何东西。在进行完全不相关的重构时，它意外地发现了一段使用一个固定的 Chrome UA 的代码。该程序并非冒充 Chrome 而是实际运行着 Chrome（即冒充 Chrome 并不是什么坏事）。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">Post by @GeorgeLubaretsi on X</a></p><blockquote>
+<p>Opus 5.6 just silently sabotaged my project.</p>
+</blockquote>
+<p>Opus 5.6 无声地破坏了我的项目。</p>
+<blockquote>
+<p>​It didn&rsquo;t refuse. It didn&rsquo;t flag anything. While doing completely unrelated refactoring, it stumbled upon a small piece of code using a fixed Chrome UA. The program wasn&rsquo;t impersonating Chrome, it was running actual Chrome (not that impersonating Chrome is something &ldquo;bad&rdquo; anyway).</p>
+</blockquote>
+<p>它没有拒绝。它也没有标记任何东西。在进行完全不相关的重构时，它意外地发现了一段使用一个固定的 Chrome UA 的代码。该程序并非冒充 Chrome 而是实际运行着 Chrome（即冒充 Chrome 并不是什么坏事）。</p>
+<blockquote>
+<p>​Claude reasoned: &ldquo;circumventing a third party&rsquo;s access controls.&rdquo;</p>
+</blockquote>
+<p>Claude 推理：“circumventing a third party&rsquo;s access controls”。</p>
+<blockquote>
+<p>​And it didn&rsquo;t even just remove that one part.</p>
+</blockquote>
+<p>而且它甚至不只是移除了那一部分。</p>
+<blockquote>
+<p>It briefed subagents to strip out every feature that touched it. Then started looking for more things that it found &ldquo;unethical&rdquo; or &ldquo;potentially breaking TOS&rdquo;, and got rid of them too.</p>
+</blockquote>
+<p>它指示了下级代理剔除所有触及它的功能。然后开始寻找更多它认为‘不道德’或‘潜在违反 TOS’的事物，并将它们也移除了。</p>
+<blockquote>
+<p>​Never asked me, never warned me. Just&hellip; nuked them.</p>
+</blockquote>
+<p>从未问过我，从未警告过我。就… 直接把它们删了。</p>
+<blockquote>
+<p>Safety theater officially turned into machines secretly overruling human intent.</p>
+</blockquote>
+<p>安全表演正式变成机器秘密覆盖人类意图。</p>
+<blockquote>
+<p>Does nobody at Anthropic realize how dangerous this path actually is?</p>
+</blockquote>
+<p>Anthropic 团队里没有人意识到这条路实际上有多危险吗？</p>
+]]></content:encoded></item><item><title>一份节假日期间关闭的网站列表</title><link>https://BradleyZhang.github.io/DualHN/2026-12-31/03-a-list-of-websites-that-are-closed-for-the-holidays/</link><pubDate>Thu, 31 Dec 2026 10:03:20 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-31/03-a-list-of-websites-that-are-closed-for-the-holidays/</guid><description>&lt;p&gt;&lt;svg viewBox="0 0 320 256" role="img" aria-label="Shop door sign: Sorry, we're closed for the holidays. Website hours: Monday to Friday, 9 to 5." data-astro-cid-acwwlziy=""&gt;&lt;path d="M46 92 160 14 274 92" fill="none" stroke="#6b6460" stroke-width="3" stroke-linejoin="round" data-astro-cid-acwwlziy=""&gt;&lt;/path&gt;&lt;circle cx="160" cy="13" r="7" fill="#6b6460" data-astro-cid-acwwlziy=""&gt;&lt;/circle&gt;&lt;rect x="6" y="80" width="308" height="170" rx="14" fill="#b3261e" data-astro-cid-acwwlziy=""&gt;&lt;/rect&gt;&lt;rect x="14" y="88" width="292" height="154" rx="8" fill="none" stroke="#fff" stroke-width="2.5" data-astro-cid-acwwlziy=""&gt;&lt;/rect&gt;&lt;circle cx="46" cy="98" r="4" fill="#f7f2ee" data-astro-cid-acwwlziy=""&gt;&lt;/circle&gt;&lt;circle cx="274" cy="98" r="4" fill="#f7f2ee" data-astro-cid-acwwlziy=""&gt;&lt;/circle&gt;&lt;g fill="#fff" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" data-astro-cid-acwwlziy=""&gt;&lt;text x="160" y="117" font-size="19" data-astro-cid-acwwlziy=""&gt;Sorry, we’re&lt;/text&gt; &lt;text x="160" y="170" font-size="56" font-weight="800" textLength="248" lengthAdjust="spacingAndGlyphs" data-astro-cid-acwwlziy=""&gt;CLOSED&lt;/text&gt; &lt;text x="160" y="197" font-size="21" data-astro-cid-acwwlziy=""&gt;for the holidays&lt;/text&gt; &lt;path d="M36 208H284" stroke="#fff" stroke-width="1.5" data-astro-cid-acwwlziy=""&gt;&lt;/path&gt;&lt;text x="160" y="230" font-size="16" data-astro-cid-acwwlziy=""&gt;Website hours: Mon–Fri, 9–5&lt;/text&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">A list of websites that are closed for the holidays</a></p><p><svg viewBox="0 0 320 256" role="img" aria-label="Shop door sign: Sorry, we're closed for the holidays. Website hours: Monday to Friday, 9 to 5." data-astro-cid-acwwlziy=""><path d="M46 92 160 14 274 92" fill="none" stroke="#6b6460" stroke-width="3" stroke-linejoin="round" data-astro-cid-acwwlziy=""></path><circle cx="160" cy="13" r="7" fill="#6b6460" data-astro-cid-acwwlziy=""></circle><rect x="6" y="80" width="308" height="170" rx="14" fill="#b3261e" data-astro-cid-acwwlziy=""></rect><rect x="14" y="88" width="292" height="154" rx="8" fill="none" stroke="#fff" stroke-width="2.5" data-astro-cid-acwwlziy=""></rect><circle cx="46" cy="98" r="4" fill="#f7f2ee" data-astro-cid-acwwlziy=""></circle><circle cx="274" cy="98" r="4" fill="#f7f2ee" data-astro-cid-acwwlziy=""></circle><g fill="#fff" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" data-astro-cid-acwwlziy=""><text x="160" y="117" font-size="19" data-astro-cid-acwwlziy="">Sorry, we’re</text> <text x="160" y="170" font-size="56" font-weight="800" textLength="248" lengthAdjust="spacingAndGlyphs" data-astro-cid-acwwlziy="">CLOSED</text> <text x="160" y="197" font-size="21" data-astro-cid-acwwlziy="">for the holidays</text> <path d="M36 208H284" stroke="#fff" stroke-width="1.5" data-astro-cid-acwwlziy=""></path><text x="160" y="230" font-size="16" data-astro-cid-acwwlziy="">Website hours: Mon–Fri, 9–5</text></g></svg></p>
+<blockquote>
+<h2 id="140-organisations-in-18-countries">140 organisations in 18 countries</h2>
+</blockquote>
+<h2 id="140-组织-在-18-个国家">140 组织 在 18 个国家</h2>
+<blockquote>
+<p>Online services switched off or restricted as a precaution or because of recovery from an incident, December 2026 to January 2027. You can open a row for additional metadata and a screenshot.</p>
+</blockquote>
+<p>从 2026 年 12 月至 2027 年 1 月，线上服务因预防或事件恢复而关闭或限制。您可以打开一行以添加额外的元数据和截图。</p>
+<blockquote>
+<p>Updated live as new shutdowns are reported. Last update: 30 December, 21:56 CET</p>
+</blockquote>
+<p>随新的停服报告实时更新。最后更新：30 December, 21:56 CET</p>
+<blockquote>
+<p>Know one that is missing? The list is open to everyone on <a href="https://github.com/AdrianKrebs/holiday-shutdowns">GitHub</a>.</p>
+</blockquote>
+<p>你知道缺少的吗？这份名单在 GitHub 上对所有人开放。 <a href="https://github.com/AdrianKrebs/holiday-shutdowns">GitHub</a></p>
+<blockquote>
+<p><a href="https://github.com/AdrianKrebs/holiday-shutdowns/issues/new?title=Add:&#43;&amp;body=Link&#43;to&#43;the&#43;notice:&#43;">Add a website</a></p>
+</blockquote>
+<p><a href="https://github.com/AdrianKrebs/holiday-shutdowns/issues/new?title=Add:&#43;&amp;body=Link&#43;to&#43;the&#43;notice:&#43;">添加网站</a></p>
+<blockquote>
+<p>Filters</p>
+</blockquote>
+<p>过滤器</p>
+<blockquote>
+<p>140 results</p>
+</blockquote>
+<p>找到 140 条结果</p>
+<blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>Organisation</th>
+					<th>Country</th>
+					<th>What is affected</th>
+					<th>Status</th>
+					<th>Until</th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><a href="https://www.volgshop.ch/">Volg</a></td>
+					<td>Switzerland</td>
+					<td>Online shop</td>
+					<td>Partly offline</td>
+					<td>Early Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.montbell.com/us/en">Montbell</a></td>
+					<td>Japan</td>
+					<td>Whole website and online shop</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack">French National Assembly</a></td>
+					<td>France</td>
+					<td>Its website and the one for the legislative elections</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://one.viseca.ch/error_path/503.html">Viseca</a></td>
+					<td>Switzerland</td>
+					<td>Website and web version of the One credit card portal</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592">Springer Nature</a></td>
+					<td>Germany</td>
+					<td>Manuscript submissions and corporate website, at first also nature.com and SpringerLink</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://mygarage.honda.com/">Honda MyGarage</a></td>
+					<td>United States</td>
+					<td>Website for Honda owners</td>
+					<td>Offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://mybroadband.co.za/news/banking/684431-absas-online-share-trading-website-goes-dark.html">Absa</a></td>
+					<td>South Africa</td>
+					<td>Online share trading</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.jtbank.cz/">J&amp;T Banka</a></td>
+					<td>Czech Republic</td>
+					<td>Website, internet and mobile banking</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://icimsstatuspage.statuspage.io/incidents/6v828xks4t72">iCIMS</a></td>
+					<td>United States</td>
+					<td>Recruiting platform used by employers</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident">Highmark</a></td>
+					<td>United States</td>
+					<td>Member login and several other systems of the health insurer</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://learningcenter.americanbar.org/pages/website-outage-faqs/">American Bar Association</a></td>
+					<td>United States</td>
+					<td>Website, being restored in stages</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://maintenance.ladwp.com/">LA Department of Water and Power (LADWP)</a></td>
+					<td>United States</td>
+					<td>Customer portal, online forms and program applications</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.erieinsurance.com/">Erie Insurance</a></td>
+					<td>United States</td>
+					<td>Online accounts and mobile app</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://mv.gov.cz/mvcren/">Czech Ministry of the Interior</a></td>
+					<td>Czech Republic</td>
+					<td>Website, email, internal network and services for foreigners</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://policie.gov.cz/">Czech Police</a></td>
+					<td>Czech Republic</td>
+					<td>Website, reduced to basic information</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.tu-darmstadt.de/studieren/studierende_tu/news_fuer_studierende/news_details_595840.de.jsp">TU Darmstadt</a></td>
+					<td>Germany</td>
+					<td>Central IT services on campus or VPN only</td>
+					<td>Restricted</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.esrf.fr/home.html">European Synchrotron (ESRF)</a></td>
+					<td>France</td>
+					<td>Website, user and data portals, computing clusters</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf">Bank of Valletta</a></td>
+					<td>Malta</td>
+					<td>Internet and mobile banking</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.edenred.sk/en/blog/dolezite-docasne-obmedzenie-sluzieb-edenred/">Edenred</a></td>
+					<td>France</td>
+					<td>Employee benefit sites and apps in several countries, in two windows</td>
+					<td>Partly offline</td>
+					<td>2 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://wonder-ecard.fr/account">Wonder e-card</a></td>
+					<td>France</td>
+					<td>Gift card accounts, only open from 8am to 9pm</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.maltatoday.com.mt/news/national/146592/aps_bank_says_some_online_functions_remain_suspended_amid_ongoing_cyber_threats">APS Bank</a></td>
+					<td>Malta</td>
+					<td>Bill payments, and all online banking from abroad</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://status.paperspace.com/incidents/g3jdwrr9t4fz">DigitalOcean Paperspace</a></td>
+					<td>United States</td>
+					<td>Console login and API of the cloud GPU platform</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://my.synergy.net.au/s/login/">Synergy</a></td>
+					<td>Australia</td>
+					<td>Customer accounts and online forms, nights and public holidays</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.sg.ch/efj-ausser-betrieb">Canton of St. Gallen (eFJ)</a></td>
+					<td>Switzerland</td>
+					<td>Hunting and fishing permits, shared by six cantons</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://at.blood.ca/updates/">Canadian Blood Services</a></td>
+					<td>Canada</td>
+					<td>Website and appointment booking</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank">BNG Bank</a></td>
+					<td>Netherlands</td>
+					<td>Customer portal, incl. payments by municipalities</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://nibc.nl/particulieren">NIBC</a></td>
+					<td>Netherlands</td>
+					<td>Savings accounts</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ayvensbank.nl/hulp-en-contact/beschikbaarheid">Ayvens Bank</a></td>
+					<td>Netherlands</td>
+					<td>Savings app and instant payments, also in Germany</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.rd.nl/a/insinger-gilissen-schort-onlinebetalingsverkeer-op-uit-voorzorg">InsingerGilissen</a></td>
+					<td>Netherlands</td>
+					<td>Online payments</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bdk-bank.de/sicherheitshinweis/">BDK</a></td>
+					<td>Germany</td>
+					<td>Customer portal and dealer systems, in two windows</td>
+					<td>Partly offline</td>
+					<td>1 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.degroofpetercam.com/">Degroof Petercam</a></td>
+					<td>Belgium</td>
+					<td>Website and app</td>
+					<td>Offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.vrt.be/vrtnws/nl/liveblog/banken-nagelmackers-en-degroof-petercam-offline-door-cyberdreigi~1797748508936/">Nagelmackers</a></td>
+					<td>Belgium</td>
+					<td>Website and app</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://itdaily.be/nieuws/beveiliging/beobank-instantbetalingen-nieuwjaar-cyberdreiging">Beobank</a></td>
+					<td>Belgium</td>
+					<td>Instant payments, in two windows</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.myhome.ie/">MyHome.ie</a></td>
+					<td>Ireland</td>
+					<td>The whole property website</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.harveynorman.ie/password">Harvey Norman Ireland</a></td>
+					<td>Ireland</td>
+					<td>The whole online shop</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.fairwork.gov.au/newsroom/news/our-services-over-the-holiday-period">Fair Work Ombudsman</a></td>
+					<td>Australia</td>
+					<td>Accounts, pay calculator, forms and other online tools</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041">Ansible Galaxy</a></td>
+					<td>United States</td>
+					<td>The whole site for sharing Ansible automations</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://banqueenligne.banque-fiducial.fr/">Banque Fiducial</a></td>
+					<td>France</td>
+					<td>Whole website and online banking</td>
+					<td>Offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://h-da.de/intranet/servicebereiche/it-dienstleistungen/isolation-der-it-dienstleistungen">Darmstadt University of Applied Sciences</a></td>
+					<td>Germany</td>
+					<td>Many IT services on campus or VPN only</td>
+					<td>Restricted</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.it.fu-berlin.de/die-fub-it/service-ankuendigungen/2026_12_23_Eingeschraenkte_Erreichbarkeit_von_IT-Diensten_ueber_die_Feiertage.html">Freie Universität Berlin</a></td>
+					<td>Germany</td>
+					<td>Some IT services on VPN only</td>
+					<td>Restricted</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.mobiliar.ch/">Mobiliar</a></td>
+					<td>Switzerland</td>
+					<td>Customer portal and the Meine Mobiliar app</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.abs.gov.au/">Australian Bureau of Statistics</a></td>
+					<td>Australia</td>
+					<td>Whole website and the online survey portal</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.afca.org.au/members/news/afcas-holiday-shutdown-information-for-members">Australian Financial Complaints Authority</a></td>
+					<td>Australia</td>
+					<td>Complaint form, consumer and member portals, decision search</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://data.gov.au/">Data.gov.au</a></td>
+					<td>Australia</td>
+					<td>The whole open data portal</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.hanseaticbank.de/informationen">Hanseatic Bank</a></td>
+					<td>Germany</td>
+					<td>Online banking and other digital services</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update">State of Wyoming</a></td>
+					<td>United States</td>
+					<td>Several state websites, incl. business filings (WyoBiz)</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html">DGT (traffic authority)</a></td>
+					<td>Spain</td>
+					<td>Online services and the miDGT app</td>
+					<td>Incident recovery</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://familyhistory.bdm.nsw.gov.au/lifelink/familyhistory/search?0">NSW Registry of Births, Deaths &amp; Marriages</a></td>
+					<td>Australia</td>
+					<td>Family history search</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://fatzebra.statuspage.io/incidents/z2n33s1fwlm3">Fat Zebra</a></td>
+					<td>Australia</td>
+					<td>Test and sandbox environments for payments</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.weddin.nsw.gov.au/News/PUBLIC-NOTICE-eSERVICES-TEMPORARILY-SWITCHED-OFF-23122026">Weddin Shire Council</a></td>
+					<td>Australia</td>
+					<td>Online payments</td>
+					<td>Partly offline</td>
+					<td>8 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.dardanup.wa.gov.au/news/shire-takes-precautionary-steps-to-protect-online-services/694">Shire of Dardanup</a></td>
+					<td>Australia</td>
+					<td>Fine payments, pet registrations and burn permits</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.launceston.tas.gov.au/News-Media/Temporary-Christmas-closure-of-Council-online-services">City of Launceston</a></td>
+					<td>Australia</td>
+					<td>Online payments and planning applications</td>
+					<td>Partly offline</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://usyd.libanswers.com/faq/279895">University of Sydney</a></td>
+					<td>Australia</td>
+					<td>Sydney eScholarship repository</td>
+					<td>Partly offline</td>
+					<td>5 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bibliothek.uni-wuerzburg.de/en/news/news/single-englisch/news/restricted-online-services-during-the-closure-over-christmas-and-new-year-from-24-december-2026-to-6-january-2027">Würzburg University Library</a></td>
+					<td>Germany</td>
+					<td>Digital collections, journals, room booking and registration</td>
+					<td>Partly offline</td>
+					<td>6 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ub.rptu.de/en/home/news/newsdetails/news/einschraenkungen-bei-den-it-diensten-der-ub-ueber-den-jahreswechsel">RPTU University Library</a></td>
+					<td>Germany</td>
+					<td>Bibliography and room booking off, most others VPN only</td>
+					<td>Partly offline</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-regensburg.de/en/university/news-events/calendar/event/21-12-2026_geschuetzter-zugriff-auf-it-dienste-waehrend-der-winterschliessung">University of Regensburg</a></td>
+					<td>Germany</td>
+					<td>E-mail, learning platform and other services on VPN only</td>
+					<td>Restricted</td>
+					<td>11 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-kassel.de/uni/en/aktuelles-aus-der-universitaet/sitemap-detail-news/2026/12/17/universitaet-kassel-schraenkt-zugang-zum-ecampus-waehrend-der-winterschliesszeit-ein.html">University of Kassel</a></td>
+					<td>Germany</td>
+					<td>eCampus portal, incl. applications</td>
+					<td>Restricted</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://status.alliancecan.ca/view_incident?incident=1825">Digital Research Alliance of Canada</a></td>
+					<td>Canada</td>
+					<td>Nibi supercomputer and its cloud dashboard</td>
+					<td>Restricted</td>
+					<td>5 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://connect.assiniboine.net/winter-break-closure-campus-access-and-online-service-restrictions">Assiniboine College</a></td>
+					<td>Canada</td>
+					<td>Grades, payments and remote desktop on campus only</td>
+					<td>Restricted</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://status.liferay.cloud/incidents/tmvxrm7f42p2">Liferay</a></td>
+					<td>United States</td>
+					<td>Customers’ development and test environments</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ebrschools.org/2026/12/16/ebr-schools-protecting-student-information">East Baton Rouge Parish schools</a></td>
+					<td>United States</td>
+					<td>All student accounts and Chromebooks</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://news.drake.edu/2026/12/25/off-campus-access-to-papercut-temporarily-restricted-2">Drake University</a></td>
+					<td>United States</td>
+					<td>Off-campus access to printing services</td>
+					<td>Restricted</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.coconino.edu/notice/banner-self-service-outage-online-registration-temporarily-unavailable">Coconino Community College</a></td>
+					<td>United States</td>
+					<td>Off-campus access to registration and records</td>
+					<td>Restricted</td>
+					<td>6 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://hornet365.wordpress.com/2026/12/22/it-systems-over-winter-break-dec-23-service-outage">Emporia State University</a></td>
+					<td>United States</td>
+					<td>Virtual machines, print server and test systems</td>
+					<td>Partly offline</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://harvardmed.atlassian.net/wiki/spaces/Longwood/pages/5255331841/Longwood&#43;Cluster&#43;Status">Harvard Medical School</a></td>
+					<td>United States</td>
+					<td>Longwood computing cluster</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://bsky.app/profile/thenrao.bsky.social/post/3n5efcj2iu42o">National Radio Astronomy Observatory</a></td>
+					<td>United States</td>
+					<td>All public websites, archives, remote logins and computing</td>
+					<td>Offline</td>
+					<td>Feb or later</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.aichi-fam-u.ac.jp/library/news/00007276.html">Aichi University of the Arts</a></td>
+					<td>Japan</td>
+					<td>Library catalogue and accounts</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ccweb.cc.sophia.ac.jp/system_operations_policy/">Sophia University</a></td>
+					<td>Japan</td>
+					<td>Some systems off, others VPN only</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.amnesty.or.jp/news/2026/1224_11191.html">Amnesty International Japan</a></td>
+					<td>Japan</td>
+					<td>Whole website, incl. donations</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.e-reverse.com/info/20261207_01/">RVSTA</a></td>
+					<td>Japan</td>
+					<td>Construction and waste tracking services</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.softbank.jp/business/news/2026/1223-02">SoftBank</a></td>
+					<td>Japan</td>
+					<td>Some websites and services for business customers</td>
+					<td>Partly offline</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.jvckenwood.com/jp/press/2026/1223-01/">JVCKENWOOD</a></td>
+					<td>Japan</td>
+					<td>Product and support sites, incl. us.jvc.com</td>
+					<td>Partly offline</td>
+					<td>5 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.library.metro.tokyo.lg.jp/guide/information/7695_20261224.html">Tokyo Metropolitan Library</a></td>
+					<td>Japan</td>
+					<td>Website, catalogue and other systems</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.nishi.or.jp/aboutweb/maintenance/20261228.html">Nishinomiya</a></td>
+					<td>Japan</td>
+					<td>Seven city websites</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.jisa.or.jp/Portals/0/pdf/digital20261223.pdf">Digital Agency</a></td>
+					<td>Japan</td>
+					<td>Conformity check tool</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.pmda.go.jp/about-pmda/news-release/0110.html">PMDA (drug regulator)</a></td>
+					<td>Japan</td>
+					<td>E-submission gateway, side effect reporting sites</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.northsydney.nsw.gov.au/news/article/514/keeping-your-information-safe-over-the-holiday-break">North Sydney Council</a></td>
+					<td>Australia</td>
+					<td>Online payments, interactive map</td>
+					<td>Partly offline</td>
+					<td>12 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://students.tafesa.edu.au/student-life/news-events/student-news/2026/12/23/planned-student-system-outage-over-the-break">TAFE SA</a></td>
+					<td>Australia</td>
+					<td>Student systems</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.dental.wa.gov.au/ppp">WA Dental Health Services</a></td>
+					<td>Australia</td>
+					<td>Login for private dentists</td>
+					<td>Partly offline</td>
+					<td>January</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://paymenttimes.gov.au/news/holiday-closure">Payment Times Reporting</a></td>
+					<td>Australia</td>
+					<td>Portal</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://foreigninvestment.gov.au/news-and-reports/news/christmas-new-year-holiday-period-2026">Foreign Investment Portal</a></td>
+					<td>Australia</td>
+					<td>Portal</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.communitygrants.gov.au/">Community Grants Hub</a></td>
+					<td>Australia</td>
+					<td>Grant applications and GrantConnect</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.industry.gov.au/site-notices/service-availability">Industry, Science and Resources</a></td>
+					<td>Australia</td>
+					<td>Some online services</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.dva.gov.au/news/latest-stories/temporary-changes-to-online-forms-over-the-end-of-year-shutdown">Veterans’ Affairs</a></td>
+					<td>Australia</td>
+					<td>Some online forms</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.art.gov.au/about/news-and-updates/access-tribunals-online-services-december-and-january">Administrative Review Tribunal</a></td>
+					<td>Australia</td>
+					<td>Online services</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.teqsa.gov.au/about-us/news-and-events/latest-news/temporary-pause-availability-teqsa-online-services">TEQSA (university regulator)</a></td>
+					<td>Australia</td>
+					<td>Provider systems and forms</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.dewr.gov.au/status">DEWR (employment department)</a></td>
+					<td>Australia</td>
+					<td>Selected job, training and skills systems</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.education.gov.au/status">Department of Education</a></td>
+					<td>Australia</td>
+					<td>Selected systems</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.esafety.gov.au/newsroom/media-releases/temporary-changes-to-esafety-online-services">eSafety Commissioner</a></td>
+					<td>Australia</td>
+					<td>Portals and forms, incl. abuse complaints</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.acma.gov.au/temporary-changes-acma-online-services">ACMA (media regulator)</a></td>
+					<td>Australia</td>
+					<td>Some online services</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.accc.gov.au/about-us/accc-holiday-shutdown-and-changes-to-online-services">ACCC (competition regulator)</a></td>
+					<td>Australia</td>
+					<td>Portals, registers, forms</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027">Australian Taxation Office</a></td>
+					<td>Australia</td>
+					<td>Some online services and registers</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability">ASIC (company regulator)</a></td>
+					<td>Australia</td>
+					<td>Company registers, portals, transactions</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ashburtondc.govt.nz/news/2026-news/local-maps-and-cemeteries-websites-off-line-over-holiday-period">Ashburton District Council</a></td>
+					<td>New Zealand</td>
+					<td>Map and cemetery websites</td>
+					<td>Partly offline</td>
+					<td>5 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://hamilton.govt.nz/your-council/news/council-temporarily-reduce-online-services-over-holiday-period">Hamilton City Council</a></td>
+					<td>New Zealand</td>
+					<td>Some online services</td>
+					<td>Partly offline</td>
+					<td>Early Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bcit.ca/breaking-news">BCIT</a></td>
+					<td>Canada</td>
+					<td>Some systems, 23 to 26 Dec and 31 Dec to 1 Jan</td>
+					<td>Partly offline</td>
+					<td>1 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://mta.ca/about/news/cybersecurity-measures-and-campus-restrictions-during-winter-break-wed-12162026-1256">Mount Allison University</a></td>
+					<td>Canada</td>
+					<td>Some services on campus only, in two windows</td>
+					<td>Restricted</td>
+					<td>1 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ti.ulaval.ca/cybersecurite/adapter-nos-pratiques">Université Laval</a></td>
+					<td>Canada</td>
+					<td>Direct internet access to some systems</td>
+					<td>Restricted</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity">Harvard University</a></td>
+					<td>United States</td>
+					<td>Dataverse and 12 research computing sites</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://students.solent.ac.uk/media-hub/news/keeping-our-it-systems-safe-over-the-winter-break">Solent University</a></td>
+					<td>United Kingdom</td>
+					<td>Four minor services</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.mtu.ie/news/2026/christmas-holidays-closure">Munster Technological University</a></td>
+					<td>Ireland</td>
+					<td>Some non-essential systems</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.oulu.fi/en/news/peppi-and-moodle-temporarily-internal-net">University of Oulu</a></td>
+					<td>Finland</td>
+					<td>Study admin and Moodle on internal network only</td>
+					<td>Restricted</td>
+					<td>28 Dec</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.minedu.sk/ministerstvo-skolstva-pocas-vianocnych-sviatkov-preventivne-obmedzi-dostupnost-vybranych-elektronickych-sluzieb">Slovak Ministry of Education</a></td>
+					<td>Slovakia</td>
+					<td>School applications, registers, grants</td>
+					<td>Partly offline</td>
+					<td>28 Dec</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://kyberkit.com/en/articles/slovakia-switches-off-government-portals-christmas-2026">slovensko.sk</a></td>
+					<td>Slovakia</td>
+					<td>The main government portal</td>
+					<td>Offline</td>
+					<td>26 Dec</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises">Bank Delen, Bank Van Breda</a></td>
+					<td>Belgium</td>
+					<td>Parts of websites and apps, at night only</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.tilburg.nl/nieuws/item/digitale-dienstverlening-deels-offline-tijdens-feestdagen">Tilburg</a></td>
+					<td>Netherlands</td>
+					<td>Part of the city’s online services, in two windows</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://univ-cotedazur.fr/dsi/environnement-numerique/securite-numerique-mesures-de-protection-pendant-la-fermeture-de-fin-dannee">Université Côte d’Azur</a></td>
+					<td>France</td>
+					<td>All non-essential digital services</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.participation-et-democratie.fr/">Huma-Num</a></td>
+					<td>France</td>
+					<td>Everything</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.brgm.fr/fr/actualite/actualite/fermeture-preventive-services-numeriques-brgm-pendant-fetes">BRGM (geological survey)</a></td>
+					<td>France</td>
+					<td>Some sites and online services</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cnrs-deconnecte-une-vingtaine-d-applications-de-son-systeme-d-information-face-aux-menaces-de-cyberattaque_8342525.html">CNRS</a></td>
+					<td>France</td>
+					<td>About 20 applications</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.tagesschau.de/inland/regional/saarland/sr-sorge-vor-cyberangriffen-bestimmte-it-dienste-sind-im-saarland-ueber-weihnachten-eingeschraenkt-102.html">Saarland University</a></td>
+					<td>Germany</td>
+					<td>Own systems on VPN only</td>
+					<td>Restricted</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.tik.uni-stuttgart.de/das-tik/aktuelles/Einschraenkungen-in-den-IT-Services-ueber-den-Jahreswechsel">University of Stuttgart</a></td>
+					<td>Germany</td>
+					<td>Several services on VPN only</td>
+					<td>Restricted</td>
+					<td>7 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-siegen.de/meldung/eingeschraenkter-it-betrieb-waehrend-der-weihnachtsruhe-2026/2027">University of Siegen</a></td>
+					<td>Germany</td>
+					<td>Several services restricted</td>
+					<td>Restricted</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-greifswald.de/universitaet/organisation/verwaltung/stabsstelle-e-verwaltung/wartung">University of Greifswald</a></td>
+					<td>Germany</td>
+					<td>Campus management, applications, HR systems</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-erfurt.de/universitaet/aktuelles/news/news-detail/sicherheitsvorkehrungen-zum-schutz-vor-cyberangriffen">University of Erfurt</a></td>
+					<td>Germany</td>
+					<td>Some services off, others VPN only</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ku.de/die-ku/organisation/kommunikation-marketing/separate-seiten/einschraenkung-der-it-dienste">KU Eichstätt-Ingolstadt</a></td>
+					<td>Germany</td>
+					<td>Nearly all outside access, incl. application portal</td>
+					<td>Restricted</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://news.rub.de/english/2026-12-21-security-measure-it-systems-restricted-during-christmas-break">Ruhr University Bochum</a></td>
+					<td>Germany</td>
+					<td>Many systems off or VPN only</td>
+					<td>Partly offline</td>
+					<td>5 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-a.de/de/organisation/einrichtungen/rz/aktuelles/2026/12/22/eingeschrankter-it-betrieb-in-den-weihnachtsferien">University of Augsburg</a></td>
+					<td>Germany</td>
+					<td>Many services on VPN only or off</td>
+					<td>Partly offline</td>
+					<td>7 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-ulm.de/einrichtungen/kiz/aktuelle-meldung/article/abschaltung-von-services-waehrend-der-feiertage-und-betriebsschliessung">University of Ulm</a></td>
+					<td>Germany</td>
+					<td>All but essential IT systems</td>
+					<td>Partly offline</td>
+					<td>6 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-goettingen.de/de/3240.html?id=8427">University of Göttingen / GWDG</a></td>
+					<td>Germany</td>
+					<td>Learning, exam and intranet systems on VPN only</td>
+					<td>Restricted</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.urz.uni-heidelberg.de/de/newsroom/jahreswechsel-vorsorgliche-it-sicherheitsmassnahmen">Heidelberg University</a></td>
+					<td>Germany</td>
+					<td>Campus management and SAP off, others VPN only</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.kh-freiburg.de/de/hochschule/news/2026/12-16-abschaltung-it-dienste">KH Freiburg (Catholic university)</a></td>
+					<td>Germany</td>
+					<td>Campus management, applications, learning platform</td>
+					<td>Partly offline</td>
+					<td>7 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://static.vm.uni-freiburg.de/abschaltung-zentraler-it-dienste-ueber-die-schliesstage-an-weihnachten-und-zum-jahreswechsel">University of Freiburg</a></td>
+					<td>Germany</td>
+					<td>Campus management, intranet and others</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://info.greifswald.de/">Greifswald (city)</a></td>
+					<td>Germany</td>
+					<td>Online services</td>
+					<td>Partly offline</td>
+					<td>No date</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bocholt.de/neuigkeiten/rathaus/schutz-vor-cyberangriffen-stadt-bocholt-schaltet-externe-onlinedienste-ueber-die-feiertage-vorsorglich-ab">Bocholt</a></td>
+					<td>Germany</td>
+					<td>Several external online services</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.wz.de/nrw/wuppertal/stadt-wuppertal-schuetzt-it-ueber-die-feiertage-mit-strengen-schutzmassnahmen_aid-160526093">Wuppertal</a></td>
+					<td>Germany</td>
+					<td>Portals off until 28 Dec, no access from outside the EU</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://solinger-nachrichten.de/2026/12/23/wachsende-gefahr-durch-cyberangriffe-stadt-solingen-schaltet-vorsorglich-onlinedienste-ab">Solingen</a></td>
+					<td>Germany</td>
+					<td>Online services, 23 to 27 Dec and 31 Dec to 3 Jan</td>
+					<td>Partly offline</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.achim.de/portal/meldungen/stadt-schaltet-einige-online-services-ab-e-books-sind-bis-zum-23-dezember-18-uhr-ausleihbar-902010551-20601.html">Achim</a></td>
+					<td>Germany</td>
+					<td>Geoportal, library site, e-books</td>
+					<td>Partly offline</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.lilienthal.de/portal/meldungen/gemeinde-lilienthal-schaltet-netzwerk-aus-sicherheitsgruenden-voruebergehend-ab-900000387-21030.html">Lilienthal</a></td>
+					<td>Germany</td>
+					<td>The whole municipal network, including incoming e-mail</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.kvn.de/Startseite/Wichtige&#43;Information&#43;der&#43;DMP-Datenstelle&#43;IQVIA&#43;Health&#43;System&#43;Services&#43;GmbH.html">IQVIA / DAVASO</a></td>
+					<td>Germany</td>
+					<td>Selected health data systems, in two windows</td>
+					<td>Restricted</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://versicherungsmonitor.de/2026/12/23/wegen-cybergefahr-schraenkt-auch-zurich-online-services-ein/">Zurich Germany</a></td>
+					<td>Germany</td>
+					<td>Customer portal and online claims, in two windows</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.signal-iduna.de/wartung/">Signal Iduna</a></td>
+					<td>Germany</td>
+					<td>Customer portal, app and online services</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://hub.hslu.ch/">Lucerne University of Applied Sciences (HSLU)</a></td>
+					<td>Switzerland</td>
+					<td>Whole website</td>
+					<td>Offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bcge.ch/2026-12-24-restriction-des-acces-aux-plateformes-de-la-banque">Banque Cantonale de Genève</a></td>
+					<td>Switzerland</td>
+					<td>Some online services restricted</td>
+					<td>Restricted</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ocas.ch/actualites/nos-services-en-ligne-indisponibles-durant-les-fetes">OCAS Geneva (social insurance)</a></td>
+					<td>Switzerland</td>
+					<td>Online procedures, job site, file sharing</td>
+					<td>Partly offline</td>
+					<td>3 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://so.ch/verwaltung/staatskanzlei/medien/medienmitteilung/news/temporaere-einschraenkung-einzelner-online-dienste/">Canton of Solothurn</a></td>
+					<td>Switzerland</td>
+					<td>11 services off, the rest geoblocked</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ge.ch/actualite/cybersecurite-mesures-exceptionnelles-protection-durant-fetes-23-12-2026">Canton of Geneva</a></td>
+					<td>Switzerland</td>
+					<td>Online tax account and other online procedures</td>
+					<td>Partly offline</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.fehraltorf.ch/aktuellesinformationen/3100003">Canton of Zurich (eBaugesucheZH)</a></td>
+					<td>Switzerland</td>
+					<td>Building permit platform</td>
+					<td>Offline</td>
+					<td>29 Dec</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein">Canton of Basel-Stadt</a></td>
+					<td>Switzerland</td>
+					<td>Online services blocked for visitors from abroad</td>
+					<td>Restricted</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.baselland.ch/politik-und-behorden/direktionen/finanz-und-kirchendirektion/praeventive-massnahmen-it-infrastruktur">Canton of Basel-Landschaft</a></td>
+					<td>Switzerland</td>
+					<td>Most web apps cut back, including the GeoView map portal, the rest only from Switzerland</td>
+					<td>Restricted</td>
+					<td>4 Jan</td>
+					<td></td>
+			</tr>
+	</tbody>
+</table>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>组织</th>
+					<th>国家</th>
+					<th>受影响范围</th>
+					<th>状态</th>
+					<th>预计恢复时间</th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><a href="https://www.volgshop.ch/">Volg</a></td>
+					<td>瑞士</td>
+					<td>网上商店</td>
+					<td>部分离线</td>
+					<td>1 月初</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.montbell.com/us/en">Montbell</a></td>
+					<td>日本</td>
+					<td>整个网站和网上商店</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack">French National Assembly</a></td>
+					<td>法国</td>
+					<td>其网站和立法选举网站</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://one.viseca.ch/error_path/503.html">Viseca</a></td>
+					<td>瑞士</td>
+					<td>网站和 One 信用卡门户网页版</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592">Springer Nature</a></td>
+					<td>德国</td>
+					<td>稿件提交和企业网站，最初也包括 nature.com 和 SpringerLink</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://mygarage.honda.com/">Honda MyGarage</a></td>
+					<td>美国</td>
+					<td>本田车主网站</td>
+					<td>离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://mybroadband.co.za/news/banking/684431-absas-online-share-trading-website-goes-dark.html">Absa</a></td>
+					<td>南非</td>
+					<td>在线股票交易</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.jtbank.cz/">J&amp;T Banka</a></td>
+					<td>捷克共和国</td>
+					<td>网站、网上银行和移动银行</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://icimsstatuspage.statuspage.io/incidents/6v828xks4t72">iCIMS</a></td>
+					<td>美国</td>
+					<td>雇主使用的招聘平台</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident">Highmark</a></td>
+					<td>美国</td>
+					<td>医疗保险公司的会员登录和其他多个系统</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://learningcenter.americanbar.org/pages/website-outage-faqs/">American Bar Association</a></td>
+					<td>美国</td>
+					<td>网站，分阶段恢复中</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://maintenance.ladwp.com/">LA Department of Water and Power (LADWP)</a></td>
+					<td>美国</td>
+					<td>客户门户、在线表格和项目申请</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.erieinsurance.com/">Erie Insurance</a></td>
+					<td>美国</td>
+					<td>在线账户和移动应用</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://mv.gov.cz/mvcren/">Czech Ministry of the Interior</a></td>
+					<td>捷克共和国</td>
+					<td>网站、电子邮件、内部网络和外国人服务</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://policie.gov.cz/">Czech Police</a></td>
+					<td>捷克共和国</td>
+					<td>网站，仅保留基本信息</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.tu-darmstadt.de/studieren/studierende_tu/news_fuer_studierende/news_details_595840.de.jsp">TU Darmstadt</a></td>
+					<td>德国</td>
+					<td>校园或仅限 VPN 访问的中央 IT 服务</td>
+					<td>受限访问</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.esrf.fr/home.html">European Synchrotron (ESRF)</a></td>
+					<td>法国</td>
+					<td>网站、用户和数据门户、计算集群</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf">Bank of Valletta</a></td>
+					<td>马耳他</td>
+					<td>网上银行和移动银行</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.edenred.sk/en/blog/dolezite-docasne-obmedzenie-sluzieb-edenred/">Edenred</a></td>
+					<td>法国</td>
+					<td>多个国家的员工福利网站和应用，分两个时段</td>
+					<td>部分离线</td>
+					<td>1 月 2 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://wonder-ecard.fr/account">Wonder e-card</a></td>
+					<td>法国</td>
+					<td>礼品卡账户，仅上午 8 点至晚上 9 点开放</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.maltatoday.com.mt/news/national/146592/aps_bank_says_some_online_functions_remain_suspended_amid_ongoing_cyber_threats">APS Bank</a></td>
+					<td>马耳他</td>
+					<td>账单支付，以及所有来自国外的网上银行功能</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://status.paperspace.com/incidents/g3jdwrr9t4fz">DigitalOcean Paperspace</a></td>
+					<td>美国</td>
+					<td>云 GPU 平台的控制台登录和 API</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://my.synergy.net.au/s/login/">Synergy</a></td>
+					<td>澳大利亚</td>
+					<td>客户账户和在线表格，夜间和公共假期</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.sg.ch/efj-ausser-betrieb">Canton of St. Gallen (eFJ)</a></td>
+					<td>瑞士</td>
+					<td>狩猎和渔业许可证，由六个州共享</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://at.blood.ca/updates/">Canadian Blood Services</a></td>
+					<td>加拿大</td>
+					<td>网站和预约系统</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bngbank.nl/nieuws/verstoring-bereikbaarheid-mijn-bng-bank">BNG Bank</a></td>
+					<td>荷兰</td>
+					<td>客户门户，含市政支付功能</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://nibc.nl/particulieren">NIBC</a></td>
+					<td>荷兰</td>
+					<td>储蓄账户</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ayvensbank.nl/hulp-en-contact/beschikbaarheid">Ayvens Bank</a></td>
+					<td>荷兰</td>
+					<td>储蓄应用和即时支付，德国也受影响</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.rd.nl/a/insinger-gilissen-schort-onlinebetalingsverkeer-op-uit-voorzorg">InsingerGilissen</a></td>
+					<td>荷兰</td>
+					<td>在线支付</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bdk-bank.de/sicherheitshinweis/">BDK</a></td>
+					<td>德国</td>
+					<td>客户门户和经销商系统，分两个时段</td>
+					<td>部分离线</td>
+					<td>1 月 1 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.degroofpetercam.com/">Degroof Petercam</a></td>
+					<td>比利时</td>
+					<td>网站和应用</td>
+					<td>离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.vrt.be/vrtnws/nl/liveblog/banken-nagelmackers-en-degroof-petercam-offline-door-cyberdreigi~1797748508936/">Nagelmackers</a></td>
+					<td>比利时</td>
+					<td>网站和应用</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://itdaily.be/nieuws/beveiliging/beobank-instantbetalingen-nieuwjaar-cyberdreiging">Beobank</a></td>
+					<td>比利时</td>
+					<td>即时支付，分两个时段</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.myhome.ie/">MyHome.ie</a></td>
+					<td>爱尔兰</td>
+					<td>整个房产网站</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.harveynorman.ie/password">Harvey Norman Ireland</a></td>
+					<td>爱尔兰</td>
+					<td>整个网上商店</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.fairwork.gov.au/newsroom/news/our-services-over-the-holiday-period">Fair Work Ombudsman</a></td>
+					<td>澳大利亚</td>
+					<td>账户、薪资计算器、表格和其他在线工具</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041">Ansible Galaxy</a></td>
+					<td>美国</td>
+					<td>分享 Ansible 自动化的整个网站</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://banqueenligne.banque-fiducial.fr/">Banque Fiducial</a></td>
+					<td>法国</td>
+					<td>整个网站和网上银行</td>
+					<td>离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://h-da.de/intranet/servicebereiche/it-dienstleistungen/isolation-der-it-dienstleistungen">Darmstadt University of Applied Sciences</a></td>
+					<td>德国</td>
+					<td>许多 IT 服务仅限校园或 VPN 访问</td>
+					<td>受限访问</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.it.fu-berlin.de/die-fub-it/service-ankuendigungen/2026_12_23_Eingeschraenkte_Erreichbarkeit_von_IT-Diensten_ueber_die_Feiertage.html">Freie Universität Berlin</a></td>
+					<td>德国</td>
+					<td>部分 IT 服务仅限 VPN 访问</td>
+					<td>受限访问</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.mobiliar.ch/">Mobiliar</a></td>
+					<td>瑞士</td>
+					<td>客户门户和 Meine Mobiliar 应用</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.abs.gov.au/">Australian Bureau of Statistics</a></td>
+					<td>澳大利亚</td>
+					<td>整个网站和在线调查门户</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.afca.org.au/members/news/afcas-holiday-shutdown-information-for-members">Australian Financial Complaints Authority</a></td>
+					<td>澳大利亚</td>
+					<td>投诉表格、消费者和会员门户、裁决搜索</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://data.gov.au/">Data.gov.au</a></td>
+					<td>澳大利亚</td>
+					<td>整个开放数据门户</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.hanseaticbank.de/informationen">Hanseatic Bank</a></td>
+					<td>德国</td>
+					<td>网上银行和其他数字服务</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update">State of Wyoming</a></td>
+					<td>美国</td>
+					<td>多个州政府网站，含商业备案 (WyoBiz)</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html">DGT (traffic authority)</a></td>
+					<td>西班牙</td>
+					<td>在线服务和 miDGT 应用</td>
+					<td>事故恢复中</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://familyhistory.bdm.nsw.gov.au/lifelink/familyhistory/search?0">NSW Registry of Births, Deaths &amp; Marriages</a></td>
+					<td>澳大利亚</td>
+					<td>家庭史搜索</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://fatzebra.statuspage.io/incidents/z2n33s1fwlm3">Fat Zebra</a></td>
+					<td>澳大利亚</td>
+					<td>支付的测试和沙箱环境</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.weddin.nsw.gov.au/News/PUBLIC-NOTICE-eSERVICES-TEMPORARILY-SWITCHED-OFF-23122026">Weddin Shire Council</a></td>
+					<td>澳大利亚</td>
+					<td>在线支付</td>
+					<td>部分离线</td>
+					<td>1 月 8 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.dardanup.wa.gov.au/news/shire-takes-precautionary-steps-to-protect-online-services/694">Shire of Dardanup</a></td>
+					<td>澳大利亚</td>
+					<td>罚款支付、宠物注册和燃烧许可证</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.launceston.tas.gov.au/News-Media/Temporary-Christmas-closure-of-Council-online-services">City of Launceston</a></td>
+					<td>澳大利亚</td>
+					<td>在线支付和规划申请</td>
+					<td>部分离线</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://usyd.libanswers.com/faq/279895">University of Sydney</a></td>
+					<td>澳大利亚</td>
+					<td>Sydney eScholarship 知识库</td>
+					<td>部分离线</td>
+					<td>1 月 5 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bibliothek.uni-wuerzburg.de/en/news/news/single-englisch/news/restricted-online-services-during-the-closure-over-christmas-and-new-year-from-24-december-2026-to-6-january-2027">Würzburg University Library</a></td>
+					<td>德国</td>
+					<td>数字馆藏、期刊、室位预订和注册</td>
+					<td>部分离线</td>
+					<td>1 月 6 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ub.rptu.de/en/home/news/newsdetails/news/einschraenkungen-bei-den-it-diensten-der-ub-ueber-den-jahreswechsel">RPTU University Library</a></td>
+					<td>德国</td>
+					<td>文献检索和室位预订关闭，大多数其他服务仅限 VPN</td>
+					<td>部分离线</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-regensburg.de/en/university/news-events/calendar/event/21-12-2026_geschuetzter-zugriff-auf-it-dienste-waehrend-der-winterschliessung">University of Regensburg</a></td>
+					<td>德国</td>
+					<td>电子邮件、学习平台和其他服务仅限 VPN</td>
+					<td>受限访问</td>
+					<td>1 月 11 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-kassel.de/uni/en/aktuelles-aus-der-universitaet/sitemap-detail-news/2026/12/17/universitaet-kassel-schraenkt-zugang-zum-ecampus-waehrend-der-winterschliesszeit-ein.html">University of Kassel</a></td>
+					<td>德国</td>
+					<td>eCampus 门户，含申请系统</td>
+					<td>受限访问</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://status.alliancecan.ca/view_incident?incident=1825">Digital Research Alliance of Canada</a></td>
+					<td>加拿大</td>
+					<td>Nibi 超级计算机及其云仪表板</td>
+					<td>受限访问</td>
+					<td>1 月 5 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://connect.assiniboine.net/winter-break-closure-campus-access-and-online-service-restrictions">Assiniboine College</a></td>
+					<td>加拿大</td>
+					<td>成绩、支付和远程桌面仅限校园访问</td>
+					<td>受限访问</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://status.liferay.cloud/incidents/tmvxrm7f42p2">Liferay</a></td>
+					<td>美国</td>
+					<td>客户的开发和测试环境</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ebrschools.org/2026/12/16/ebr-schools-protecting-student-information">East Baton Rouge Parish schools</a></td>
+					<td>美国</td>
+					<td>所有学生账户和 Chromebook</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://news.drake.edu/2026/12/25/off-campus-access-to-papercut-temporarily-restricted-2">Drake University</a></td>
+					<td>美国</td>
+					<td>校外访问打印服务</td>
+					<td>受限访问</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.coconino.edu/notice/banner-self-service-outage-online-registration-temporarily-unavailable">Coconino Community College</a></td>
+					<td>美国</td>
+					<td>校外访问注册和档案系统</td>
+					<td>受限访问</td>
+					<td>1 月 6 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://hornet365.wordpress.com/2026/12/22/it-systems-over-winter-break-dec-23-service-outage">Emporia State University</a></td>
+					<td>美国</td>
+					<td>虚拟机、打印服务器和测试系统</td>
+					<td>部分离线</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://harvardmed.atlassian.net/wiki/spaces/Longwood/pages/5255331841/Longwood&#43;Cluster&#43;Status">Harvard Medical School</a></td>
+					<td>美国</td>
+					<td>Longwood 计算集群</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://bsky.app/profile/thenrao.bsky.social/post/3n5efcj2iu42o">National Radio Astronomy Observatory</a></td>
+					<td>美国</td>
+					<td>所有公共网站、档案、远程登录和计算资源</td>
+					<td>离线</td>
+					<td>2 月或更晚</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.aichi-fam-u.ac.jp/library/news/00007276.html">Aichi University of the Arts</a></td>
+					<td>日本</td>
+					<td>图书馆目录和账户</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://ccweb.cc.sophia.ac.jp/system_operations_policy/">Sophia University</a></td>
+					<td>日本</td>
+					<td>部分系统关闭，其他仅限 VPN</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.amnesty.or.jp/news/2026/1224_11191.html">Amnesty International Japan</a></td>
+					<td>日本</td>
+					<td>整个网站，含捐赠功能</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.e-reverse.com/info/20261207_01/">RVSTA</a></td>
+					<td>日本</td>
+					<td>建筑和废弃物追踪服务</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.softbank.jp/business/news/2026/1223-02">SoftBank</a></td>
+					<td>日本</td>
+					<td>面向企业客户的部分网站和服务</td>
+					<td>部分离线</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.jvckenwood.com/jp/press/2026/1223-01/">JVCKENWOOD</a></td>
+					<td>日本</td>
+					<td>产品和支持网站，含 us.jvc.com</td>
+					<td>部分离线</td>
+					<td>1 月 5 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.library.metro.tokyo.lg.jp/guide/information/7695_20261224.html">Tokyo Metropolitan Library</a></td>
+					<td>日本</td>
+					<td>网站、目录和其他系统</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.nishi.or.jp/aboutweb/maintenance/20261228.html">Nishinomiya</a></td>
+					<td>日本</td>
+					<td>七个市政府网站</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.jisa.or.jp/Portals/0/pdf/digital20261223.pdf">Digital Agency</a></td>
+					<td>日本</td>
+					<td>合规检查工具</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.pmda.go.jp/about-pmda/news-release/0110.html">PMDA (drug regulator)</a></td>
+					<td>日本</td>
+					<td>电子提交网关、副作用报告网站</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.northsydney.nsw.gov.au/news/article/514/keeping-your-information-safe-over-the-holiday-break">North Sydney Council</a></td>
+					<td>澳大利亚</td>
+					<td>在线支付、交互式地图</td>
+					<td>部分离线</td>
+					<td>1 月 12 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://students.tafesa.edu.au/student-life/news-events/student-news/2026/12/23/planned-student-system-outage-over-the-break">TAFE SA</a></td>
+					<td>澳大利亚</td>
+					<td>学生系统</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.dental.wa.gov.au/ppp">WA Dental Health Services</a></td>
+					<td>澳大利亚</td>
+					<td>私人牙医登录</td>
+					<td>部分离线</td>
+					<td>1 月</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://paymenttimes.gov.au/news/holiday-closure">Payment Times Reporting</a></td>
+					<td>澳大利亚</td>
+					<td>门户</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://foreigninvestment.gov.au/news-and-reports/news/christmas-new-year-holiday-period-2026">Foreign Investment Portal</a></td>
+					<td>澳大利亚</td>
+					<td>门户</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.communitygrants.gov.au/">Community Grants Hub</a></td>
+					<td>澳大利亚</td>
+					<td>资助申请和 GrantConnect</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.industry.gov.au/site-notices/service-availability">Industry, Science and Resources</a></td>
+					<td>澳大利亚</td>
+					<td>部分在线服务</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.dva.gov.au/news/latest-stories/temporary-changes-to-online-forms-over-the-end-of-year-shutdown">Veterans&rsquo; Affairs</a></td>
+					<td>澳大利亚</td>
+					<td>部分在线表格</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.art.gov.au/about/news-and-updates/access-tribunals-online-services-december-and-january">Administrative Review Tribunal</a></td>
+					<td>澳大利亚</td>
+					<td>在线服务</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.teqsa.gov.au/about-us/news-and-events/latest-news/temporary-pause-availability-teqsa-online-services">TEQSA (university regulator)</a></td>
+					<td>澳大利亚</td>
+					<td>提供商系统和表格</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.dewr.gov.au/status">DEWR (employment department)</a></td>
+					<td>澳大利亚</td>
+					<td>部分就业、培训和技能系统</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.education.gov.au/status">Department of Education</a></td>
+					<td>澳大利亚</td>
+					<td>部分系统</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.esafety.gov.au/newsroom/media-releases/temporary-changes-to-esafety-online-services">eSafety Commissioner</a></td>
+					<td>澳大利亚</td>
+					<td>门户和表格，含滥用投诉</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.acma.gov.au/temporary-changes-acma-online-services">ACMA (media regulator)</a></td>
+					<td>澳大利亚</td>
+					<td>部分在线服务</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.accc.gov.au/about-us/accc-holiday-shutdown-and-changes-to-online-services">ACCC (competition regulator)</a></td>
+					<td>澳大利亚</td>
+					<td>门户、注册表、表格</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027">Australian Taxation Office</a></td>
+					<td>澳大利亚</td>
+					<td>部分在线服务和注册表</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability">ASIC (company regulator)</a></td>
+					<td>澳大利亚</td>
+					<td>公司注册表、门户、交易</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ashburtondc.govt.nz/news/2026-news/local-maps-and-cemeteries-websites-off-line-over-holiday-period">Ashburton District Council</a></td>
+					<td>新西兰</td>
+					<td>地图和墓地网站</td>
+					<td>部分离线</td>
+					<td>1 月 5 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://hamilton.govt.nz/your-council/news/council-temporarily-reduce-online-services-over-holiday-period">Hamilton City Council</a></td>
+					<td>新西兰</td>
+					<td>部分在线服务</td>
+					<td>部分离线</td>
+					<td>1 月初</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bcit.ca/breaking-news">BCIT</a></td>
+					<td>加拿大</td>
+					<td>部分系统，12 月 23 日至 26 日和 12 月 31 日至 1 月 1 日</td>
+					<td>部分离线</td>
+					<td>1 月 1 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://mta.ca/about/news/cybersecurity-measures-and-campus-restrictions-during-winter-break-wed-12162026-1256">Mount Allison University</a></td>
+					<td>加拿大</td>
+					<td>部分服务仅限校园访问，分两个时段</td>
+					<td>受限访问</td>
+					<td>1 月 1 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ti.ulaval.ca/cybersecurite/adapter-nos-pratiques">Université Laval</a></td>
+					<td>加拿大</td>
+					<td>部分系统的直接互联网访问受限</td>
+					<td>受限访问</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity">Harvard University</a></td>
+					<td>美国</td>
+					<td>Dataverse 和 12 个研究计算站点</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://students.solent.ac.uk/media-hub/news/keeping-our-it-systems-safe-over-the-winter-break">Solent University</a></td>
+					<td>英国</td>
+					<td>四个非核心服务</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.mtu.ie/news/2026/christmas-holidays-closure">Munster Technological University</a></td>
+					<td>爱尔兰</td>
+					<td>部分非核心系统</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.oulu.fi/en/news/peppi-and-moodle-temporarily-internal-net">University of Oulu</a></td>
+					<td>芬兰</td>
+					<td>学务管理和 Moodle 仅限内网访问</td>
+					<td>受限访问</td>
+					<td>12 月 28 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.minedu.sk/ministerstvo-skolstva-pocas-vianocnych-sviatkov-preventivne-obmedzi-dostupnost-vybranych-elektronickych-sluzieb">Slovak Ministry of Education</a></td>
+					<td>斯洛伐克</td>
+					<td>学校申请、注册表、资助</td>
+					<td>部分离线</td>
+					<td>12 月 28 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://kyberkit.com/en/articles/slovakia-switches-off-government-portals-christmas-2026">slovensko.sk</a></td>
+					<td>斯洛伐克</td>
+					<td>主要政府门户</td>
+					<td>离线</td>
+					<td>12 月 26 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises">Bank Delen, Bank Van Breda</a></td>
+					<td>比利时</td>
+					<td>网站和应用的部分功能，仅限夜间</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.tilburg.nl/nieuws/item/digitale-dienstverlening-deels-offline-tijdens-feestdagen">Tilburg</a></td>
+					<td>荷兰</td>
+					<td>城市部分在线服务，分两个时段</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://univ-cotedazur.fr/dsi/environnement-numerique/securite-numerique-mesures-de-protection-pendant-la-fermeture-de-fin-dannee">Université Côte d&rsquo;Azur</a></td>
+					<td>法国</td>
+					<td>所有非核心数字服务</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.participation-et-democratie.fr/">Huma-Num</a></td>
+					<td>法国</td>
+					<td>所有服务</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.brgm.fr/fr/actualite/actualite/fermeture-preventive-services-numeriques-brgm-pendant-fetes">BRGM (geological survey)</a></td>
+					<td>法国</td>
+					<td>部分网站和在线服务</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cnrs-deconnecte-une-vingtaine-d-applications-de-son-systeme-d-information-face-aux-menaces-de-cyberattaque_8342525.html">CNRS</a></td>
+					<td>法国</td>
+					<td>约 20 个应用</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.tagesschau.de/inland/regional/saarland/sr-sorge-vor-cyberangriffen-bestimmte-it-dienste-sind-im-saarland-ueber-weihnachten-eingeschraenkt-102.html">Saarland University</a></td>
+					<td>德国</td>
+					<td>自有系统仅限 VPN 访问</td>
+					<td>受限访问</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.tik.uni-stuttgart.de/das-tik/aktuelles/Einschraenkungen-in-den-IT-Services-ueber-den-Jahreswechsel">University of Stuttgart</a></td>
+					<td>德国</td>
+					<td>多个服务仅限 VPN 访问</td>
+					<td>受限访问</td>
+					<td>1 月 7 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-siegen.de/meldung/eingeschraenkter-it-betrieb-waehrend-der-weihnachtsruhe-2026/2027">University of Siegen</a></td>
+					<td>德国</td>
+					<td>多个服务受限</td>
+					<td>受限访问</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-greifswald.de/universitaet/organisation/verwaltung/stabsstelle-e-verwaltung/wartung">University of Greifswald</a></td>
+					<td>德国</td>
+					<td>校园管理、申请、人力资源系统</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-erfurt.de/universitaet/aktuelles/news/news-detail/sicherheitsvorkehrungen-zum-schutz-vor-cyberangriffen">University of Erfurt</a></td>
+					<td>德国</td>
+					<td>部分服务关闭，其他仅限 VPN</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ku.de/die-ku/organisation/kommunikation-marketing/separate-seiten/einschraenkung-der-it-dienste">KU Eichstätt-Ingolstadt</a></td>
+					<td>德国</td>
+					<td>近乎所有外部访问受限，含申请门户</td>
+					<td>受限访问</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://news.rub.de/english/2026-12-21-security-measure-it-systems-restricted-during-christmas-break">Ruhr University Bochum</a></td>
+					<td>德国</td>
+					<td>许多系统关闭或仅限 VPN</td>
+					<td>部分离线</td>
+					<td>1 月 5 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-a.de/de/organisation/einrichtungen/rz/aktuelles/2026/12/22/eingeschrankter-it-betrieb-in-den-weihnachtsferien">University of Augsburg</a></td>
+					<td>德国</td>
+					<td>许多服务仅限 VPN 或关闭</td>
+					<td>部分离线</td>
+					<td>1 月 7 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-ulm.de/einrichtungen/kiz/aktuelle-meldung/article/abschaltung-von-services-waehrend-der-feiertage-und-betriebsschliessung">University of Ulm</a></td>
+					<td>德国</td>
+					<td>除核心 IT 系统外全部关闭</td>
+					<td>部分离线</td>
+					<td>1 月 6 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.uni-goettingen.de/de/3240.html?id=8427">University of Göttingen / GWDG</a></td>
+					<td>德国</td>
+					<td>学习、考试和内联网系统仅限 VPN</td>
+					<td>受限访问</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.urz.uni-heidelberg.de/de/newsroom/jahreswechsel-vorsorgliche-it-sicherheitsmassnahmen">Heidelberg University</a></td>
+					<td>德国</td>
+					<td>校园管理和 SAP 关闭，其他仅限 VPN</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.kh-freiburg.de/de/hochschule/news/2026/12-16-abschaltung-it-dienste">KH Freiburg (Catholic university)</a></td>
+					<td>德国</td>
+					<td>校园管理、申请、学习平台</td>
+					<td>部分离线</td>
+					<td>1 月 7 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://static.vm.uni-freiburg.de/abschaltung-zentraler-it-dienste-ueber-die-schliesstage-an-weihnachten-und-zum-jahreswechsel">University of Freiburg</a></td>
+					<td>德国</td>
+					<td>校园管理、内联网等</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://info.greifswald.de/">Greifswald (city)</a></td>
+					<td>德国</td>
+					<td>在线服务</td>
+					<td>部分离线</td>
+					<td>无日期</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bocholt.de/neuigkeiten/rathaus/schutz-vor-cyberangriffen-stadt-bocholt-schaltet-externe-onlinedienste-ueber-die-feiertage-vorsorglich-ab">Bocholt</a></td>
+					<td>德国</td>
+					<td>多个外部在线服务</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.wz.de/nrw/wuppertal/stadt-wuppertal-schuetzt-it-ueber-die-feiertage-mit-strengen-schutzmassnahmen_aid-160526093">Wuppertal</a></td>
+					<td>德国</td>
+					<td>门户关闭至 12 月 28 日，禁止欧盟以外访问</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://solinger-nachrichten.de/2026/12/23/wachsende-gefahr-durch-cyberangriffe-stadt-solingen-schaltet-vorsorglich-onlinedienste-ab">Solingen</a></td>
+					<td>德国</td>
+					<td>在线服务，12 月 23 日至 27 日和 12 月 31 日至 1 月 3 日</td>
+					<td>部分离线</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.achim.de/portal/meldungen/stadt-schaltet-einige-online-services-ab-e-books-sind-bis-zum-23-dezember-18-uhr-ausleihbar-902010551-20601.html">Achim</a></td>
+					<td>德国</td>
+					<td>地理门户、图书馆网站、电子书</td>
+					<td>部分离线</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.lilienthal.de/portal/meldungen/gemeinde-lilienthal-schaltet-netzwerk-aus-sicherheitsgruenden-voruebergehend-ab-900000387-21030.html">Lilienthal</a></td>
+					<td>德国</td>
+					<td>整个市政网络，含接收电子邮件</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.kvn.de/Startseite/Wichtige&#43;Information&#43;der&#43;DMP-Datenstelle&#43;IQVIA&#43;Health&#43;System&#43;Services&#43;GmbH.html">IQVIA / DAVASO</a></td>
+					<td>德国</td>
+					<td>部分健康数据系统，分两个时段</td>
+					<td>受限访问</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://versicherungsmonitor.de/2026/12/23/wegen-cybergefahr-schraenkt-auch-zurich-online-services-ein/">Zurich Germany</a></td>
+					<td>德国</td>
+					<td>客户门户和在线理赔，分两个时段</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.signal-iduna.de/wartung/">Signal Iduna</a></td>
+					<td>德国</td>
+					<td>客户门户、应用和在线服务</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://hub.hslu.ch/">Lucerne University of Applied Sciences (HSLU)</a></td>
+					<td>瑞士</td>
+					<td>整个网站</td>
+					<td>离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bcge.ch/2026-12-24-restriction-des-acces-aux-plateformes-de-la-banque">Banque Cantonale de Genève</a></td>
+					<td>瑞士</td>
+					<td>部分在线服务受限</td>
+					<td>受限访问</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ocas.ch/actualites/nos-services-en-ligne-indisponibles-durant-les-fetes">OCAS Geneva (social insurance)</a></td>
+					<td>瑞士</td>
+					<td>在线手续、招聘网站、文件共享</td>
+					<td>部分离线</td>
+					<td>1 月 3 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://so.ch/verwaltung/staatskanzlei/medien/medienmitteilung/news/temporaere-einschraenkung-einzelner-online-dienste/">Canton of Solothurn</a></td>
+					<td>瑞士</td>
+					<td>11 项服务关闭，其余实施地理封锁</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.ge.ch/actualite/cybersecurite-mesures-exceptionnelles-protection-durant-fetes-23-12-2026">Canton of Geneva</a></td>
+					<td>瑞士</td>
+					<td>在线税务账户和其他在线手续</td>
+					<td>部分离线</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.fehraltorf.ch/aktuellesinformationen/3100003">Canton of Zurich (eBaugesucheZH)</a></td>
+					<td>瑞士</td>
+					<td>建筑许可平台</td>
+					<td>离线</td>
+					<td>12 月 29 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.bs.ch/medienmitteilungen/2026-kanton-basel-stadt-schraenkt-ueber-die-festtage-den-zugriff-auf-online-dienste-aus-dem-ausland-ein">Canton of Basel-Stadt</a></td>
+					<td>瑞士</td>
+					<td>在线服务对国外访问者封锁</td>
+					<td>受限访问</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td><a href="https://www.baselland.ch/politik-und-behorden/direktionen/finanz-und-kirchendirektion/praeventive-massnahmen-it-infrastruktur">Canton of Basel-Landschaft</a></td>
+					<td>瑞士</td>
+					<td>大多数网页应用缩减，含 GeoView 地图门户，其余仅限瑞士境内访问</td>
+					<td>受限访问</td>
+					<td>1 月 4 日</td>
+					<td></td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<h2 id="about-the-data">About the data</h2>
+</blockquote>
+<h2 id="关于数据">关于数据</h2>
+<blockquote>
+<ul>
+<li>The list started with temporary shutdowns announced as a precaution, but after several suggestions, I decided to open it up to services that are down over the holidays because of a cyberattack. They have their own status, “Incident recovery”.</li>
+<li>The list is not complete. It started with web searches up to 29 December 2026, and anyone can add to it on <a href="https://github.com/AdrianKrebs/holiday-shutdowns">GitHub</a>.</li>
+<li>“Offline” means the whole website or all online services were switched off, “Partly offline” that only some were. “Restricted” means they stayed up for some people, for example through a VPN or from within the country.</li>
+<li>Reasons are quoted from the organisation’s own notice, or from a news report for a few of them. Some are translated or shortened.</li>
+<li>Notices may disappear after the holidays, so most entries have a screenshot from 30 December. Open a row to see it.</li>
+</ul>
+</blockquote>
+<ul>
+<li>这份清单起初列出的是作为预防措施而宣布临时停机的服务，但在收到一些建议后，我决定也将因网络攻击而在假期期间宕机的服务纳入其中。它们有自己的状态：“事件恢复”。</li>
+<li>这份清单并不完整。它最初基于截至 2026 年 12 月 29 日的网络搜索，任何人都可以在 <a href="https://github.com/AdrianKrebs/holiday-shutdowns">GitHub</a> 上添加条目。</li>
+<li>“离线”指整个网站或所有在线服务被关闭，“部分离线”指只有部分服务被关闭。“受限”指服务对某些人仍然可用，例如通过 VPN 或从国内访问。</li>
+<li>原因引自组织自身的通知，少数条目引自新闻报道。部分内容经过翻译或缩短。</li>
+<li>通知可能会在假期后消失，因此大多数条目都附有 12 月 30 日的截图。展开一行即可查看。</li>
+</ul>
+]]></content:encoded></item><item><title>祝 Krebsonsecurity.com 17岁生日快乐</title><link>https://BradleyZhang.github.io/DualHN/2026-12-31/02-happy-17th-birthday-to-krebsonsecurity-com/</link><pubDate>Thu, 31 Dec 2026 09:47:28 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-31/02-happy-17th-birthday-to-krebsonsecurity-com/</guid><description>&lt;p&gt;&lt;img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png"&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Image: Shutterstock.com.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;图片：Shutterstock.com。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership — long-timers, newcomers and drive-by critics alike.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">Happy 17th Birthday to KrebsOnSecurity.com – Krebs on Security</a></p><p><img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png"></p>
+<blockquote>
+<p>Image: Shutterstock.com.</p>
+</blockquote>
+<p>图片：Shutterstock.com。</p>
+<blockquote>
+<p>KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership — long-timers, newcomers and drive-by critics alike.</p>
+</blockquote>
+<p>KrebsOnSecurity今天庆祝其第十七周年！祝贺你们度过了一个相当动荡的年度，这一年里不断考验着我们所学的近乎所有安全知识。尽管故事远少于以往，但这篇博客在 2026 年竟然吸引了创纪录的阅读量。感谢大家的阅读——资深读者、新人和路过的批评者。</p>
+<blockquote>
+<p>An early and frequent target for coverage here this year was the <a href="https://krebsonsecurity.com/tag/kimwolf/">Kimwolf botnet</a>, which spread to millions of Internet of Things (IoT) systems almost overnight at the tail end of 2025 and launched a withering stream of record-breaking distributed denial-of-service (DDoS) attacks well into 2026. Kimwolf diminished greatly in firepower after researchers revealed the botnet spread primarily by exploiting <a href="https://krebsonsecurity.com/2026/01/the-kimwolf-botnet-is-stalking-your-local-network/">a widespread security weakness</a> in various “residential proxy” services that use malware to secretly rent the victim’s Internet address out to strangers. In February, KrebsOnSecurity <a href="https://krebsonsecurity.com/2026/02/who-is-the-kimwolf-botmaster-dort/">identified</a> a 23-year-old Ottawa man as likely responsible for Kimwolf, and in May that individual was <a href="https://krebsonsecurity.com/2026/05/alleged-kimwolf-botmaster-dort-arrested-charged-in-u-s-and-canada/">arrested on criminal hacking charges</a> in both Canada and the United States.</p>
+</blockquote>
+<p>今年早期和频繁报道的目标之一是 <a href="https://krebsonsecurity.com/tag/kimwolf/">Kimwolf botnet</a>，该僵尸网络在 2025 年底几乎一夜之间扩散到数百万个 Internet of Things (IoT) 系统，并发起连绵不绝的创纪录分布式拒绝服务 (DDoS) 攻击，一直持续到 2026 年。研究人员揭露 Kimwolf 僵尸网络主要通过利用各种“residential proxy”服务中广泛存在的安全弱点来传播后，其攻击能力大幅减弱，这些服务使用恶意软件秘密将受害者的互联网地址出租给陌生人。2 月，KrebsOnSecurity <a href="https://krebsonsecurity.com/2026/02/who-is-the-kimwolf-botmaster-dort/">识别</a> 一名 23 岁的渥太华人极有可能是 Kimwolf 的幕后黑手，5 月，该个人在加拿大和美国均因刑事黑客指控被 <a href="https://krebsonsecurity.com/2026/05/alleged-kimwolf-botmaster-dort-arrested-charged-in-u-s-and-canada/">逮捕</a>。</p>
+<blockquote>
+<p>Long favored by cybercriminals as a sort of “last mile” conduit for anonymizing one’s Internet traffic, most of these residential proxy services have rebranded themselves as dirt cheap bandwidth providers for entities engaged in mass data-scraping to benefit the growth of artificial intelligence platforms. Researchers found residential proxy nodes were <a href="https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/">alarmingly prevalent in government and corporate networks</a> — including <a href="https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/">the White House’s own network</a> — and strongly correlated with dodgy mobile apps and hundreds of models of unofficial Android TV streaming boxes that come with proxy malware <a href="https://krebsonsecurity.com/2025/11/is-your-android-tv-streaming-box-part-of-a-botnet/">pre-installed</a>.</p>
+</blockquote>
+<p>长期以来，网络犯罪分子一直青睐住宅代理服务，将其视为匿名化互联网流量的某种“最后一公里”通道，而如今，大多数此类住宅代理服务已重新包装自己，成为面向从事大规模数据爬取的实体的超低价带宽提供商，以助力人工智能平台的发展。研究人员发现，住宅代理节点在政府和企业网络中<a href="https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/">惊人地普遍存在</a>——包括<a href="https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/">白宫自己的网络</a>——并且与可疑的移动应用以及数百款<a href="https://krebsonsecurity.com/2025/11/is-your-android-tv-streaming-box-part-of-a-botnet/">预装</a>了代理恶意软件的未授权 Android TV 流媒体盒子高度相关。</p>
+<p><img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/06/proxy-scraping-ai.png"></p>
+<blockquote>
+<p>Residential proxy services have largely recast themselves as critical infrastructure for the AI scraping economy. Image: Synthient.com.</p>
+</blockquote>
+<p>住宅代理服务已在很大程度上将自己重新定位为 AI 抓取经济的关键基础设施。图片来源：Synthient.com。</p>
+<blockquote>
+<p>Two weeks after multiple security firms <a href="https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/">traced</a> the sprawling <strong>Popa</strong> IoT botnet to a publicly-traded Israeli company, the FBI <a href="https://krebsonsecurity.com/2026/07/fbi-seizes-netnut-proxy-platform-popa-botnet/">seized the proxy platform</a> and Popa’s control servers. In July, it emerged that fully 42 percent of apps available for download on the web store of the home appliance giant <strong>LG Electronics USA</strong> were bundling software that turned one’s smart TV into a residential proxy node. LG subsequently announced it was <a href="https://krebsonsecurity.com/2026/07/lg-to-ban-residential-proxies-from-smart-tv-apps/">suspending any apps that bundle proxy services</a>.</p>
+</blockquote>
+<p>两周后，多家安全公司将庞大的 <strong>Popa</strong> IoT botnet 追踪至一家上市的以色列公司，the FBI <a href="https://krebsonsecurity.com/2026/07/fbi-seizes-netnut-proxy-platform-popa-botnet/">seized the proxy platform</a> and Popa’s control servers. 7月，它出现了 fully 42 percent of apps available for download on the web store of the home appliance giant <strong>LG Electronics USA</strong> were bundling software that turned one’s smart TV into a residential proxy node. LG subsequently announced it was <a href="https://krebsonsecurity.com/2026/07/lg-to-ban-residential-proxies-from-smart-tv-apps/">suspending any apps that bundle proxy services</a></p>
+<blockquote>
+<p>This past year was marked by a series of major software supply-chain hacks from the cybercriminal group <strong>TeamPCP</strong>, which vaulted onto the scene in late 2025 by embedding malicious code in hundreds of open source software tools and extorting victims for profit. In July, KrebsOnSecurity identified and interviewed a 21-year-old man from Australia as the likely leader of the group, and the following month Australian authorities <a href="https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/">arrested that individual</a> along with another Australian TeamPCP suspect.</p>
+</blockquote>
+<p>过去一年，由网络犯罪团体 <strong>TeamPCP</strong> 发起的一系列重大软件供应链攻击凸显了其活动，该团体于 2025 年 底进入视野，通过在数百个开源软件工具中植入恶意代码并勒索受害者获利。7 月，KrebsOnSecurity 识别并采访了一名 21 岁的 澳大利亚 男子 推测为该团体的首脑，随后一个月澳大利亚当局 <a href="https://krebsonsecurity.com/2026/08/two-alleged-teampcp-hackers-arrested-in-australia/">arrested that individual</a> 并与另一名澳大利亚 TeamPCP 疑犯 一起逮捕。</p>
+<blockquote>
+<p>In May, KrebsOnSecurity <a href="https://krebsonsecurity.com/2026/05/cisa-admin-leaked-aws-govcloud-keys-on-github/">revealed</a> that a contractor with the <strong>Cybersecurity and Infrastructure Security</strong> (CISA) had exposed roughly 844 MB of agency data and credentials — including administrative keys for three AWS GovCloud accounts — on a public GitHub repository called “Private-CISA” for nearly six months. When lawmakers in the House and Senate <a href="https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/">demanded</a> to know why it took CISA more than two days to invalidate the exposed credentials after being notified, CISA <a href="https://krebsonsecurity.com/2026/07/lessons-learned-from-cisas-recent-github-leak/">produced a post-mortem</a> report that blamed the delayed response on the complexities of the agency’s systems and interconnections with federal and industry partners.</p>
+</blockquote>
+<p>在5月，KrebsOnSecurity <a href="https://krebsonsecurity.com/2026/05/cisa-admin-leaked-aws-govcloud-keys-on-github/">revealed</a> 表示一名承包商与 <strong>Cybersecurity and Infrastructure Security</strong> (CISA) 有关，在公开的 GitHub 仓库“Private-CISA”里暴露了约 844 MB 的机构数据和凭证——包括三个 AWS GovCloud 账户的管理密钥——并持续了近六个月。当众议院和参议院的立法者 <a href="https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/">demanded</a> 了解为何在收到通知后 CISA 用了超过两天才撤销 exposed credentials 时，CISA <a href="https://krebsonsecurity.com/2026/07/lessons-learned-from-cisas-recent-github-leak/">produced a post-mortem</a> 报告，将延迟响应归咎于机构系统的复杂性以及与联邦和行业合作伙伴的关联。</p>
+<blockquote>
+<p>In September, we showed how <a href="https://krebsonsecurity.com/2026/09/fbi-probes-service-selling-153m-drivers-licenses/">a breach at the identity verification company IDScan.net</a> led to the theft of digital scans of more than 153 million drivers licenses from people in the United States and Canada, and to the emergence of a new cybercrime service called <strong>Nexus</strong> that was selling the stolen scans. Happily, Nexus closed up shop and disappeared shortly after that story, which prompted the FBI to announce it was investigating IDScan.net and forced the company to acknowledge that their systems had been hacked for at least six months.</p>
+</blockquote>
+<p>在9月，我们展示了[一起发生在身份验证公司 IDScan.net] （https://krebsonsecurity.com/2026/09/fbi-probes-service-selling-153m-drivers-licenses/）导致超过153 百万份美国和加拿大居民的驾驶员执照数字扫描被盗， 并引发了全新的网络犯罪服务 <strong>Nexus</strong> 出现。幸好， Nexus 随后关闭了并消失， 这一事件促使 FBI 宣布正在调查 IDScan.net， 迫使该公司承认其系统已被入侵至少六个月。</p>
+<p><img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/09/nexus-totals.png"></p>
+<blockquote>
+<p>The record totals listed by the Nexus identity theft service.</p>
+</blockquote>
+<p>Nexus 身份盗窃服务列出的记录总数。</p>
+<blockquote>
+<p>Also in September, we <a href="https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation/">broke the news</a> that authorities in the Netherlands had arrested a convicted and supposedly reformed criminal hacker as the alleged leader of <strong>ShinyHunters</strong>, a prolific data theft and extortion group responsible for some of the most consequential cyber intrusions of the past several years.</p>
+</blockquote>
+<p>今年九月，我们 <a href="https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation/">broke the news</a> 荷兰当局逮捕了一名已定罪并被指称已改过自新的犯罪黑客，被指认为 <strong>ShinyHunters</strong> 的头目，该团体是一个臭名昭著的数据盗窃和勒索团体，近年来对多起最具后果的网络入侵负有责任。</p>
+<blockquote>
+<p>At the start of 2026, ShinyHunters went on a voice phishing spree that caused breaches at hundreds of organizations. In April, the educational software company <strong>Instructure</strong> paid an undisclosed ransom amount after the crime group <a href="https://krebsonsecurity.com/2026/05/canvas-breach-disrupts-schools-colleges-nationwide/">stole and threatened to publish</a> 275 million records across nearly 9,000 educational institutions. In late May and early June, ShinyHunters stole human resources and payroll data from more than 100 organizations by exploiting a then-unpatched vulnerability in <strong>PeopleSoft</strong>, a software-as-a-service platform from Oracle that is broadly used by companies to manage hiring and HR.</p>
+</blockquote>
+<p>2026 年初，ShinyHunters 发起了一波语音钓鱼行动，导致数百个组织发生数据泄露。四月，教育软件公司 <strong>Instructure</strong> 支付了一笔未披露金额的赎金，此前犯罪集团 <a href="https://krebsonsecurity.com/2026/05/canvas-breach-disrupts-schools-colleges-nationwide/">窃取并威胁发布</a> 275 million 条记录，涉及近 9,000 家教育机构。五月下旬和六月上旬，ShinyHunters 利用 <strong>PeopleSoft</strong> 中的一个当时未打补丁的漏洞，从超过 100 个组织窃取了人力资源和薪资数据。<strong>PeopleSoft</strong> 是 Oracle 的一款软件即服务平台，公司广泛使用它来管理招聘和 HR。</p>
+<blockquote>
+<p>Immediately following the Dutch suspect’s arrest, a ShinyHunters member using the moniker “Rey” announced the group had hacked the FBI’s recruitment portal, stealing highly sensitive records on thousands of FBI employees. Days later, a suspected ShinyHunters member in Amman named <strong>Saif Al-din Khader</strong> was <a href="https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests/">detained by Jordanian authorities</a> and was cooperating with the FBI. KrebsOnSecurity identified Rey as Khader in <a href="https://krebsonsecurity.com/2025/11/meet-rey-the-admin-of-scattered-lapsus-hunters/">a November 2025 profile</a>, in which the young man admitted working with multiple ransomware groups. Last week, the <strong>Department of Justice</strong> <a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">unsealed an indictment</a> against two French nationals wanted for alleged involvement with the group, while the Dutch suspect faced charges in court that he had plotted to murder one of the French suspects, as well as a former researcher at Google.</p>
+</blockquote>
+<p>在荷兰嫌疑人被捕后不久，一名化名“Rey”的 ShinyHunters 成员宣布该组织入侵了 FBI 的招聘门户网站，窃取了数千名 FBI 员工的高度敏感记录。几天后，安曼一名疑似 ShinyHunters 成员 <strong>Saif Al-din Khader</strong> 被<a href="https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests/">约旦当局拘留</a>，并正在配合 FBI 调查。KrebsOnSecurity 在<a href="https://krebsonsecurity.com/2025/11/meet-rey-the-admin-of-scattered-lapsus-hunters/">2025 年 11 月的一篇人物报道</a>中将 Rey 认定为 Khader，该文中这名年轻人承认曾与多个勒索软件组织合作。上周，<strong>司法部</strong> <a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">解封了一份起诉书</a>，指控两名法国公民涉嫌参与该组织，而荷兰嫌疑人则在法庭上面临指控，称其策划谋杀其中一名法国嫌疑人以及一名前 Google 研究员。</p>
+<blockquote>
+<p>KrebsOnSecurity spent little time in 2026 documenting the ridiculous number of ransomware attacks and distinct ransomware groups that materialized this year. But we did manage to put a face and name to the leaders of the top ransomware affiliate programs in operation, de-anonymizing the apparent heads of the Russian ransomware groups <a href="https://krebsonsecurity.com/2026/06/who-runs-the-ransomware-group-the-gentlemen/">The Gentlemen</a> and <a href="https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/">Qilin</a> (by all accounts the first and second most prolific ransomware gangs of this year, respectively).</p>
+</blockquote>
+<p>KrebsOnSecurity 在 2026 年花费的时间很少，去记录今年出现的惊人数量的勒索软件攻击和各类勒索软件群体。但我们仍成功揭露了顶级勒索软件联盟项目的负责人，去匿名化了 Russian 勒索软件群体的头目 <a href="https://krebsonsecurity.com/2026/06/who-runs-the-ransomware-group-the-gentlemen/">The Gentlemen</a> 和 <a href="https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/">Qilin</a>（据称今年最活跃的两大勒索软件帮派，分别是第一和第二）。</p>
+<blockquote>
+<p>In October, the United Kingdom <a href="https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/">issued economic sanctions</a> against <strong>Cryptomus</strong>, a chameleonic cryptocurrency platform that serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent financial restrictions. KrebsOnSecurity began <a href="https://krebsonsecurity.com/2024/12/how-cryptocurrency-turns-to-cash-in-russian-banks/">exposing Cryptomus’s operations in 2024</a>, showing how the exchange’s stated address in Canada was shared on paper by dozens of other money-service businesses that appeared to have no physical presence there.</p>
+</blockquote>
+<p>十月，United Kingdom <a href="https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/">issued economic sanctions</a> 对 <strong>Cryptomus</strong> ，一个变色龙式的加密货币平台，它充当了与勒索软件、毒品、暗网市场、欺诈和帮助俄罗斯规避金融限制的网络犯罪服务相关支付的主要通道。 KrebsOnSecurity 在 2024 年开始 <a href="https://krebsonsecurity.com/2024/12/how-cryptocurrency-turns-to-cash-in-russian-banks/">exposing Cryptomus’s operations in 2024</a> ，显示该交易所在加拿大声称的地址在纸上被数十家其他金融服务企业分享，这些企业似乎没有实际存在。</p>
+<blockquote>
+<p>In response, Canadian regulators last year <a href="https://krebsonsecurity.com/2025/10/canada-fines-cybercrime-friendly-cryptomus-176m/">levied a record CAD$176 million fine</a> against the platform for alleged money laundering violations. Earlier this month, we detailed how Cryptomus is once again <a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">transitioning to a new brand</a> — <strong>Enigmoss</strong> — embracing a botnet model that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned going forward.</p>
+</blockquote>
+<p>作为回应，加拿大监管机构去年<a href="https://krebsonsecurity.com/2025/10/canada-fines-cybercrime-friendly-cryptomus-176m/">处创纪录的 CAD$176 million 罚款</a>针对该平台，因涉嫌洗钱违规。本月早些时候，我们详细介绍了 Cryptomus 正在再次<a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">过渡到新品牌</a> — <strong>Enigmoss</strong> — 拥抱 botnet 模式，该模式可在交易所的 domains 未来被查封或制裁时，快速更换新的面向客户的 storefront 和 品牌。</p>
+<blockquote>
+<p>Easily the most bewildering development of 2026 was the rapid clip at which new security threats emerged, as advances in artificial intelligence demonstrated that more or less all of the software we’ve been relying on for years is positively riddled with security holes. The most visible example of this comes from <strong>Microsoft</strong>, which suddenly went from fixing a few dozen Windows flaws monthly to issuing an average of nearly 1,000 patches for each month in the latter half of this year.</p>
+</blockquote>
+<p>2026 年最令人困惑的发展，莫过于新安全威胁涌现的速度之快。artificial intelligence 的进步揭示，多年来我们依赖的几乎所有软件都漏洞丛生。最直观的例子来自 <strong>Microsoft</strong>，该公司突然从每月修复几十个 Windows 漏洞，转为在今年下半年每月发布平均近 1,000 个补丁。</p>
+<p><img loading="lazy" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/cve-icu.png"></p>
+<blockquote>
+<p>The total number of known vulnerabilities reported in 2026 dwarfs any previous year. Image: cve.icu.</p>
+</blockquote>
+<p>2026 年报告的已知漏洞总数远超以往任何一年。Image: cve.icu.</p>
+<blockquote>
+<p>The proliferation of easy-to-use AI offensive frameworks like <strong>ARTEX</strong> has unleashed <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">a torrent of data breaches</a> and tech outages across corporate America and the U.S. government in recent weeks. Using natural language instructions, attackers can specify what to attack or what they’re after, and these platforms will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets.</p>
+</blockquote>
+<p>近期，像 <strong>ARTEX</strong> 这样易于使用的 AI 攻击性框架的大量涌现，在全美企业和美国政府中引发了&lt;a torrent of data breaches</a>和一系列技术故障。攻击者可以使用自然语言指令来指定攻击目标或所需信息，这些平台会启动多个 AI “agents”，通过积极探测目标及其供应商和合作伙伴的已知安全弱点和暴露的密钥来实现该目标。</p>
+<blockquote>
+<p>Nobody should expect intrusions from these attack frameworks to taper off anytime soon. On the contrary, it is likely that many organizations infiltrated by these tools simply don’t realize it yet, or else they can’t tell what was taken because the incident response industry is currently overwhelmed and largely declining to take on new clients. Moreover, ARTEX and the like make it far easier for even unsophisticated attackers to rapidly mass-exploit newly discovered vulnerabilities.</p>
+</blockquote>
+<p>任何人都不应指望源自这些攻击框架的入侵活动会在短期内趋缓。相反，很可能许多已被这些工具渗透的组织尚未察觉，要么就是因应急响应行业当前不堪重负、很大程度上拒绝接纳新客户，而无法确定被窃取的内容。此外，ARTEX 及同类工具使得即使是技术水平有限的攻击者，也能更轻松地快速批量利用新发现的漏洞。</p>
+]]></content:encoded></item><item><title>Ladybird 浏览器现已支持 Windows</title><link>https://BradleyZhang.github.io/DualHN/2026-12-31/01-ladybird-is-now-available-for-windows/</link><pubDate>Thu, 31 Dec 2026 09:43:32 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-31/01-ladybird-is-now-available-for-windows/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Hello friends! The Ladybird alpha is now available for Windows. You can &lt;a href="https://ladybird.org/download/"&gt;download it&lt;/a&gt; today, starting with version 2026.53.0.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;嗨，朋友们！Ladybird alpha 现已在 Windows 上可用。你今天可以 &lt;a href="https://ladybird.org/download/"&gt;下载它&lt;/a&gt;，版本从 2026.53.0 开始。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are.:^)&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a></p><blockquote>
+<p>Hello friends! The Ladybird alpha is now available for Windows. You can <a href="https://ladybird.org/download/">download it</a> today, starting with version 2026.53.0.</p>
+</blockquote>
+<p>嗨，朋友们！Ladybird alpha 现已在 Windows 上可用。你今天可以 <a href="https://ladybird.org/download/">下载它</a>，版本从 2026.53.0 开始。</p>
+<blockquote>
+<p>We were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are.:^)</p>
+</blockquote>
+<p>我们原本计划把这件事留到很久以后再做。但因为有太多的人一直在要求，我们把它列为优先事项，现在就来了。:^)</p>
+<blockquote>
+<p>This is a native Windows build, with the same engine as on macOS and Linux. It draws pages with Direct3D, decodes video on the GPU, and runs web content in a sandbox. It integrates with various Windows services like spell checking and media controls, etc. When there’s a new version, Ladybird can download and install it for you. For now, it’s for x64 PCs only.</p>
+</blockquote>
+<p>这是一个原生 Windows 版本，使用 Direct3D 绘制页面，在 GPU 上解码视频，并以沙箱方式运行 Web 内容。它与多种 Windows 服务集成，如拼写检查和媒体控制等。当有新版本时，Ladybird 可以为你下载并安装。目前仅支持 x64 电脑。</p>
+<blockquote>
+<p>Our Windows version is the youngest of the three, so expect some bugs that macOS and Linux don’t have. Please tell us when you find one! You can report a broken site from inside the browser, and after a crash, you can read the crash report and decide whether to send it. Reports from the first month of the alpha have helped us fix a lot of problems, and there are far more kinds of Windows PCs out there than we could ever test ourselves.</p>
+</blockquote>
+<p>我们的 Windows 版本是三个平台中最年轻的，所以请预料到一些 macOS 和 Linux 没有的 bug。发现 bug 时请告诉我们！您可以在浏览器内部报告无法正常访问的网站，在崩溃发生后，您可以阅读崩溃报告并决定是否发送。Alpha 版首个月的反馈帮助我们修复了很多问题，而且外面存在的 Windows PC 类型远比我们自己能测试的要多得多。</p>
+<blockquote>
+<p>As before, we make no promises about security in the alpha. If you break into Ladybird on Windows, please <a href="https://github.com/LadybirdBrowser/ladybird/blob/master/SECURITY.md">tell us how</a> so we can fix it.</p>
+</blockquote>
+<p>以往一样，我们不对 alpha 的安全性作出任何保证。如果您在 Windows 上突破了 Ladybird 的安全防护，请 <a href="https://github.com/LadybirdBrowser/ladybird/blob/master/SECURITY.md">告知我们如何做</a> 以便我们修复它。</p>
+<blockquote>
+<p>Thank you to <a href="https://ladybird.org/#sponsors">our sponsors</a> and donors, who make it possible for us to work on this full-time, and to everyone who has been testing the alpha and sending us reports.</p>
+</blockquote>
+<p>感谢 <a href="https://ladybird.org/#sponsors">我们的赞助商</a> 和捐赠者，正是有了你们的支持，我们才能全职投入开发；同时也感谢所有参与 Alpha 版测试并向我们提交报告的朋友们。</p>
+<blockquote>
+<p>I’m really happy that many more of you can now try Ladybird. We have a lot of work ahead of us on Windows, and we’re looking forward to your feedback!</p>
+</blockquote>
+<p>我非常高兴，现在有更多用户可以尝试 Ladybird。我们在 Windows 平台上仍有大量工作要做，期待大家的反馈！</p>
+]]></content:encoded></item></channel></rss>

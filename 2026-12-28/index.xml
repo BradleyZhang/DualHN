@@ -1,0 +1,799 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>2026-12-28 on DualHN</title><link>https://BradleyZhang.github.io/DualHN/2026-12-28/</link><description>Recent content in 2026-12-28 on DualHN</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 28 Dec 2026 11:50:21 +0800</lastBuildDate><atom:link href="https://BradleyZhang.github.io/DualHN/2026-12-28/index.xml" rel="self" type="application/rss+xml"/><item><title>Dav1d 1.6.0 康德</title><link>https://BradleyZhang.github.io/DualHN/2026-12-28/06-dav1d-1-6-0-concorde/</link><pubDate>Mon, 28 Dec 2026 11:50:21 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-28/06-dav1d-1-6-0-concorde/</guid><description>&lt;blockquote&gt;
+&lt;h2 id="faster-than-sonic-concorde"&gt;Faster than Sonic, Concorde&lt;/h2&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="更快-than-sonic-concorde"&gt;更快 than Sonic, Concorde&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We just released &lt;strong&gt;dav1d 1.6.0&lt;/strong&gt;, the first release of the &lt;strong&gt;Concorde&lt;/strong&gt; series.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;我们刚刚发布了 &lt;strong&gt;dav1d 1.6.0&lt;/strong&gt;，这是 &lt;strong&gt;Concorde&lt;/strong&gt; 系列的首个版本。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;For those who don’t know, &lt;strong&gt;&lt;a href="https://code.videolan.org/videolan/dav1d"&gt;dav1d&lt;/a&gt;&lt;/strong&gt; is the &lt;a href="https://jbkempf.com/blog/tag/av1/"&gt;AV1&lt;/a&gt; decoder of the &lt;a href="https://jbkempf.com/blog/tag/VideoLAN/"&gt;VideoLAN&lt;/a&gt; community: small, fast, portable and correct. It is used in &lt;a href="https://jbkempf.com/blog/tag/VLC/"&gt;VLC&lt;/a&gt;, &lt;a href="https://jbkempf.com/blog/tag/FFmpeg/"&gt;FFmpeg&lt;/a&gt;, the browsers, and in a lot of phones.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/">dav1d 1.6.0 Concorde</a></p><blockquote>
+<h2 id="faster-than-sonic-concorde">Faster than Sonic, Concorde</h2>
+</blockquote>
+<h2 id="更快-than-sonic-concorde">更快 than Sonic, Concorde</h2>
+<blockquote>
+<p>We just released <strong>dav1d 1.6.0</strong>, the first release of the <strong>Concorde</strong> series.</p>
+</blockquote>
+<p>我们刚刚发布了 <strong>dav1d 1.6.0</strong>，这是 <strong>Concorde</strong> 系列的首个版本。</p>
+<blockquote>
+<p>For those who don’t know, <strong><a href="https://code.videolan.org/videolan/dav1d">dav1d</a></strong> is the <a href="https://jbkempf.com/blog/tag/av1/">AV1</a> decoder of the <a href="https://jbkempf.com/blog/tag/VideoLAN/">VideoLAN</a> community: small, fast, portable and correct. It is used in <a href="https://jbkempf.com/blog/tag/VLC/">VLC</a>, <a href="https://jbkempf.com/blog/tag/FFmpeg/">FFmpeg</a>, the browsers, and in a lot of phones.</p>
+</blockquote>
+<p>对于不了解的人 <strong><a href="https://code.videolan.org/videolan/dav1d">dav1d</a></strong> 是 [AV1] 解码器，属于 [VideoLAN] 社区：小、快、便携且准确。它被用于 [VLC]、[FFmpeg]、主流浏览器以及许多手机。</p>
+<blockquote>
+<p>Yes, the series is named after the plane. After Road Runner and <a href="https://jbkempf.com/blog/2025/dav1d-1.5/">Sonic</a>, we could not find a faster animal.:D</p>
+</blockquote>
+<p>是的，这部系列是以飞机命名的。 Road Runner 和 <a href="https://jbkempf.com/blog/2025/dav1d-1.5/">Sonic</a> 之后，我们找不到更快的动物了.:D</p>
+<blockquote>
+<p>Less than a month ago, <a href="https://jbkempf.com/blog/2026/dav1d-1.5.5/">1.5.5</a> was mostly about assembly. This one is mostly about C, and notably about <strong>threading</strong>: <strong>137 commits</strong>, from 8 contributors, and more than 100 of those are from <strong>Henrik Gramner</strong>.</p>
+</blockquote>
+<p>不到一个月前 <a href="https://jbkempf.com/blog/2026/dav1d-1.5.5/">1.5.5</a> 它主要关于汇编。本文主要关于 C 语言，特别是关于 <strong>线程</strong>：<strong>137 个提交</strong>，来自 8 位贡献者，其中超过 100 来自 <strong>Henrik Gramner</strong>。</p>
+<blockquote>
+<h2 id="too-many-threads-not-enough-work">Too many threads, not enough work</h2>
+</blockquote>
+<h2 id="线程过多工作不足">线程过多，工作不足</h2>
+<blockquote>
+<p>A bit of history first. At the beginning, dav1d had 3 different ways of using threads: on the frames, on the tiles and on the filters, and you had to tune them yourself. In 1.0, we merged all that in one single pool: every frame is cut in a lot of small tasks, and the threads take the next one that is ready. You give the number of threads, and that’s all.</p>
+</blockquote>
+<p>首先，简要回顾历史。起初，dav1d 有 3 种不同的线程使用方式：在 frames 上、在 tiles 上和在 filters 上，你需要自己进行调优。在 1.0 版本中，我们将所有这些合并到一个单一的线程池中：每个 frame 被切分成许多小任务，线程会获取下一个就绪的任务。你只需指定线程数量，就全部完成了。</p>
+<blockquote>
+<p>This works very well, except for one thing.</p>
+</blockquote>
+<p>这很有效，除了一个问题之外。</p>
+<blockquote>
+<p>In 1.5.5, every time a thread took a task, it woke up another thread. That one took the lock, looked at the queue, found nothing to do most of the time, and went back to sleep.</p>
+</blockquote>
+<p>在 1.5.5 中，每当线程获取任务时，它都会唤醒另一个线程。该线程获取锁，查看队列，大多数时候发现无事可做，于是重新进入休眠。</p>
+<blockquote>
+<p>With 4 threads, nobody cares. With 64, the threads spend a lot of their time fighting for the same lock.</p>
+</blockquote>
+<p>使用 4 个线程时，没人关心。使用 64 个线程时，线程花了大量时间争抢同一个锁。</p>
+<blockquote>
+<p>In 1.6.0, Henrik reworked the scheduler to be <strong>mostly lock-free</strong>. We only wake up a thread when there is some work for it, the pending tasks are in a lock-free stack, the mutex per frame is gone, and the memory ordering is explicit everywhere.</p>
+</blockquote>
+<p>在 1.6.0 版本中， Henrik 重新设计了调度器，使其 <strong>大部分是无锁的</strong>。 我们只有在线程有工作时才唤醒它，待处理任务位于一个无锁栈，每个帧的互斥锁已被移除，并且内存顺序在所有地方都显式地表达。</p>
+<blockquote>
+<p>With 64 threads, this gives <strong>20 times fewer</strong> context switches.</p>
+</blockquote>
+<p>使用 64 线程，这将导致 <strong>20 倍</strong> 更少的上下文切换。</p>
+<blockquote>
+<p>And is it faster? This is the decoding speed on a 1080p clip, before and after the new scheduler:</p>
+</blockquote>
+<p>而且它更快吗？这是 1080p 片段的解码速度，在新调度器之前和之后：</p>
+<blockquote>
+<p><a href="https://jbkempf.com/medias/dav1d-1.6.0/throughput.svg"><img alt="Decoding speed by number of threads: with 64 threads, about 1,500 fps before and 2,120 fps after the new scheduler" loading="lazy" src="https://jbkempf.com/medias/dav1d-1.6.0/throughput.svg"></a></p>
+</blockquote>
+<p><a href="https://jbkempf.com/medias/dav1d-1.6.0/throughput.svg"><img alt="解码速度按线程数：使用64线程时，约 1,500 fps 之前，以及新调度器后 2,120 fps" loading="lazy" src="https://jbkempf.com/medias/dav1d-1.6.0/throughput.svg"></a></p>
+<blockquote>
+<p><em>Decoding speed by number of threads, before and after the new scheduler.</em></p>
+</blockquote>
+<p><em>解码速度按线程数，在新调度器之前和之后</em></p>
+<blockquote>
+<p>Before, the speed almost stopped growing after 12 threads, and went down after 32. Now, it keeps growing, and it never goes down.</p>
+</blockquote>
+<p>之前，速度在 12 个线程后几乎不再增长，并在 32 个线程后下降。现在，它一直持续增长，从不下降。</p>
+<blockquote>
+<p>With 32 threads, this is about <strong>12% faster</strong>. With 64, about <strong>40% faster</strong>. And if you only have 4 or 8 threads, you still get 2 to 3%, for free.</p>
+</blockquote>
+<p>使用 32 线程时，这大约<strong>快 12%</strong>。使用 64 线程时，大约<strong>快 40%</strong>。而如果你只有 4 或 8 个线程，仍然可以免费获得 2% 到 3% 的提升。</p>
+<blockquote>
+<p>Victorien Le Couviour&ndash;Tuffet, who wrote the thread pool of 1.0 with Ronald, also simplified the way the frames are tracked, and fixed the order in which they are scheduled.</p>
+</blockquote>
+<p>Victorien Le Couviour&ndash;Tuffet 曾与 Ronald 一起编写了 1.0 的线程池，他还简化了帧的跟踪方式，并修正了它们的调度顺序。</p>
+<blockquote>
+<h2 id="two-passes">Two passes</h2>
+</blockquote>
+<h2 id="两次遍历">两次遍历</h2>
+<blockquote>
+<p>We also moved some work around.</p>
+</blockquote>
+<p>我们也移动了一些工作。</p>
+<blockquote>
+<p>With frame threading, a frame is decoded in two passes. The first one is the <em>entropy decoding</em>: reading the bits, to know what is in every block. The second one is the <em>reconstruction</em>: creating the pixels.</p>
+</blockquote>
+<p>在帧线程中，帧分两次解码。第一次是 <em>entropy decoding</em>，读取比特，以知晓每个块中包含什么。第二次是 <em>reconstruction</em>，创建像素。</p>
+<blockquote>
+<p>The second pass can run on many frames at the same time. But the first one needs the result of the previous frame, so it is almost serial, and this is the bottleneck. And this is where we were creating the masks of the loop filter, for no good reason. In 1.6.0, they are created in the second pass:</p>
+</blockquote>
+<p>第二次 pass 可以并行处理许多帧。但第一次 pass 需要获取上一步帧的结果，因此几乎是串行执行，这就是主要瓶颈。这正是我们之前为了循环滤波器创建掩码而做出的不必要之举。在 1.6.0 中，它们是在第二次 pass 中创建的：</p>
+<blockquote>
+<p><a href="https://jbkempf.com/medias/dav1d-1.6.0/frame-threading.svg"><img alt="Frame threading: in 1.5.5 the loop filter masks delay the next frame, in 1.6.0 they do not" loading="lazy" src="https://jbkempf.com/medias/dav1d-1.6.0/frame-threading.svg"></a></p>
+</blockquote>
+<p><img alt="帧线程： 在 1.5.5 中，loop filter 会掩蔽下一帧的延迟，在 1.6.0 中它们不再" loading="lazy" src="https://jbkempf.com/medias/dav1d-1.6.0/frame-threading.svg">(<a href="https://jbkempf.com/medias/dav1d-1.6.0/frame-threading.svg">https://jbkempf.com/medias/dav1d-1.6.0/frame-threading.svg</a>)</p>
+<blockquote>
+<p><em>The loop filter masks move from the first pass to the second one.</em></p>
+</blockquote>
+<p><em>循环滤波器的掩码从第一次通过移动到第二次。</em></p>
+<blockquote>
+<p>The next frame can start earlier. This is a small change in the code, but the more cores you have, the more it matters.</p>
+</blockquote>
+<p>下一帧可以更早开始。这是代码中的一处小改动，但你拥有的核心越多，这项改动就越重要。</p>
+<blockquote>
+<p>We also fixed a few rare bugs in the scheduling, that could stall or deadlock the decoder. Those were not fun to find.</p>
+</blockquote>
+<p>我们还修复了调度中少数罕见的 Bug，这些 Bug 可能导致解码器停滞或死锁。找到它们并不容易。</p>
+<blockquote>
+<h2 id="less-memory">Less memory</h2>
+</blockquote>
+<h2 id="更少内存">更少内存</h2>
+<blockquote>
+<p>With frame threading, we need to keep the information of every block between the two passes. Until now, we kept one full structure for every 4x4 block, even when one block was covering a large part of the picture. Not very smart.</p>
+</blockquote>
+<p>使用 frame threading 时，我们需要在两个 pass 之间保留每个块的信息。到目前为止，我们为每个 4x4 block 保留一个完整的结构，即使某个块覆盖了画面的大部分区域。这并不聪明。</p>
+<blockquote>
+<p>Now, the blocks are packed one after the other, in 8, 16 or 24 bytes, and this buffer is <strong>4 times smaller</strong>. The palettes, the loop filter levels and the CDFs also got their diet.</p>
+</blockquote>
+<p>现在，块紧密排列，大小为 8、16 或 24 bytes，该缓冲区 <strong>小了 4 倍</strong>。调色板、环路滤波器级别和 CDFs 也进行了瘦身。</p>
+<blockquote>
+<p>Most of the memory is still the pictures themselves, so don’t expect miracles. But Henrik measured between 6% and 17% less memory in 1080p:</p>
+</blockquote>
+<p>大多数内存仍然是图片本身，所以不要指望奇迹。但 Henrik 在 1080p 上测得内存减少了 6% 到 17%:</p>
+<blockquote>
+<p><a href="https://jbkempf.com/medias/dav1d-1.6.0/memory.svg"><img alt="Peak memory saved with frame threading: 6% to 17% in 1080p, 4% to 13% in 4K, 2.5% to 11% in 8K" loading="lazy" src="https://jbkempf.com/medias/dav1d-1.6.0/memory.svg"></a></p>
+</blockquote>
+<p><a href="https://jbkempf.com/medias/dav1d-1.6.0/memory.svg"><img alt="使用帧线程时的峰值内存节省：1080p 6% 至 17%，4K 4% 至 13%，8K 2.5% 至 11%" loading="lazy" src="https://jbkempf.com/medias/dav1d-1.6.0/memory.svg"></a></p>
+<blockquote>
+<p><em>Peak memory saved with frame threading, by resolution.</em></p>
+</blockquote>
+<p><em>峰值内存通过帧线程节省， 由分辨率决定。</em></p>
+<blockquote>
+<p>And less memory means fewer cache misses, so this is also 2 to 3% faster, on a Ryzen 7950X.</p>
+</blockquote>
+<p>而且，内存占用更少意味着缓存未命中更少，因此在 Ryzen 7950X 上也快 2% 到 3%。</p>
+<blockquote>
+<h2 id="of-course-some-assembly">Of course, some assembly</h2>
+</blockquote>
+<h2 id="当然一些组装">当然，一些组装</h2>
+<blockquote>
+<p>On <strong><a href="https://jbkempf.com/blog/tag/x86/">x86</a></strong>, Ronald S. Bultje removed the gathers from the AVX2 film grain. They are slow on many CPUs, so slow that our AVX2 code was slower than the SSSE3 one! With simple loads, those functions are now around <strong>2 to 3 times faster</strong>. Timothy Herchen optimized the computation of the inter masks and the palettes, and removed some stalls in the entropy decoder.</p>
+</blockquote>
+<p>在 <a href="https://jbkempf.com/blog/tag/x86/">x86</a> Ronald S. Bultje 删除了 AVX2 电影颗粒中的 gathers。 它们在许多 CPU 上很慢，慢到我们的 AVX2 代码比 SSSE3 更慢！通过简单的加载，这些函数现在大约快 2 到 3 倍。 Timothy Herchen 优化了 inter masks 和 palettes 的计算，并移除了 entropy decoder 中的若干 stalls。</p>
+<blockquote>
+<p>On <strong><a href="https://jbkempf.com/blog/tag/ARM/">ARM64</a></strong>, Arpad Panyik made the film grain a lot faster on the big cores. For the small ones, in 10-bit, the motion compensation now prefetches the reference frames, thanks to Andreas Pastor. This matters a lot on in-order cores, like the Cortex-A53 and A55, which are in a ton of cheap phones and TVs:</p>
+</blockquote>
+<p>在 <strong><a href="https://jbkempf.com/blog/tag/ARM/">ARM64</a></strong>, Arpad Panyik 让 film grain 在大核上运行得更快。对于小核，在 10-bit 中，motion compensation now prefetches the reference frames, 多亏 Andreas Pastor。这在 in-order 核心上意义重大，如 Cortex-A53 和 A55，广泛应用于大量廉价手机和电视中：</p>
+<blockquote>
+<p><a href="https://jbkempf.com/medias/dav1d-1.6.0/arm-in-order.svg"><img alt="Decoding time saved in 10-bit with 4 threads: 24% and 11% on Cortex-A53, 31% and 20% on Cortex-A55" loading="lazy" src="https://jbkempf.com/medias/dav1d-1.6.0/arm-in-order.svg"></a></p>
+</blockquote>
+<p><a href="https://jbkempf.com/medias/dav1d-1.6.0/arm-in-order.svg"><img alt="使用 4 线程在 10-bit 下节省的解码时间：Cortex-A53 上为 24% 和 11%，Cortex-A55 上为 31% 和 20%" loading="lazy" src="https://jbkempf.com/medias/dav1d-1.6.0/arm-in-order.svg"></a></p>
+<blockquote>
+<p><em>Decoding time saved in 10-bit, with 4 threads.</em></p>
+</blockquote>
+<p><em>解码时间在 10 位 时节省，使用 4 个 线程。</em></p>
+<blockquote>
+<p>This is on the full decoding, not on one function. On the big cores, you will not see much of a difference on this one.</p>
+</blockquote>
+<p>这在全解码中，而不是在一个函数上。在大核心上，在这一项上你不会看到明显的差别。</p>
+<blockquote>
+<p>Andreas also made us skip CDEF completely on the frames that don’t use it, and the loop filter when there is no edge to filter.</p>
+</blockquote>
+<p>Andreas 还让我们在不使用 CDEF 的帧上完全跳过 CDEF，并在没有边缘需要滤波时跳过环路滤波器。</p>
+<blockquote>
+<h2 id="fixes">Fixes</h2>
+</blockquote>
+<h2 id="修复">修复</h2>
+<blockquote>
+<p>There are a lot of fixes in this release. The main ones:</p>
+</blockquote>
+<p>本次发布包含大量修复。主要包括：</p>
+<blockquote>
+<ul>
+<li>the output of the spatial layers is now correct, even without temporal delimiters,</li>
+<li>all the decoding errors are now reported, with the right data props,</li>
+<li>a crash on 32-bit x86, mostly on Windows, in high bit-depth,</li>
+<li>a few out-of-bounds accesses, with negative strides,</li>
+<li>if you use your own picture allocator, giving different strides to similar pictures is now an error, and not an out-of-bounds access,</li>
+<li>the frames that are larger than what the sequence header says are now rejected.</li>
+</ul>
+</blockquote>
+<ul>
+<li>空间层的输出现在是正确的，即使没有时间分隔符。</li>
+<li>所有解码错误现在都已报告，并附带正确的数据属性。</li>
+<li>在 32 位 x86 系统上（主要在 Windows）的高比特深度下出现崩溃。</li>
+<li>有少数越界访问，步长为负。</li>
+<li>如果你使用自己的图片分配器，对相似图片提供不同的步长现在是错误，而不是越界访问。</li>
+<li>超过序列头信息所述大小的帧现在被拒绝。</li>
+</ul>
+<blockquote>
+<p>And, after 8 years, the <code>dav1d</code> command line finally has a <code>--help</code>:)</p>
+</blockquote>
+<p>而且，8年后， <code>dav1d</code> 命令行 终于有了 <code>--help</code> :)</p>
+<blockquote>
+<h2 id="whats-next">What’s next?</h2>
+</blockquote>
+<h2 id="接下来是什么">接下来是什么？</h2>
+<blockquote>
+<p>I wrote that dav1d was in maintenance mode. Well, yes and no. Most of our work is now on <a href="https://jbkempf.com/blog/2026/dav2d/">dav2d</a>, and what we learn on one is useful for the other. But AV1 will be there for a very long time, so dav1d will be too.</p>
+</blockquote>
+<p>我写道， dav1d 处于维护模式。 嗯，是的，也不是。 我们现在大部分工作都在 <a href="https://jbkempf.com/blog/2026/dav2d/">dav2d</a> 上，而在一个上学到的东西对另一个很有用。 但 AV1 将会在很长一段时间里存在，所以 dav1d 也会如此。</p>
+<blockquote>
+<h2 id="thanks">Thanks</h2>
+</blockquote>
+<h2 id="谢谢">谢谢</h2>
+<blockquote>
+<p>Most of this release was done by <strong>Henrik Gramner</strong>. Huge thanks to him, and to Andreas Pastor, Ronald S. Bultje, Victorien Le Couviour&ndash;Tuffet, Arpad Panyik, Timothy Herchen and Martin Storsjö.</p>
+</blockquote>
+<p>本次发布版的大部分工作由 <strong>Henrik Gramner</strong> 完成。特别感谢他，以及 Andreas Pastor、Ronald S. Bultje、Victorien Le Couviour&ndash;Tuffet、Arpad Panyik、Timothy Herchen 和 Martin Storsjö。</p>
+<blockquote>
+<p>The complete list of changes is in the <a href="https://code.videolan.org/videolan/dav1d/-/blob/master/NEWS">NEWS</a>.</p>
+</blockquote>
+<p>完整的变更列表位于 <a href="https://code.videolan.org/videolan/dav1d/-/blob/master/NEWS">NEWS</a> 中。</p>
+<blockquote>
+<p>Enjoy 1.6.0. Patches welcome, as usual.:)</p>
+</blockquote>
+<p>享受 1.6.0。欢迎提交补丁，如往常一样：)</p>
+<blockquote>
+<p><em>From VideoLAN, with love.</em></p>
+</blockquote>
+<p><em>来自 VideoLAN，带着爱。</em></p>
+<blockquote>
+<p><em>Note: the decoding speed is from the <a href="https://code.videolan.org/videolan/dav1d/-/merge_requests/2040">merge request</a> of the new scheduler, the memory numbers from Henrik’s <a href="https://code.videolan.org/videolan/dav1d/-/merge_requests/2085">merge request</a>, and the film grain and ARM ones from the commits of Ronald and Andreas. Your machine will give you different numbers, hopefully better ones: try it, and tell us!</em></p>
+</blockquote>
+<p><em>注：解码速度数据来自新调度器的<a href="https://code.videolan.org/videolan/dav1d/-/merge_requests/2040">合并请求</a>，内存数据来自 Henrik 的<a href="https://code.videolan.org/videolan/dav1d/-/merge_requests/2085">合并请求</a>，胶片颗粒和 ARM 相关数据则来自 Ronald 和 Andreas 的提交。你的机器上得到的数字可能会有所不同，希望会更好：不妨一试，并告诉我们！</em></p>
+]]></content:encoded></item><item><title>元评审指出什么有效、什么无效，以减少犯罪和暴力</title><link>https://BradleyZhang.github.io/DualHN/2026-12-28/05-meta-review-identifies-what-works-and-what-doesnt-to-reduce-crime-and-violence/</link><pubDate>Mon, 28 Dec 2026 11:14:39 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-28/05-meta-review-identifies-what-works-and-what-doesnt-to-reduce-crime-and-violence/</guid><description>&lt;p&gt;&lt;img loading="lazy" src="https://bsos.umd.edu/sites/bsos.umd.edu/files/styles/featured_stories/public/2026-12/iStock-2247565902.jpg?itok=DkZQYWIF"&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Eleven strategies, ranging from early intervention to policing, have strong evidence of effectiveness. Punishment alone tends to fail.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Eleven 策略，从早期干预到警务，有强有力的证据表明其有效。单独的惩罚往往失败。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;An extensive analysis of 169 systematic reviews, synthesizing thousands of studies, has identified that 11 strategies have strong evidence of reducing crime, violence, or both. This groundbreaking meta-review, “&lt;a href="https://journals.sagepub.com/doi/10.1177/18911803261510978"&gt;Reducing Community Violence: A Meta-Review of What Works&lt;/a&gt;,” was published in Campbell Systematic Reviews. It was conducted by David Wilson, Catherine Kimbrell, and William Johnson at George Mason University’s Center for Evidence-Based Crime Policy (CEBCP) and &lt;a href="https://ccjs.umd.edu/facultyprofile/abt/thomas"&gt;Thomas Abt&lt;/a&gt; from the &lt;a href="https://vrc.umd.edu/"&gt;University of Maryland’s Center for the Study and Practice of Violence Reduction&lt;/a&gt; (VRC).&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and">Largest Ever Meta-Review Identifies What Works and What Doesn’t, to Reduce Crime and Violence</a></p><p><img loading="lazy" src="https://bsos.umd.edu/sites/bsos.umd.edu/files/styles/featured_stories/public/2026-12/iStock-2247565902.jpg?itok=DkZQYWIF"></p>
+<blockquote>
+<p>Eleven strategies, ranging from early intervention to policing, have strong evidence of effectiveness. Punishment alone tends to fail.</p>
+</blockquote>
+<p>Eleven 策略，从早期干预到警务，有强有力的证据表明其有效。单独的惩罚往往失败。</p>
+<blockquote>
+<p>An extensive analysis of 169 systematic reviews, synthesizing thousands of studies, has identified that 11 strategies have strong evidence of reducing crime, violence, or both. This groundbreaking meta-review, “<a href="https://journals.sagepub.com/doi/10.1177/18911803261510978">Reducing Community Violence: A Meta-Review of What Works</a>,” was published in Campbell Systematic Reviews. It was conducted by David Wilson, Catherine Kimbrell, and William Johnson at George Mason University’s Center for Evidence-Based Crime Policy (CEBCP) and <a href="https://ccjs.umd.edu/facultyprofile/abt/thomas">Thomas Abt</a> from the <a href="https://vrc.umd.edu/">University of Maryland’s Center for the Study and Practice of Violence Reduction</a> (VRC).</p>
+</blockquote>
+<p>对 169 篇 systematic reviews 的 extensive 分析，综合数千项研究，已识别出 11 种策略对减少 crime、violence 或两者有强证据。这项突破性 meta-review，《Reducing Community Violence: A Meta-Review of What Works》已发表于 Campbell Systematic Reviews。它由 David Wilson、Catherine Kimbrell 和 William Johnson 在 George Mason University’s Center for Evidence-Based Crime Policy (CEBCP)，以及 <a href="https://ccjs.umd.edu/facultyprofile/abt/thomas">Thomas Abt</a> 来自 <a href="https://vrc.umd.edu/">University of Maryland’s Center for the Study and Practice of Violence Reduction</a> (VRC) 完成。</p>
+<blockquote>
+<p>The study updates a 2016 meta-review, led by Thomas Abt and Christopher Winship, that covered 43 systematic reviews. The new study covers nearly four times as many reviews, published between 1990 and 2023. The authors sorted the evidence into 58 categories of interventions and rated each one using a new grading system called GEAR (Grading Evidence Across Reviews). GEAR scores two things: how strong the evidence is and the pattern of effects on reducing crime.</p>
+</blockquote>
+<p>本研究更新了一项 2016 年的元综述，该综述由 Thomas Abt 和 Christopher Winship 领导，覆盖 43 项系统综述。新研究涵盖的综述数量几乎是原综述的四倍，这些综述的发表时间在 1990 至 2023 年之间。作者将证据划分为 58 个干预类别，并使用一种新的评级系统，即 GEAR (Grading Evidence Across Reviews)，对每一类进行评级。GEAR 衡量了两点：证据的强度以及减少犯罪的效应模式。</p>
+<blockquote>
+<h2 id="what-works">What works</h2>
+</blockquote>
+<h2 id="什么有效">什么有效</h2>
+<blockquote>
+<p>Eleven intervention categories earned the top rating, referred to as “high-positive,” meaning strong evidence and positive results for reducing crime, violence, or both. The list includes both law enforcement and non-law-enforcement strategies:</p>
+</blockquote>
+<p>11 个干预类别获得了最高评级，被称为 “high-positive”，意味着有强有力的证据和积极结果，可用于减少犯罪、暴力或两者兼而有之。该列表包括执法策略和非执法策略：</p>
+<blockquote>
+<p>• Cognitive behavioral interventions<br>
+• Disorder policing and pedestrian stops<br>
+• Diversion programs<br>
+• Drug and alcohol treatment<br>
+• Early prevention programs<br>
+• Family therapy<br>
+• Hot spots policing<br>
+• Mental health treatment<br>
+• Multisystemic therapy<br>
+• Problem-oriented policing<br>
+• Restorative justice programs</p>
+</blockquote>
+<p>• 认知行为干预措施<br>
+• 秩序警务和行人止查<br>
+• 分流项目<br>
+• 药物和酒精治疗<br>
+• 早期预防项目<br>
+• 家庭治疗<br>
+• 热点警务<br>
+• 心理健康治疗<br>
+• 多系统治疗<br>
+• 问题导向警务<br>
+• 修复性司法项目</p>
+<blockquote>
+<p>It should be noted that one of these interventions, pedestrian stops, warrants caution. Authors of the underlying review found harms to those stopped, including more negative attitudes toward police, and concluded those harms make the strategy hard to recommend over less damaging approaches.<br>
+Other categories, including focused deterrence, drug courts, and reentry programs, were rated “moderate-positive.” The authors call these promising candidates for investment that should be paired with careful evaluation.</p>
+</blockquote>
+<p>应当指出，在这些干预措施中，pedestrian stops 需要谨慎。基础评述的作者发现，对被拦截者造成了危害，包括对警察持有更为消极的态度，并得出结论：这些危害使得该策略难以推荐，相比于危害较小的替代方案。
+其他类别，包括 focused deterrence、drug courts 和 reentry programs，被评级为“moderate-positive”。作者认为这些是值得投资的有前景候选方案，应配合仔细评估。</p>
+<blockquote>
+<h2 id="what-doesnt-work">What doesn’t work</h2>
+</blockquote>
+<h2 id="什么不工作">什么不工作</h2>
+<blockquote>
+<p>No category had strong evidence of harm, but four had moderate evidence of no effect or harm. These include custodial sanctions, correctional boot camps, community policing, and shall-issue concealed-carry laws and stand-your-ground laws. Custodial sanctions, compared with community sanctions, were associated with more reoffending. Correctional boot camps did no better than prison. Community policing did not measurably reduce crime, though it improved public satisfaction with police. Finally, shall-issue concealed-carry laws and stand-your-ground laws were found to increase firearm homicides.</p>
+</blockquote>
+<p>没有任何类别有强有力的伤害证据，但四个类别有中等证据表明无效或有害。这些包括 custodial sanctions、correctional boot camps、community policing 以及 shall-issue concealed-carry laws 和 stand-your-ground laws。与 community sanctions 相比， custodial sanctions 与更多再犯罪相关联。Correctional boot camps 不比监狱更好。community policing 未能明显降低犯罪，尽管它提高了公众对 police 的满意度。最后，shall-issue concealed-carry laws 和 stand-your-ground laws 被发现会增加枪支谋杀。</p>
+<blockquote>
+<h2 id="what-makes-for-an-effective-intervention">What makes for an effective intervention</h2>
+</blockquote>
+<h2 id="什么是有效的干预措施">什么是有效的干预措施</h2>
+<blockquote>
+<p>Across all categories evaluated, the authors identified six “themes of effectiveness.” Strategies aimed at the people and places at highest risk tend to work better. Proactive problem-solving tends to work. Punishment without treatment or support tends not to. Diversion from formal systems, when appropriate, tends to reduce reoffending. Implementation matters: effective programs depend on training, supervision, and fidelity to the model. Finally, there are no silver bullets – a balanced, a multi-factored approach appears best.</p>
+</blockquote>
+<p>在所有评估类别中，作者确定了六个“有效性主题”。针对最高风险人群和地点的策略往往效果更好。主动问题解决往往有效。没有治疗或支持的惩罚往往无效。适当时从正式系统中分流，往往能降低再犯率。实施至关重要：有效的项目取决于培训、监督以及对模型的忠实度。最后，没有万能药——均衡的多因素方法似乎效果最好。</p>
+<blockquote>
+<p>“As noted in the review, the key challenge here is not discovery but disciplined application,” said Thomas Abt, founding director of the VRC and a co-author of the study. “To stop violence and save lives, policymakers should take a straightforward approach, prioritizing what works, avoiding what doesn’t, and building the infrastructure necessary to apply what we know effectively and equitably.”</p>
+</blockquote>
+<p>“正如审查中所指出的，这里的关键挑战不在于发现，而在于有纪律的应用，”Thomas Abt 说，他是 VRC 的创始主任，也是该研究的合著者。“要制止暴力、挽救生命，政策制定者应采取直接的方法，优先采用行之有效的措施，避免无效的措施，并构建必要的基础设施，以有效且公平地应用已有知识。”</p>
+<blockquote>
+<p>Lead author, David B. Wilson of George Mason University, notes “This meta-review reflects substantial growth in community violence research, nearly tripling the number of eligible reviews analyzed in Abt and Winship’s original review. While several areas show strong evidence of success, the evidence base for many other areas remains weak or incomplete—providing a clear roadmap for future scholars in this area. As more evidence accumulates, we will be able to update and refine community violence recommendations.”</p>
+</blockquote>
+<p>乔治马斯顿大学的大卫·B·威尔逊（首作者），指出：“本次元评价反映了社区暴力研究领域取得显著增长，几乎将阿布特（Abt）和温辛普（Winship）原始综述中分析的可接受综述数量增加了近三倍。虽然某些领域显示出成功的强有力证据，但许多其他领域的证据基础仍然薄弱或不完整——为该领域的未来学者提供了一条清晰的路线图。随着更多证据的积累，我们将能够更新并完善社区暴力建议。”</p>
+<blockquote>
+<h2 id="what-the-review-cannot-say">What the review cannot say</h2>
+</blockquote>
+<h2 id="评论不能说">评论不能说</h2>
+<blockquote>
+<p>The authors urge caution on several points. First, only 35 of the 169 reviews, about one in five, measured violence specifically. The rest measured crime in general, so a strategy shown to reduce crime may not reduce violence to the same degree. Second, GEAR rates the strength and direction of the evidence, not the size of the effect. Third, only 18 of the 58 categories rely on evidence the authors rate as high quality. Fourth, eight categories, including cognitive behavioral interventions and mentoring, rely on reviews more than 10 years old. Fifth, most of the underlying research comes from North America and Europe and may not apply elsewhere. Finally, the review covers only strategies that have been the subject of a systematic review (published between 1990 and 2023), so newer approaches or reviews may be missing.</p>
+</blockquote>
+<p>作者们提醒几个要点需要谨慎。首先，在169条评价中，只有35条（约占五分之一），专门测量了暴力。其余的评价测量的是一般犯罪，而非暴力，因此旨在减少犯罪的策略可能不会以相同程度减少暴力。其次， GEAR 评估的是证据的强度和方向，而不是效应的大小。第三，仅有58个类别依赖于作者评定为高质量的证据，其中只有18个。第四，八个类别，包括认知行为干预和辅导，依赖于超过十年的评价。第五，大部分基础研究来自北美和欧洲，可能不适用于其他地区。最后，这篇综述只涵盖曾被系统性综述（发表于1990年至2023年）的对象策略，因此可能缺少新兴方法或综述。</p>
+<blockquote>
+<h4 id="about-the-study">About the study</h4>
+</blockquote>
+<h4 id="关于研究">关于研究</h4>
+<blockquote>
+<p>“Reducing community violence: A meta-review of what works” was written by David B. Wilson, Thomas Abt, Catherine S. Kimbrell, and William Johnson. Arnold Ventures funded the study. The authors report no financial conflicts of interest.</p>
+</blockquote>
+<p>《减少社区暴力：一项 meta-review ，评鉴什么有效》由 David B. Wilson 、 Thomas Abt 、 Catherine S. Kimbrell 和 William Johnson 撰写。 Arnold Ventures 资助了该研究。作者们报告称无财务利益冲突。</p>
+<blockquote>
+<p>The full review is available <a href="https://journals.sagepub.com/doi/10.1177/18911803261510978">here</a>.</p>
+</blockquote>
+<p>完整评论现已在此处可用 <a href="https://journals.sagepub.com/doi/10.1177/18911803261510978">此处</a>.</p>
+<blockquote>
+<p>A policy summary is available <a href="https://vrc.umd.edu/sites/vrc.umd.edu/files/Community%20violence%20meta%20review_summary.pdf">here</a>.</p>
+</blockquote>
+<p>一份政策摘要已在<a href="https://vrc.umd.edu/sites/vrc.umd.edu/files/Community%20violence%20meta%20review_summary.pdf">此处</a> 可获取。</p>
+<blockquote>
+<h4 id="about-the-vrc">About the VRC</h4>
+</blockquote>
+<h4 id="关于-vrc">关于 VRC</h4>
+<blockquote>
+<p>The Center for the Study and Practice of Violence Reduction (VRC) at the University of Maryland seeks to save lives by stopping violence, using science. It gathers and synthesizes rigorous research on community violence and gives practical instruction to local, state, and federal leaders. The VRC is nonpartisan, has no financial interest in the strategies it recommends, and provides its products and services for free. Learn more at <a href="https://vrc.umd.edu/">https://vrc.umd.edu/</a>.</p>
+</blockquote>
+<p>马里兰大学的暴力减少研究与实践中心（ VRC ）旨在通过利用科学手段阻止暴力，从而挽救生命。它收集并综合社区暴力的严谨研究，并为地方、州和联邦领导者提供实用的指导。VRC 是无党派的，没有对它推荐的策略有财务利益，并且免费提供其产品和服务。了解更多： <a href="https://vrc.umd.edu/">https://vrc.umd.edu/</a>。</p>
+<blockquote>
+<h4 id="about-the-cebcp">About the CEBCP</h4>
+</blockquote>
+<h4 id="关于-cebcp">关于 CEBCP</h4>
+<blockquote>
+<p>The Center for Evidence-Based Crime Policy (CEBCP), housed within the Department of Criminology, Law and Society at George Mason University, seeks to make scientific research a key component in decisions about crime and justice policies. Established in 2008, the CEBCP carries out this mission by advancing rigorous studies in criminal justice and criminology through research-practice collaborations, and proactively serving as an informational and translational link to practitioners and the policy community. Learn more at <a href="https://cebcp.org/">https://cebcp.org/</a>.</p>
+</blockquote>
+<p>证据导向犯罪政策中心（CEBCP），位于乔治梅森大学犯罪学、法律与社会学系内，致力于将科学研究作为犯罪和司法政策决策的关键组成部分。该中心成立于2008年，通过开展刑事司法与犯罪学领域的严谨研究，利用研究与实践合作，主动充当向实践者和政策社区提供信息与翻译的桥梁。了解更多请访问 <a href="https://cebcp.org/">https://cebcp.org/</a>.</p>
+<blockquote>
+<p><em>Photo by iStock</em></p>
+</blockquote>
+<p><em>照片由 iStock 提供</em></p>
+<blockquote>
+<p><em>Published on Mon, Dec 21, 2026 - 10:30AM</em></p>
+</blockquote>
+<p>发布于 2026 年 12 月 21 日星期一上午 10:30</p>
+]]></content:encoded></item><item><title>日本今年的词语是‘gyurareru’，指因人工智能而失去工作的说法。</title><link>https://BradleyZhang.github.io/DualHN/2026-12-28/04-japans-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai/</link><pubDate>Mon, 28 Dec 2026 10:38:19 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-28/04-japans-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose &lt;em&gt;gyurareru&lt;/em&gt; as its word of the year, which is a verb describing being bested or overtaken by AI.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;在人工智能取得重大进展的背景下， 日本字典出版社三省堂将 &lt;em&gt;gyurareru&lt;/em&gt; 选为其年度词汇， 这是一个描述被 AI 超越或击败的动词。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.nippon.com/en/articles/-/58275">Outsmarted by AI? “Gyurareru” Selected as One of Japan’s Words of 2026</a></p><blockquote>
+<p>Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose <em>gyurareru</em> as its word of the year, which is a verb describing being bested or overtaken by AI.</p>
+</blockquote>
+<p>在人工智能取得重大进展的背景下， 日本字典出版社三省堂将 <em>gyurareru</em> 选为其年度词汇， 这是一个描述被 AI 超越或击败的动词。</p>
+<blockquote>
+<h2 id="becoming-obsolete">Becoming Obsolete</h2>
+</blockquote>
+<h2 id="变得过时">变得过时</h2>
+<blockquote>
+<p>Editors at the Japanese dictionary publisher Sanseidō picked <em>gyurareru</em> (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside by the “singularity” of advancing AI.</p>
+</blockquote>
+<p>Sanseidō 出版社的编辑将 <em>gyurareru</em> (ギュられる) 选为 2026 年年度词汇，这一术语描述了被推进中的 AI “奇点”挤出的命运多舛的人类所遭遇的不幸命运。</p>
+<blockquote>
+<p>The verb <em>gyurareru</em> combines the <em>gyu</em> sound from the second syllable of “singularity,” the theoretical point where AI surpasses all human intelligence, with the Japanese passive verb suffix - <em>rareru</em>, which implies being on the receiving end of an (often unwanted) action. The term recently gained traction as internet slang.</p>
+</blockquote>
+<p>动词 <em>gyurareru</em> 将 “singularity”（AI 超越所有人类智能的理论点）第二个音节的 <em>gyu</em> 音与日语被动动词后缀 -<em>rareru</em> 结合，后者暗示成为（往往是不想要的）动作的承受者。该术语近来作为网络用语流行开来。</p>
+<blockquote>
+<p>AI’s rapid improvement has increased its presence in people’s daily lives. Search for something online, and it anticipates users’ needs, offering up more information than they asked for. Tasked with crunching data or putting together a presentation, go the promises, it can get the job done faster and more efficiently than a human ever could.</p>
+</blockquote>
+<p>AI 的快速进步增加了它在人们日常生活中的存在感。在网上搜索时，它能预判用户需求，提供比用户所需更多的信息。当被赋予处理数据或制作演示文稿的任务时，尽管有些承诺可能言过其实，但它能比人类更快、更高效地完成任务。</p>
+<blockquote>
+<p>The dictionary editors offered the following example sentences:</p>
+</blockquote>
+<p>词典编辑提供了以下例句：</p>
+<blockquote>
+<blockquote>
+<p>そんなんじゃ、AIにまたギュられるぞ</p>
+<p>(<em>Sonnan ja, AI ni mata gyurareru zo.</em>)</p>
+<p>Keep working like that, and AI is going to show you up again.</p>
+</blockquote>
+</blockquote>
+<p>那不是什么意思，AI 又要来抓你了！
+(<em>Sonnan ja, AI ni mata gyurareru zo.</em>)
+继续按这个方式工作，AI 又会出现过来。</p>
+<blockquote>
+<blockquote>
+<p>いくらプログラミングを学んで手に職を付けたとしても詰まるところギュられるだけだ</p>
+<p>(<em>Ikura puroguramingu o manande te ni shoku o tsuketa to shite mo, tsumaru tokoro gyurareru dake da</em>.)</p>
+<p>No matter how much programming you learn to build a marketable skill, AI’s still going to make you obsolete.</p>
+</blockquote>
+</blockquote>
+<p>无论你学多少编程，即便手握一技之长，最终也不过是被压榨。</p>
+<blockquote>
+<p>This is not some far-off future, but a fast-approaching reality. Because AI can effortlessly absorb massive amounts of usage examples, it poses a threat even to dictionary editors. The selection committee reportedly even discussed the pressing question of whether lexicographers could be next to be replaced.</p>
+</blockquote>
+<p>这并非遥远的未来，但即将到来的现实。<br>
+因为 AI 能够毫不费力地吸收大量的使用示例，它甚至威胁着词典编辑者。<br>
+评选委员会据报，甚至就词典学家是否会被取代这一紧迫问题进行了讨论。</p>
+<p><img alt="Representatives from Sanseidō announce the dictionary publisher’s words of the year on December 1, 2026. (©\u00a0Nippon.com)" loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/8/a/619m/img_8a9115d69b6eb76b7b960276761550d1181633.jpg"></p>
+<blockquote>
+<p>Representatives from Sanseidō announce the dictionary publisher’s words of the year on December 1, 2026. (© <em>Nippon.com</em>)</p>
+</blockquote>
+<p>Sanseidō 代表于 2026 年 12 月 1 日宣布该词典出版商的年度词汇。（© <em>Nippon.com</em>）</p>
+<blockquote>
+<p>Selection committee member Ono Masahiro, a veteran dictionary editor, recalled a moment from his twenties when he was asked to write an entry for <em>rōsai</em> (literally “old wife”), a traditional term by which a male speaker refers to his aging spouse. Instead of a dry, straightforward gloss, Ono defined it as “a wife who has grown old alongside [the speaker].” Calling someone else’s spouse “old” would be an insult, yet the word is not merely about age. To Ono, it carries the unspoken affection of having spent a lifetime together.</p>
+</blockquote>
+<p>选择委员会委员 Ono Masahiro，一位资深字典编辑家，回忆起二十岁时被要求为 <em>rōsai</em> （字面上的“old wife”）这一传统称呼而撰写词条的往事。与其给出干巴巴、直白的解释，Ono 将其定义为“与[the speaker]并肩老去的妻子”。称呼他人的配偶为“ old ” 会被视为侮辱，但这个词的含义并非仅指年龄。对 Ono 而言，这词蕴含着与他共度一生的无声的 情感。</p>
+<blockquote>
+<p>“Could today’s AI really weigh all those nuances and capture them in a short phrase?” Ono asked with a confident smile.</p>
+</blockquote>
+<p>“今天的 AI 真的能权衡所有这些细微差别，并将其浓缩为一句话吗？” Ono 自信地微笑着问道。</p>
+<blockquote>
+<p>Another judge added, “As long as definitions still reflect the individual voices of their writers, we’ll be fine. And if AI ever starts writing like that, I’ll just push myself to write something even more original.”</p>
+</blockquote>
+<p>另一位评委补充道，“只要定义仍能体现写作者的个人风格，我们就没问题。如果 AI 有一天也能这样写，我会逼自己写出更具原创性的东西。”</p>
+<blockquote>
+<p>By crowning <em>gyurareru</em> as the word of the year, these dictionary editors sent a clear message of pride and resolve: they have no intention of being overtaken by AI.</p>
+</blockquote>
+<p>通过将 <em>gyurareru</em> 封为当年词，这些词典编辑发出了一个清晰的自豪与坚定信念的信息：他们没有意图被 AI 取代。</p>
+<blockquote>
+<p>Meanwhile, rival dictionary publisher Shōgakukan chose the suffix –<em>zukare</em>, or “fatigue,” as its word of 2026. It can be combined with all kinds of wearying aspects of life today, including social media, scrolling, and, inevitably, AI.</p>
+</blockquote>
+<p>同时，竞争对手词典出版社 Shōgakukan 选择了后缀 –<em>zukare</em>，或“疲劳”，作为其 2026 年的词。它可以与当今生活中各种令人疲惫的方面相结合，包括社交媒体、滑动，以及不可避免的 AI。</p>
+<blockquote>
+<h2 id="sanseidōs-top-10-new-words-of-the-year-for-2026">Sanseidō’s Top 10 New Words of the Year for 2026</h2>
+</blockquote>
+<h1 id="sanseidōs-2026-年度十大新词">Sanseidō’s 2026 年度十大新词</h1>
+<blockquote>
+<ol>
+<li><strong>ギュられる</strong> — <em>Gyurareru</em> [Winner]. Derived from <em>shingyuraritī</em> (“singularity”) combined with the passive verb ending - <em>rareru</em>, this internet slang verb means to be outdone, replaced, or rendered obsolete by advancing artificial intelligence.</li>
+<li><strong>ドパる</strong> — <em>Doparu</em>. This verb, based on “dopamine,” describes getting thrilled by and totally absorbed in something, such as a great new song.</li>
+<li><strong>フレネミー</strong> — <em>Furenemī</em>. This is based on the English word “frenemy,” which blends “friend” and “enemy” to describe someone who fits in both categories, such as a supposed friend who is sometimes hostile or talks behind one’s back.</li>
+<li><strong>マイクロアグレッション</strong> — <em>Maikuro-aguresshon</em>. Also from English, this borrowing of “microaggression” refers to subtle, everyday slights rooted in unconscious bias. In Japan, common examples include telling someone who looks foreign “Your Japanese is so good” or saying to a new employee “You’re quite capable for someone so young.”</li>
+<li><strong>重だるい</strong> — <em>Omodarui</em>. A blend of <em>omoi</em> (“heavy”) and <em>darui</em> (“sluggish”), describing a heavy, lethargic feeling in one’s body, or a stifling, oppressive mood.</li>
+<li><strong>フィジカルAI</strong> — <em>Fijikaru AI</em>. Like its English equivalent “physical AI,” this refers to artificial intelligence systems capable of perceiving, judging, and acting in the physical world, such as self-driving cars, robots, and drones.</li>
+<li><strong>予後</strong> — <em>Yogo</em>. Evolving from the medical term “prognosis” for how a patient’s condition is predicted to develop, this word took on a broader slang usage in the 2020s to describe how someone is expected to turn out later in life, such as saying a person raised in an overly strict household has a “bad prognosis” (<em>yogo ga warui</em>).</li>
+<li><strong>トクリュウ</strong> — <em>Tokuryū</em>. This term describes <a href="https://www.nippon.com/en/articles/-/15107">loosely organized criminal networks</a> recruited via social media to carry out scams and robberies, deriving from their anonymous (<em>tokumei</em>) and fluid (<em>ryūdō</em>) nature, as they quickly form and disband.</li>
+<li><strong>お盆玉</strong> — <em>Obondama</em>. This word describes monetary gifts that children receive from relatives in summer. Such gifts are traditionally associated with New Year, when they are known as <em>otoshidama</em>, and this term combines that custom with <a href="https://www.nippon.com/en/articles/-/19531">Obon</a>, Japan’s major summer festival, which is also a time when families often meet.</li>
+<li><strong>宮都</strong> — <em>Kyūto</em>. Literally “palace capital,” this long-standing historical term refers to an ancient capital centered on the emperor’s residence. It entered wider public use in 2026 following the UNESCO World Heritage inscription of the <a href="https://www.nippon.com/en/articles/-/54164">Asuka-Fujiwara archaeological sites</a> in Nara Prefecture, which represent Japan’s earliest centralized capitals.</li>
+</ol>
+</blockquote>
+<ol>
+<li><strong>ギュられる</strong> — <em>Gyurareru</em> [优胜]。该网络俚语动词由 <em>shingyuraritī</em>（&ldquo;singularity&rdquo;，奇点）与被动动词词尾 <em>-rareru</em> 组合而成，意指被不断进步的人工智能超越、取代或淘汰。</li>
+<li><strong>ドパる</strong> — <em>Doparu</em>。该动词基于&quot;dopamine&quot;（多巴胺），形容因某事物（如一首很棒的新歌）而激动不已、完全沉浸其中。</li>
+<li><strong>フレネミー</strong> — <em>Furenemī</em>。该词源自英语单词&quot;frenemy&quot;（友敌），后者由&quot;friend&quot;（朋友）与&quot;enemy&quot;（敌人）融合而成，用来形容两者兼有的人，例如某个表面友善的朋友，却时而怀有敌意或在背后说人坏话。</li>
+<li><strong>マイクロアグレッション</strong> — <em>Maikuro-aguresshon</em>。同样源自英语，该借词对应&quot;microaggression&quot;（微侵犯），指源于无意识偏见的细微日常冒犯。在日本，常见的例子包括对长相像外国人的人说“你的日语说得真好”，或对新员工说“你这么年轻就这么能干”。</li>
+<li><strong>重だるい</strong> — <em>Omodarui</em>。由 <em>omoi</em>（沉重）与 <em>darui</em>（倦怠）融合而成，形容身体沉重、昏昏欲睡的感觉，或一种令人窒息、压抑的氛围。</li>
+<li><strong>フィジカルAI</strong> — <em>Fijikaru AI</em>。与其英语对应词&quot;physical AI&quot;（物理 AI）一样，指能够感知、判断并在物理世界中采取行动的人工智能系统，例如自动驾驶汽车、机器人和无人机。</li>
+<li><strong>予後</strong> — <em>Yogo</em>。该词源自医学术语&quot;prognosis&quot;（预后，即对患者病情发展情况的预测），在 2020 年代衍生出更广泛的俚语用法，用来形容某人日后的人生走向，例如说在管教过于严苛的家庭中长大的人&quot;预后不良&quot;（<em>yogo ga warui</em>）。</li>
+<li><strong>トクリュウ</strong> — <em>Tokuryū</em>。该词描述通过社交媒体招募、实施诈骗和抢劫的<a href="https://www.nippon.com/en/articles/-/15107">松散组织犯罪网络</a>，源于其匿名（<em>tokumei</em>）与流动（<em>ryūdō</em>）的特性——它们往往迅速结成又迅速解散。</li>
+<li><strong>お盆玉</strong> — <em>Obondama</em>。该词指儿童在夏季从亲戚那里收到的礼金。这类礼金传统上与新年联系在一起，新年时称为 <em>otoshidama</em>（压岁钱）；该词将这一习俗与 <a href="https://www.nippon.com/en/articles/-/19531">Obon</a>（盂兰盆节，日本重要的夏季节日，也是家人经常团聚的时节）相结合。</li>
+<li><strong>宮都</strong> — <em>Kyūto</em>。字面意为&quot;宫殿之都&quot;，这一历史悠久的术语指以天皇居所为中心的古都。2026 年，奈良县的 <a href="https://www.nippon.com/en/articles/-/54164">飞鸟-藤原考古遗址</a> 被列入联合国教科文组织世界遗产名录之后，该词进入更广泛的公众使用；这些遗址代表了日本最早的中央集权制都城。</li>
+</ol>
+<blockquote>
+<h2 id="shōgakukans-top-new-words-of-the-year-for-2026">Shōgakukan’s Top New Words of the Year for 2026</h2>
+</blockquote>
+<h2 id="小学馆-2026-年年度热门新词">小学馆 2026 年年度热门新词</h2>
+<blockquote>
+<p><strong>〇〇疲れ</strong> — –<em>zukare</em> [Winner]. Meaning “[xxx] fatigue,” this fill-in-the-blank suffix took Shōgakukan’s grand prize after readers submitted 31 different variations using it. Many pointed to screen overload, including <em>SNS-zukare</em> (social media fatigue) and <em>sukurōru-zukare</em> (scrolling fatigue), as well as <em>AI-zukare</em> (AI fatigue) amid mounting anxiety over AI risks and data leaks.</p>
+</blockquote>
+<p><strong>〇〇疲れ</strong> — –<em>zukare</em> [Winner]. 含义是“[xxx] fatigue”，此填空后缀在读者提交的 31 种不同变体中获得了 Shōgakukan 的大奖。许多人指出了 screen overload，包括 <em>SNS-zukare</em>（social media fatigue）和 <em>sukurōru-zukare</em>（scrolling fatigue），以及 <em>AI-zukare</em>（AI fatigue），在对 AI 风险和 data leaks 的焦虑加剧的背景下。</p>
+<blockquote>
+<p><strong>景色</strong> — <em>Keshiki</em> [Runner-up]. Literally “scenery” or “view,” this term gained figurative traction as a way to describe the ultimate achievement or moment of glory reached after grueling effort, such as an athlete saying, “I want to win the title and take in the spectacular view.”</p>
+</blockquote>
+<p><strong>景色</strong> — <em>Keshiki</em> [Runner-up]。字面意思是“景色”或“视野”，这个词在比喻义上逐渐流行，用来描述经过艰苦努力后达到的终极成就或荣耀时刻，例如运动员说：“我想赢得冠军，欣赏那壮丽的景色。”</p>
+<blockquote>
+<p><strong>ドパガキ</strong> — <em>Dopagaki</em> [Runner-up]. This slang term combines part of “dopamine” with <em>gaki</em>, a Japanese term for an unruly kid, to describe people hooked on short-form videos and other online stimulation who are constantly looking for their next quick hit of excitement.</p>
+</blockquote>
+<p><strong>ドパガキ</strong> — <em>Dopagaki</em> [亚军]。这个俚语将 &ldquo;dopamine&rdquo;（多巴胺）的一部分与 <em>gaki</em>（日语中形容顽皮孩子的词）结合，用来描述沉迷于短视频和其他线上刺激、不断寻找下一个快速兴奋点的人群。</p>
+<blockquote>
+<p>Original Lists (Japanese)</p>
+<ul>
+<li><a href="https://dictionary.sanseido-publ.co.jp/shingo/2026/best10/index.html">Sanseidō’s Words of 2026</a></li>
+<li><a href="https://daijisen.jp/shingo/">Shōgakukan’s Words of 2026</a></li>
+</ul>
+</blockquote>
+<p>原始列表（日语）</p>
+<ul>
+<li><a href="https://dictionary.sanseido-publ.co.jp/shingo/2026/best10/index.html">Sanseidō’s Words of 2026</a></li>
+<li><a href="https://daijisen.jp/shingo/">Shōgakukan’s Words of 2026</a></li>
+</ul>
+<blockquote>
+<p><em>(Originally published in Japanese on December 2, 2026. Banner photo © Pixta.</em>)</p>
+</blockquote>
+<p>原版于2026年12月2日在日本发表。 Banner photo © Pixta.*</p>
+<blockquote>
+<p><a href="https://www.nippon.com/en/series/c038">SERIES</a></p>
+</blockquote>
+<p><a href="https://www.nippon.com/en/series/c038">系列</a></p>
+<p><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/7/e/562m/img_7e7c152df75c631184716fdf49c00805116772.jpg"></p>
+<blockquote>
+<p>This Year in Japanese</p>
+</blockquote>
+<p>今年用日语</p>
+<blockquote>
+<p>Toward the end of each year, the Japanese select words, phrases, and kanji that best represent how they and their nation fared over the past 12 months. Here we explore the characters and terminology that Japan chooses to describe itself and its national experience.</p>
+</blockquote>
+<p>在每个年份的接近尾声时，日本人会选择词语、短语和汉字，这些选择最能代表他们与其国家在过去 12 个月所取得的成绩。在此，我们探索日本选择用来描述自身及其国家经历的汉字和术语。</p>
+<blockquote>
+<p><a href="https://www.nippon.com/en/series/c038">View More</a></p>
+</blockquote>
+<p><a href="https://www.nippon.com/en/series/c038">View More</a></p>
+<blockquote>
+<p><a href="https://www.nippon.com/en/articles/-/58303"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/a/f/254m/img_af144a7e630b1d28c5eba8d7a4cc60a51052461.jpg"> Stormy Weather: “Arashi” the Kanji of the Year for 2026CULTURE | Dec 14, 2026</a> <a href="https://www.nippon.com/en/articles/-/58193"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/1/4/254m/img_14dfb90b6110ed9546fc60f800e5ff61249941.jpg"> Skating to the Top: “Riku-Ryū” Pair Adds Japanese Word of the Year Honors to Olympic MedalsCULTURE | Dec 1, 2026</a> <a href="https://www.nippon.com/en/articles/-/56956"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/2/5/254m/img_252e8d7369de0aa89000d599cf0c7df3322973.jpg"> Japan’s Words of the Year for 2026CULTURE | Nov 5, 2026</a> <a href="https://www.nippon.com/en/articles/-/13510"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/8/e/254m/img_8e52690dd2073dc77a6a9d22cfd7911b744895.jpg"> Looking Good! “Biju” Chosen as One of Japan’s Words of 2025INSIGHT | Dec 17, 2025</a></p>
+</blockquote>
+<p><a href="https://www.nippon.com/en/articles/-/58303"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/a/f/254m/img_af144a7e630b1d28c5eba8d7a4cc60a51052461.jpg"></a> Stormy Weather: “Arashi” 2026 年的汉字 文化 | 2026 年 12 月 14 日
+<a href="https://www.nippon.com/en/articles/-/58193"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/1/4/254m/img_14dfb90b6110ed9546fc60f800e5ff61249941.jpg"></a> 冰上巅峰： “Riku-Ryū” 组合将日本词汇年度荣誉与奥运奖牌相加 文化 | 2026 年 12 月 1 日
+<a href="https://www.nippon.com/en/articles/-/56956"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/2/5/254m/img_252e8d7369de0aa89000d599cf0c7df3322973.jpg"></a> 2026 年日本的词汇 文化 | 2026 年 11 月 5 日
+<a href="https://www.nippon.com/en/articles/-/13510"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/8/e/254m/img_8e52690dd2073dc77a6a9d22cfd7911b744895.jpg"></a> 看起来不错！“Biju” 被选为 2025 年日本词汇之一 洞察 | 2025 年 12 月 17 日</p>
+<blockquote>
+<p>RELATED ARTICLES</p>
+</blockquote>
+<p>相关文章</p>
+<blockquote>
+<p><a href="https://www.nippon.com/en/articles/-/58193"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/1/4/254m/img_14dfb90b6110ed9546fc60f800e5ff61249941.jpg"> Skating to the Top: “Riku-Ryū” Pair Adds Japanese Word of the Year Honors to Olympic MedalsCULTURE | Dec 1, 2026</a> <a href="https://www.nippon.com/en/articles/-/13512"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/8/8/254m/img_885c17c7edeb444fdd4c8a2c8996a841281336.jpg"> “Kuma” Declared the Kanji of the Year for an “Unbearable” 2025INSIGHT | Dec 12, 2025</a> <a href="https://www.nippon.com/en/articles/-/13508"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/c/f/254m/img_cf1e399f15c8fd76200af05f6d15df8b228490.jpg"> Kanji of the Year for 2024: Yet Another Golden EraINSIGHT | Dec 12, 2024</a> <a href="https://www.nippon.com/en/articles/-/13504"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/1/3/254m/img_138e67d2c62399642de211aacb920d37194054.jpg"> Kanji of the Year for 2023: Another Taxing Time for JapanINSIGHT | Dec 12, 2023</a> <a href="https://www.nippon.com/en/articles/-/57008"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/6/8/254m/img_68f702f935e97afc0d9680530479f693478845.jpg"> Generative AI Use on the Rise: Survey Highlights Top UsesCULTURE | Nov 11, 2026</a> <a href="https://www.nippon.com/en/articles/-/54031"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/c/b/254m/img_cb853ed22d8189a9bba9595d69eaacb4113350.jpg"> Talk it Over: Kanji with the Word Radical (言)CULTURE | Jul 19, 2026</a> <a href="https://www.nippon.com/en/articles/-/16462"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/2/0/254m/img_20476b35ec5c6ef6373a20f63fd9c8922387214.jpg"> From Calligraphy to Anime: Traditional and Contemporary Cultural Bridges Between Japan and the Arab WorldCULTURE | Jan 23, 2026</a> <a href="https://www.nippon.com/en/articles/-/19180"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/4/6/254m/img_4615cb17c510521aab89b273c378ec494670496.jpg"> “Zero-Click” Google Searches on the Rise in the AI EraCULTURE | Dec 23, 2025</a></p>
+</blockquote>
+<p><a href="https://www.nippon.com/en/articles/-/58193"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/1/4/254m/img_14dfb90b6110ed9546fc60f800e5ff61249941.jpg"> 滑到顶端：&ldquo;Riku-Ryū&rdquo; 这对为奥运奖牌增添日本 &ldquo;年度单词&rdquo; 荣誉 文化 | 2026年12月1日</a>
+<a href="https://www.nippon.com/en/articles/-/13512"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/8/8/254m/img_885c17c7edeb444fdd4c8a2c8996a841281336.jpg"> &ldquo;Kuma&rdquo; 被评为 2025 年的 &ldquo;不可忍&rdquo; 汉字 见解 | 2025年12月12日</a>
+<a href="https://www.nippon.com/en/articles/-/13508"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/c/f/254m/img_cf1e399f15c8fd76200af05f6d15df8b228490.jpg"> 2024 年度汉字：&ldquo;再现黄金时代&rdquo; 见解 | 2024年12月12日</a>
+<a href="https://www.nippon.com/en/articles/-/13504"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/1/3/254m/img_138e67d2c62399642de211aacb920d37194054.jpg"> 2023 年度汉字：日本又一次吃力的时光 见解 | 2023年12月12日</a>
+<a href="https://www.nippon.com/en/articles/-/57008"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/6/8/254m/img_68f702f935e97afc0d9680530479f693478845.jpg"> 生成式人工智能使用日益增加：调查揭示主要用途 文化 | 2026年11月11日</a>
+<a href="https://www.nippon.com/en/articles/-/54031"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/c/b/254m/img_cb853ed22d8189a9bba9595d69eaacb4113350.jpg"> 聊聊：带有&quot;言&quot;字旁的汉字 文化 | 2026年7月19日</a>
+<a href="https://www.nippon.com/en/articles/-/16462"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/2/0/254m/img_20476b35ec5c6ef6373a20f63fd9c8922387214.jpg"> 从书法到动漫：日本与阿拉伯世界传统与当代的文化桥梁 文化 | 2026年1月23日</a>
+<a href="https://www.nippon.com/en/articles/-/19180"><img loading="lazy" src="https://nippon.ismcdn.jp/mwimgs/4/6/254m/img_4615cb17c510521aab89b273c378ec494670496.jpg"> AI 时代 &ldquo;零点击&rdquo; Google 搜索日益增加 文化 | 2025年12月23日</a></p>
+]]></content:encoded></item><item><title>SHA-512的新碰撞攻击</title><link>https://BradleyZhang.github.io/DualHN/2026-12-28/03-new-collision-attacks-on-sha-512/</link><pubDate>Mon, 28 Dec 2026 10:35:18 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-28/03-new-collision-attacks-on-sha-512/</guid><description>&lt;blockquote&gt;
+&lt;h4 id="paper-20263595"&gt;Paper 2026/3595&lt;/h4&gt;
+&lt;/blockquote&gt;
+&lt;h4 id="论文-20263595"&gt;论文 2026/3595&lt;/h4&gt;
+&lt;blockquote&gt;
+&lt;h3 id="new-collision-attacks-on-sha-512"&gt;New Collision Attacks on SHA-512&lt;/h3&gt;
+&lt;/blockquote&gt;
+&lt;h3 id="sha-512-的新碰撞攻击"&gt;SHA-512 的新碰撞攻击&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;h5 id="abstract"&gt;Abstract&lt;/h5&gt;
+&lt;/blockquote&gt;
+&lt;h5 id="摘要"&gt;摘要&lt;/h5&gt;
+&lt;blockquote&gt;
+&lt;p&gt;SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at $2^{75.2}$, $2^{99.0}$, and about $2^{101}$ compressions. In this paper, we present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, together with an improved theoretical collision attack on 39-step SHA-512. First, for 37 and 38 steps, we construct new message-difference structures that end one step earlier than previous work. We pair them with a SAT-based characteristic search that fixes early $A$-word differences to zero and controls the step-12&amp;ndash;17 conditions at 38 steps. Second, we design dedicated message-modification and table-matching algorithms for both step counts: fast early-abort filtering on $CV[0]$ at 37 steps, and cache-grouped window-bitmap matching at 38 steps. These methods reduce the collision search complexity to $2^{52.39}$ compressions ($99.29\text{ MiB}$) at 37 steps and $2^{53.58}$ compressions ($7.06\text{ GiB}$) at 38 steps, verified by concrete colliding message pairs. Finally, for 39-step SHA-512, we extend two-word ($W_{16}, W_{17}$) pinning to 64-bit words by pairing a targeted SAT characteristic search with a free $A_3$ choice and a bucketed bit-by-bit search, reducing the collision complexity to $2^{93.01}$ compressions ($40\text{ MiB}$, zero precomputation), verified by a concrete 39-step semi-free-start collision matching the exact fixed intermediate state of our attack.&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a></p><blockquote>
+<h4 id="paper-20263595">Paper 2026/3595</h4>
+</blockquote>
+<h4 id="论文-20263595">论文 2026/3595</h4>
+<blockquote>
+<h3 id="new-collision-attacks-on-sha-512">New Collision Attacks on SHA-512</h3>
+</blockquote>
+<h3 id="sha-512-的新碰撞攻击">SHA-512 的新碰撞攻击</h3>
+<blockquote>
+<h5 id="abstract">Abstract</h5>
+</blockquote>
+<h5 id="摘要">摘要</h5>
+<blockquote>
+<p>SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at $2^{75.2}$, $2^{99.0}$, and about $2^{101}$ compressions. In this paper, we present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, together with an improved theoretical collision attack on 39-step SHA-512. First, for 37 and 38 steps, we construct new message-difference structures that end one step earlier than previous work. We pair them with a SAT-based characteristic search that fixes early $A$-word differences to zero and controls the step-12&ndash;17 conditions at 38 steps. Second, we design dedicated message-modification and table-matching algorithms for both step counts: fast early-abort filtering on $CV[0]$ at 37 steps, and cache-grouped window-bitmap matching at 38 steps. These methods reduce the collision search complexity to $2^{52.39}$ compressions ($99.29\text{ MiB}$) at 37 steps and $2^{53.58}$ compressions ($7.06\text{ GiB}$) at 38 steps, verified by concrete colliding message pairs. Finally, for 39-step SHA-512, we extend two-word ($W_{16}, W_{17}$) pinning to 64-bit words by pairing a targeted SAT characteristic search with a free $A_3$ choice and a bucketed bit-by-bit search, reducing the collision complexity to $2^{93.01}$ compressions ($40\text{ MiB}$, zero precomputation), verified by a concrete 39-step semi-free-start collision matching the exact fixed intermediate state of our attack.</p>
+</blockquote>
+<p>SHA-512 是 NIST SHA-2 哈希家族中的 64 位成员（FIPS PUB 180-4）。</p>
+<p>对步骤缩减版 SHA-512 进行抗碰撞性评估，对于理解其剩余安全边际至关重要。</p>
+<p>此前 SHA-512 的实际标准-IV 碰撞攻击已达到 36 步，而针对 37 步、38 步和 39 步 SHA-512 的攻击仍停留在理论层面，复杂度分别约为 $2^{75.2}$、$2^{99.0}$ 和约 $2^{101}$ 次压缩运算。</p>
+<p>本文提出了针对 37 步和 38 步 SHA-512 的首个实际标准-IV 碰撞攻击，并给出了针对 39 步 SHA-512 的改进理论碰撞攻击。</p>
+<p>首先，针对 37 步和 38 步，我们构建了比前人工作提前一步结束的新消息差分结构。</p>
+<p>我们将其与基于 SAT 的特征搜索相结合，该搜索将早期 $A$-字差分固定为零，并在 38 步时控制第 12&ndash;17 步条件。</p>
+<p>其次，针对两种步骤数设计了专用的消息修改和表匹配算法：37 步时在 $CV[0]$ 上进行快速早期终止过滤，38 步时进行缓存分组窗口位图匹配。</p>
+<p>这些方法将 37 步的碰撞搜索复杂度降低至 $2^{52.39}$ 次压缩运算（$99.29\text{ MiB}$），38 步降低至 $2^{53.58}$ 次压缩运算（$7.06\text{ GiB}$），并通过具体的碰撞消息对进行了验证。</p>
+<p>最后，针对 39 步 SHA-512，我们将双字（$W_{16}, W_{17}$）锁定扩展到 64 位字，通过将有针对性的 SAT 特征搜索与自由的 $A_3$ 选择和分桶逐位搜索相结合，将碰撞复杂度降低至 $2^{93.01}$ 次压缩运算（$40\text{ MiB}$，零预计算），并通过一个具体的 39 步半自由起点碰撞进行了验证，该碰撞与我们攻击的精确固定中间状态匹配。</p>
+<blockquote>
+<p><strong>BibTeX</strong> <img loading="lazy" src="https://eprint.iacr.org/img/copy-outline.svg"></p>
+</blockquote>
+<p><strong>BibTeX</strong> <img loading="lazy" src="https://eprint.iacr.org/img/copy-outline.svg"></p>
+<pre tabindex="0"><code>@misc{cryptoeprint:2026/3595,
+      author = {Sitong Yuan and Hongbo Yu},
+      title = {New Collision Attacks on {SHA}-512},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/3595},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/3595}
+}
+</code></pre>]]></content:encoded></item><item><title>任意形状填充非重叠的程序化花卉图案</title><link>https://BradleyZhang.github.io/DualHN/2026-12-28/02-filling-arbitrary-shapes-with-non-overlapping-procedural-floral-patterns/</link><pubDate>Mon, 28 Dec 2026 09:44:01 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-28/02-filling-arbitrary-shapes-with-non-overlapping-procedural-floral-patterns/</guid><description>&lt;blockquote&gt;
+&lt;h5 id="groups"&gt;Groups&lt;/h5&gt;
+&lt;/blockquote&gt;
+&lt;h5 id="组"&gt;组&lt;/h5&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;em&gt;介绍一种新算法，该算法允许将任意形状填充为交错、程序生成的花卉图案，并应用于排版。&lt;/em&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;It seems that the aesthetics of our current time often favors minimalism. There also seems to be a time where everything (or at least, the nice ones) is filled with ornate decorative patterns: from furniture to fabric, from weapons to wares, from medieval manuscripts to Chinese ceramics&amp;hellip;&lt;/p&gt;
+&lt;/blockquote&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Project Overview ‹ Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns</a></p><blockquote>
+<h5 id="groups">Groups</h5>
+</blockquote>
+<h5 id="组">组</h5>
+<blockquote>
+<p><em>Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.</em></p>
+</blockquote>
+<p><em>介绍一种新算法，该算法允许将任意形状填充为交错、程序生成的花卉图案，并应用于排版。</em></p>
+<blockquote>
+<p>It seems that the aesthetics of our current time often favors minimalism. There also seems to be a time where everything (or at least, the nice ones) is filled with ornate decorative patterns: from furniture to fabric, from weapons to wares, from medieval manuscripts to Chinese ceramics&hellip;</p>
+</blockquote>
+<p>似乎我们当前时代的审美往往偏好 minimalism。也似乎存在一个时期，在这个时期（至少，漂亮的事物）充满 ornate decorative patterns：从 furniture 到 fabric，从 weapons 到 wares，从 medieval manuscripts 到 Chinese ceramics……</p>
+<blockquote>
+<p>While there exist countless distinctive styles and associated motifs, perhaps a few features are commonly shared between such artworks of decorative nature: high spatial frequency (elements are evenly distributed avoiding large clumps or voids), planarity (major elements appear laid out on a 2D surface with minimal overlapping), and plasticity (patterns may be used to fill arbitrarily-shaped areas according to need).</p>
+</blockquote>
+<p>虽然存在无数种独特的风格及其关联的 motif，但或许某些特征被这样类装饰性艺术作品普遍共享：高空间频率（元素均匀分布，避免大块或空洞）、平面性（主要元素以 2D 表面铺展，重叠最少）和塑性（图案可按需用于填充任意形状的区域）。</p>
+<blockquote>
+<p>These features, while more likely natural instinct rather than actual constraint for human artists, provide interesting challenges for procedural generation programs. Here I present a program that solves these challenges. While it focuses on floral and foliage-based patterns of somewhat specific styles, I believe the core ideas can be generalized to ornamental patterns of most kinds.</p>
+</blockquote>
+<p>这些特征虽然更可能是人类艺术家的自然直觉而非实际约束，但为 procedural generation 程序提供了有趣的挑战。下面我展示了一个程序，它解决了这些挑战。虽然它专注于某种特定风格的花卉和植被基模式，但我认为其核心思想可以推广到大多数种类的装饰性图案。</p>
+<blockquote>
+<p>First, generate a relatively even distribution of random points, which will serve as &ldquo;anchors&rdquo; for ornamental elements (such as leaves and flowers), using Poisson disk sampling (Mitchel&rsquo;s best candidate algorithm). Compute the Voronoi diagram of these points, which tells us the boundary of each ornamental element, if overlap is not to occur.</p>
+</blockquote>
+<p>首先，使用 Poisson disk sampling (Mitchel&rsquo;s best candidate algorithm) 生成一组相对均匀分布的随机点，这些点将作为装饰元素（例如叶片和花朵）的“锚点”。计算这些点的 Voronoi 图，它告诉我们每个装饰元素的边界，假设不允许发生重叠。</p>
+<blockquote>
+<p>The first major problem arises when considering the necessity of connecting leaves and flowers with vines or stems (as is in nature and the majority of depictions thereof). If the vines are to connect the Voronoi sites directly, then they will overlap with the leaves and flowers that reside in the cells. In other words, the vines must go around the Voronoi cells without cutting through them.</p>
+</blockquote>
+<p>考虑到有必要将叶子和花朵用藤蔓或茎连接起来（如同在自然界中以及大多数描绘中那样）时，第一个主要问题便随之出现。如果藤蔓要直接连接 Voronoi sites，那么它们将与位于 Voronoi cells 中的叶子和花朵重叠。换句话说，藤蔓必须绕过 Voronoi cells，而不得切穿它们。</p>
+<blockquote>
+<p>Alternative solutions are possible, to name one: use Delaunay triangulation instead of Voronoi, its dual, and place the leaves and flowers in the triangles whilst the vines walk along the triangle edges.</p>
+</blockquote>
+<p>也可以有替代方案，例如：使用 Delaunay 三角剖分（Voronoi 的对偶）来代替 Voronoi，将叶片和花朵放置在三角形中，而藤蔓则沿着三角形的边行走。</p>
+<blockquote>
+<p>However, I went with the idea of walking around the contour of the Voronoi cells, as the final result looks more natural. The subsequent problem with this approach is that the vertices on the contours of the Voronoi cells (henceforth referred to as &ldquo;Voronoi corners&rdquo;) are spaced unevenly, for unlike the sites which can be deliberately placed, they&rsquo;re more of a complication produced by the former. This unevenness will likely produce kinks and unnatural tension on the vines (and perhaps other difficulties when attaching leaves and flowers to the vines). Therefore, yet another Voronoi diagram is computed with the (unique) Vornoi corners as sites &ndash; a Voronoi of Voronoi. Then, a few iterations of Lloyd relaxation are applied to the new Voronoi to space out the former cell vertices more evenly. The former Voronoi diagram now becomes a Voronoi-resembling diagram where each cell is equilateral-polygon-resembling.</p>
+</blockquote>
+<p>然而，我选择沿着 Voronoi 单元的轮廓走动，因为最终结果看起来更自然。该方法带来的后续问题是，Voronoi 单元的轮廓上的顶点（此后称为 &ldquo;Voronoi corners&rdquo;）分布不均匀，而这些点并非可以有意放置，而是由前者产生的复杂性。这种不均匀性很可能在藤蔓上产生弯曲和不自然的张力（以及可能在将叶子和花朵附加到藤蔓时遇到其他困难）。因此，还有一个 Voronoi 图被计算，其中使用唯一的 &ldquo;Voronoi corners&rdquo; 作为站点——即 Voronoi of Voronoi。然后，对新的 Voronoi 进行几次 Lloyd relaxation 迭代，从而使前一代单元的顶点更加均匀分布。现在前一个 Voronoi 图变成了一个形似 Voronoi 的图，每个单元都近似于等边多边形形状。</p>
+<blockquote>
+<p>Next, a spanning forest is created out of the Voronoi corners, with the edges selected from the (unique, undirected) edges of the cells of the former Voronoi diagram. The strategy I employed was based on depth-first search, yet at each node, I look at all available edges and pick one which will introduce the least abrupt turn. Optionally, bias toward one turn direction to create more whirly, winding, brain-coral-like patterns. When a path can no longer be continued, or not without introducing turns sharper than a certain threshold, I simply start a new path, preferably branching off from a previously visited node with unvisited neighbor(s), or otherwise completely anew from an unvisited node.</p>
+</blockquote>
+<p>接下来，由 Voronoi 的角构成生成一棵生成森林，边的选择取自前一幅 Voronoi 图各格子的唯一、无向边。我采用的策略基于深度优先搜索，但在每个节点，我会查看所有可用的边，并选择一个能引入最少急剧转弯的边。可选地，偏向于某一转弯方向，以创建更多卷曲、蜿蜒、类似脑珊瑚的图案。当一条路径无法继续，或者不能无断崖式转弯，则直接开始一条新路径，最好从之前访问过的节点以未访问邻居分支出来，或者完全从未访问的节点开始。</p>
+<blockquote>
+<p>These rules can of course be set according to the look desired. One of the many maze-generating algorithms can perhaps also be employed. The parameters can be tweaked to favor smoother turns, longer runs, fewer trees etc.</p>
+</blockquote>
+<p>这些规则当然可以根据期望的外观进行设置。众多迷宫生成算法中的一种或许也可以被采用。这些参数可以调整，以偏向更平滑的转弯、更长的运行、更少的树等。</p>
+<blockquote>
+<p>Splines are subsequently used to interpolate the points on the vines, to produce a smooth and organic-looking result. Possible candidates include Catmull-Rom splines, natural cubic Bezier splines, and Hobby splines, etc. Catmull-Rom (C1 continuity) is perhaps the easiest to implement yet produces the least natural result. Both natural cubic splines, which guarantees C2 continuity, and Hobby splines, which sacrifices C- continuity for smaller variance in curvature, work well in this case. Hobby splines tend to have these larger &ldquo;swings&rdquo; to produce more circular paths, which can &ldquo;eat&rdquo; into the Voronoi cells too much sometimes. Natural cubic splines are more &ldquo;true&rdquo; to the original polyline, though they do look slightly less nice.</p>
+</blockquote>
+<p>随后使用样条对藤蔓上的点进行插值，以产生平滑且看起来有机的结果。可能的候选包括 Catmull-Rom splines、natural cubic Bezier splines 和 Hobby splines 等。Catmull-Rom (C1 continuity) 也许是最容易实现的，但产生的结果最不自然。natural cubic splines（保证 C2 连续性）和 Hobby splines（以更小的曲率方差为代价牺牲 C- 连续性）在这种情况下都效果不错。Hobby splines 倾向于具有这些更大的 “swings” 以产生更圆形的路径，有时可能会过度 “eat into” Voronoi cells。natural cubic splines 对原始折线 更 “true”，尽管它们看起来稍微差一点。</p>
+<blockquote>
+<p>Another problem to solve before proceeding, is to clip the Voronoi cells by the desired overall bounding shape. For the simplest case, the bounding shape would be a rectangle of the dimension of the canvas; For general cases, it would be an arbitrary polygon with potential holes, as our program is set out to deal with from the beginning.</p>
+</blockquote>
+<p>继续之前，需要解决的另一个问题，是按照所需的总体边界形状裁剪 Voronoi cells。最简单的情况是，边界形状为与画布尺寸相同的矩形；一般情况下，它会是一个带有潜在孔洞的任意多边形，而我们的程序从一开始就设计用来处理这种情况。</p>
+<blockquote>
+<p>This can of course be achieved with a general purpose clipping algorithm. However, due to the nature of the polygons to be clipped (convex Voronoi cells that are much smaller than the bounding shape), the following approximative technique can be used for reasonably good results, and much less complexity and much smaller code size: For each cell to be clipped, compute all the intersections between the edges of the cell and that of the bounding shape. Put these intersections, as well as any vertex of the cell that&rsquo;s within the bounding shape, and vice versa, into a list. Compute the convex hull of the point list &ndash; the hull can then be used as an approximation of the clipped cell. The additional benefit of this approximation is that the property of maintaining convexity can be advantageous in later steps.</p>
+</blockquote>
+<p>对于每个需要剪辑的细胞 (cell) 来说，计算该细胞边缘与包围形状 (bounding shape) 边缘之间的所有交点。将这些交点、以及任何位于包围形状内的细胞顶点、以及反过来、放入列表中。计算点列表的凸壳体 ( convex hull ) &ndash; 凸壳体可作为被剪辑细胞的近似。此近似技术的额外好处是，保持凸性的属性在后续步骤中可能带来优势。</p>
+<blockquote>
+<p>The clipping step is performed before Lloyd&rsquo;s relaxation, and all boundary points are marked to be immobile during relaxation.</p>
+</blockquote>
+<p>裁剪步骤在 Lloyd&rsquo;s relaxation 之前执行，并且所有边界点在 relaxation 期间被标记为静止的。</p>
+<blockquote>
+<p>(In some of the illustrative figures, another approximative clipping algorithm is used, which &ldquo;nudges&rdquo; out of bound vertices inwards into bounds, keeping the original vertex count and correspondence intact for each cell. This convenient invariant was forgone for simplicity and robustness against complex bounding shapes introduced by the aforementioned hull-based algorithm, which was adopted in the end.)</p>
+</blockquote>
+<p>在一些示例图中，使用了另一种 approximative 削切算法，该算法 &ldquo;nudges&rdquo; 将超出边界的顶点向内推入边界，保持每个单元格的原始顶点数量和对应关系完整。为了简化以及提高对前文提到的 hull-based algorithm 引入的复杂边界形状的鲁棒性，舍弃了这一便利的不变性，最终采用了该 hull-based algorithm。</p>
+<blockquote>
+<p>Now that the scaffolding is done, it is time to plan out ornamental ornaments, more specifically: to assign each Voronoi cell to contain either a leaf or a flower, as well as a nearby vine segment to which the element shall attach. The optimal assignment would allow the element to rest at the most natural and least distorted orientation or pose.</p>
+</blockquote>
+<p>现在骨架已完成，是时候规划装饰元素，具体来说： 为每个 Voronoi 单元指定它包含要么是 leaf 要么是 flower ， 以及一个附近的 vine 段，该元素应附着于该段。最优的分配将使 元素以最自然、 最少失真（变形） 的方向或姿态安放。</p>
+<blockquote>
+<p>For flowers, the following heuristic is applied: For each vine endpoint, lookup the associated cells (ones which have it as a vertex), and score them with two metrics: maximizing area and minimizing the turn angle between the tangent at the endpoint, and the line connecting the endpoint and the site. Intuitively, one wants large flowers that do not bend their necks backwards. The best cell is assigned to the endpoint, and may no longer be re-assigned.</p>
+</blockquote>
+<p>对于花朵，应用了以下启发式方法：对于每个藤蔓端点，查找关联的单元格（其作为顶点的单元格），并使用两个指标对它们进行评分：最大化面积和最小化端点切线与连接端点和站点的线之间的转角。直观上，人们希望得到面积较大且不使茎干向后弯曲的花朵。最佳单元格被分配给端点，且不再允许重新分配。</p>
+<blockquote>
+<p>For leaves, the following heuristic is applied: For each free cell, lookup all associated vine segments (ones which are among its edges), and find the cell vertex that is furthest away from each of these segments. The vine segment that can introduce the furthest of the furthest vertices prevails. Intuitively, most leaves in nature are somewhat oblong shapes and one wants to orient them along the primary component of the cell shape. Each leaf is roughly bounded by the triangle formed by the segment and the far vertex.</p>
+</blockquote>
+<p>针对叶子，以下启发式方法被应用：对于每个空闲单元格，查找所有与之相连的藤段（即属于其边缘的一条藤段），并找出该单元格中每个藤段最远离它的顶点；若某藤段使得对应的最远顶点更远，则该藤段优先。直观上，大自然中的大多数叶子都是略呈椭圆形的，并且倾向于沿着细胞形状的主要成分对齐。每片叶子大致被由该藤段与远端顶点构成的三角形限定。</p>
+<blockquote>
+<p>Until now, thanks to the even Poisson disk sampling, all the cells and thus their contained elements are roughly the same size, which, for certain designs, may very well work. However, in many other designs, flowers are typically the more prominent feature compared to leaves, occupying larger area and containing more detail. To enable such designs, the following modifications are made to the process:</p>
+</blockquote>
+<p>迄今为止，得益于 Poisson disk sampling 的均匀性，所有单元格，以及因此其所包含的元素，其大小大致相同，这，对于某些设计，可能效果很好。然而，在许多其他设计中，花通常比叶子更突出，占据更大的面积并包含更多细节。为了实现这类设计，对流程进行以下修改：</p>
+<blockquote>
+<p>During the initial sampling with Mitchel&rsquo;s best candidate, each point can be given a higher &ldquo;weight&rdquo;, which makes it &ldquo;appear&rdquo; closer to prospective points, causing the latter to favor locations further from it. These &ldquo;heavier&rdquo; samples then correspond to larger cells in the Voronoi step that follows. Power diagrams, a generalization of Voronoi diagrams, are perhaps another viable, yet more complicated approach to this effect.</p>
+</blockquote>
+<p>在 Mitchel&rsquo;s best candidate 的初始采样过程中，每个点都可以被赋予更高的“权重”，使其“看起来”更接近待选点，从而促使后者倾向于选择距离它更远的位置。这些“更重”的采样点随后会对应到接下来 Voronoi 步骤中更大的单元。Power 图作为 Voronoi 图的一种推广，或许是实现此效果的另一种可行但更复杂的方法。</p>
+<blockquote>
+<p>During Lloyd&rsquo;s relaxation step on the corners, further measures need to be taken to prevent the contrast in sizes from being undone by the averaging tendencies of the operation. Instead of directly moving a corner to the centroid of the Voronoi cell of which it&rsquo;s site, everything is now calculated in forces, as if in a physics simulation. The corner gets a small &ldquo;push&rdquo; toward the centroid, as well as a &ldquo;repulsion&rdquo; from heavy initial sites. Small steps and simple Euler integration proved reliable.</p>
+</blockquote>
+<p>在对角点进行的 Lloyd 的松弛步骤中，还需要采取进一步措施，以防止尺寸对比被操作的平均趋势撤销。不再直接将角移动到其所属 Voronoi 单元的质心，而是现在所有内容都以力的形式计算，仿佛在物理仿真中一样。该角会受到朝向质心的微小 &ldquo;push&rdquo;，同时也会受到较重初始站点产生的 &ldquo;repulsion&rdquo;。小步长和简单的欧拉积分被证明是可靠的。</p>
+<blockquote>
+<p>Finally, during spanning forest creation, when starting a new path, a corner of a heavy site will be picked if eligible; when a path reaches an eligible corner of a heavy site, it ends there. To be considered eligible, the site must not introduce sharp turns, as before. In other words, this essentially ensures that the heavy sites will end up being flowers. The cells which would&rsquo;ve been assigned to be flowers by the original heuristic but are not blessed by heavy sites, are now given the role of &ldquo;little flowers&rdquo;, or &ldquo;buds&rdquo;, depending on the design.</p>
+</blockquote>
+<p>最后，在 spanning forest 创建过程中，开始新路径时，如果符合条件，将选择一个 heavy site 的角；当路径到达 heavy site 符合条件的角时，路径即终止。为了被考虑为符合条件，该 heavy site 必须不引入尖锐的转折，正如之前所述。换言之，这基本上确保 heavy site 会最终变成 flowers。原本由 original heuristic 分配为 flowers 的 cells，但未被 heavy site 祝福的，现在根据设计被赋予了 &ldquo;little flowers&rdquo; 或 &ldquo;buds&rdquo; 的角色。</p>
+<blockquote>
+<p>Any un-assignable cells (typically few) at the end of the process are assigned &ldquo;fallen petal&rdquo;. Thus each cell is one of the four: leaf, flower, bud, petal. Again, depending on different designs, these can correspond to other elements featured by the plant depicted.</p>
+</blockquote>
+<p>过程结束时， un-assignable cells (typically few) at the end of the process are assigned &lsquo;fallen petal&rsquo;。因此，每个单元格都是四种状态之一： leaf, flower, bud, petal。此外，根据不同的设计，这些可以对应所描绘植物上展示的其他元素。</p>
+<blockquote>
+<p>Now that the type, orientation and bounding shape of each of the ornamental element are fixed, the actual rendering of the element is up to the procedural generation artist. Here only a few techniques are listed for reference:</p>
+</blockquote>
+<p>现在，每个装饰元素的类型、朝向和边界形状已固定，元素的实际渲染工作交给程序生成艺术家。此处仅列出少数技术供参考：</p>
+<blockquote>
+<p>To maximize space utilization when placing petals of a flower, cast great many rays pointing in all directions from the center of the flower, intersecting them with the cell boundary. Pick rays that travelled long enough before intersection to grow petals along. Bezier curves can be used to model the shapes of leaves and petals. Randomize the order of the petals if they overlap, to produce a more organic look.</p>
+</blockquote>
+<p>为了在放置花瓣时最大化空间利用，从花的中心向四周投射大量射线，与细胞边界相交。选择在与细胞边界相交前行驶足够远的射线，以便沿其生长花瓣。Bezier 曲线可用于建模叶片和花瓣的形状。如果花瓣重叠，随机化顺序以产生更自然的外观。</p>
+<blockquote>
+<p>In addition to generating ornamental patterns of various shapes and sizes, the program can also be used to generate typefaces, turning any input font to one lavishly decorated by flowers. A few open fonts underwent the conversion, samples below. The colors are implemented with COLR table of the OTF format.</p>
+</blockquote>
+<p>除了生成各种形状和尺寸的装饰性图案外，该程序还可以用于生成字体，即将任何输入字体转换为一款用花朵装饰得富丽堂皇的字体。少数几个开源字体完成了转换，如下面的示例。颜色是通过 OTF 格式的 COLR 表实现的。</p>
+<blockquote>
+<p>You can try out an online version of the <a href="https://malfunction.netlify.app/floral-font/">font converter here</a>.</p>
+</blockquote>
+<p>你可以在这里尝试使用<a href="https://malfunction.netlify.app/floral-font/">字体转换器</a>的在线版本。</p>
+<blockquote>
+<p>As a stress test, the algorithm is also applied to every frame of the popular 1-bit video, &ldquo;Bad Apple&rdquo;.</p>
+</blockquote>
+<p>作为压力测试，该算法还被应用到流行 1-bit 视频的每一帧，&ldquo;Bad Apple&rdquo;。</p>
+<iframe src="https://player.vimeo.com/video/1211611634?autoplay=1&amp;loop=1" width="640" height="640" allowfullscreen=""></iframe>
+<blockquote>
+<p>The program is written in <a href="https://dither-lang.netlify.app/">Dither, a new programming language</a> for creative coding, made by the author.</p>
+</blockquote>
+<p>该程序是用 <a href="https://dither-lang.netlify.app/">Dither, a new programming language</a> 编写的，该语言用于创意编码，由作者制作。</p>
+<blockquote>
+<p>The source code can be found <a href="https://github.com/LingDong-/dither-sketches/blob/main/ornalt.dh">here (presets demo)</a>, <a href="https://github.com/LingDong-/dither-sketches/blob/main/orntxt.dh">here (font demo)</a> and <a href="https://github.com/LingDong-/dither-sketches/blob/main/ornvid.dh">here (video demo)</a>.</p>
+</blockquote>
+<p>源代码可以在以下位置找到：<a href="https://github.com/LingDong-/dither-sketches/blob/main/ornalt.dh">此处（预设演示）</a>，<a href="https://github.com/LingDong-/dither-sketches/blob/main/orntxt.dh">此处（字体演示）</a> 和 <a href="https://github.com/LingDong-/dither-sketches/blob/main/ornvid.dh">此处（视频演示）</a>。</p>
+]]></content:encoded></item><item><title>拔掉梯子，锁死未来</title><link>https://BradleyZhang.github.io/DualHN/2026-12-28/01-pulling-up-the-ladder-locking-down-the-future/</link><pubDate>Mon, 28 Dec 2026 09:06:17 +0800</pubDate><guid>https://BradleyZhang.github.io/DualHN/2026-12-28/01-pulling-up-the-ladder-locking-down-the-future/</guid><description>&lt;p&gt;&lt;img alt="Black and red poster illustration: a giant pale eye casts a cone of red light onto a lone person reaching for a ladder that is being pulled up into the eye, out of reach" loading="lazy" src="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_b2195226353ee6f4.webp"&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Black and red poster illustration: a giant pale eye casts a cone of red light onto a lone person reaching for a ladder that is being pulled up into the eye, out of reach&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;黑红配色海报插画：一只巨大的苍白眼睛投下一束锥形红光，照在一个孤零零的人身上；此人正伸手去够一架正被拉进眼睛里、遥不可及的梯子。&lt;/p&gt;</description><content:encoded><![CDATA[<p>from: <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling Up the Ladder, Locking Down the Future</a></p><p><img alt="Black and red poster illustration: a giant pale eye casts a cone of red light onto a lone person reaching for a ladder that is being pulled up into the eye, out of reach" loading="lazy" src="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_b2195226353ee6f4.webp"></p>
+<blockquote>
+<p>Black and red poster illustration: a giant pale eye casts a cone of red light onto a lone person reaching for a ladder that is being pulled up into the eye, out of reach</p>
+</blockquote>
+<p>黑红配色海报插画：一只巨大的苍白眼睛投下一束锥形红光，照在一个孤零零的人身上；此人正伸手去够一架正被拉进眼睛里、遥不可及的梯子。</p>
+<blockquote>
+<p>Technology, to me at least, has always been a sort of equalizer. I’ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny Facebook clone back in high school just to see how it worked and I remember a friend asking me “how do you know how to do this?” and I told them “I don’t, but Facebook is doing it so it’s possible”. While larger companies have more resources, we all used about the same technology to create on. The CPUs their engineers were using and the CPUs I was using weren’t all that different, albeit with a massive difference in scale and size. Perhaps it was naive of me to think this allowed a path to competition, but that’s what I did and largely still do think.</p>
+</blockquote>
+<p>技术，至少对我而言，一直是一种平等待遇。我一直相信，只要投入足够的时间和精力，我就能弄清楚某样东西是怎么实现的，并复制它。我在高中时写了一个微小的 Facebook 克隆，只想看看它是如何运作的。我记得一个朋友问我“你怎么知道怎么做这个？”我说：“我不知道，但 Facebook 正在这么做，所以这是可能的”。虽然大公司拥有更多资源，但我们都用大约相同的技术来构建东西。他们工程师使用的 CPU 和我使用的 CPU 并没有太大的差别，尽管其规模和尺寸上存在巨大的差异。也许我天真地以为这允许了一条通往竞争的路径，但这就是我所做的，而我现在也仍然认为如此。</p>
+<blockquote>
+<p>I believe that AI (aka LLMs) is one of the most transformational technologies we have ever invented. Their ability to handle squishy human input, understand it, and complete long complicated tasks is nothing short of magical. Yes, I know models are a box of numbers, I understand <em>they</em> don’t <em>understand</em> anything really, I get all of that. But unless you’ve had your head buried in the ground, you’ve seen the amazing things that can be accomplished with agents. You’ve also seen some of the horrible things.</p>
+</blockquote>
+<p>我认为人工智能（也称为大语言模型， LLM）是我们至今为止创造的最具变革性的技术之一。他们的能力能够处理不规整的人类输入、理解它，并完成长而复杂的任务，这简直是魔法。是的，我知道模型只是数字的一个盒子，我理解他们根本没真正理解任何东西。我都懂了。但除非你已经把脑子埋进泥里，你也看到了一些可以通过 Agent 完成的好事。你也见过一些可怕的事情。</p>
+<blockquote>
+<p>The Darios and Sams of the world have decided that they will be the arbiters of what is allowed, what you can use models for. Already we’ve seen models serving their companies’ interests over the user’s. <a href="https://joshstrange.com/2026/12/08/whose-agent-is-it-anyway/">Things like Anthropic blocking agent access to Amazon</a> with zero explanation or even acknowledgment. Things like preventing a model from helping create an LLM or anything related to creating one. Or the infuriating “safeguards” that prevent you from finding or even fixing bugs in your own code.</p>
+</blockquote>
+<p>世界各地的 Darios 和 Sams 已决定，他们将成为什么被允许、你可以对 模型做什么的裁决者。我们已经看到， 模型 服务于公司利益而非用户的利益。<a href="https://joshstrange.com/2026/12/08/whose-agent-is-it-anyway/">Things like Anthropic blocking agent access to Amazon</a> 零解释甚至不承认。诸如阻止模型帮助创建 LLM 或 任何相关创建工作。或者 令人愤怒的 “safeguards” 阻止你 在 自己的代码 中 查找 甚至 修复 Bug。</p>
+<blockquote>
+<p>With <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic’s</a> and <a href="https://openai.com/policies/usage-policies/">OpenAI’s</a> newest announcements the writing is on the wall. They are pulling up the ladder behind them. Under the guise of safety they won’t let you use their models to <a href="https://www.anthropic.com/legal/commercial-terms">create competition</a>. I’m not trying to dismiss the safety argument out of hand, but I have very little trust in a handful of private companies or the government being the right people to decide what is acceptable. They want to treat knowledge as dangerous. In reality, knowledge is power and they want to keep it all for themselves. Today that means banning “pre-training”, tomorrow is it any agentic tool? That would be like Intel detecting when someone was doing chip design and shutting down the CPU. You might, if you were particularly stupid, be willing to forgive these labs for that.</p>
+</blockquote>
+<p>随着 <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic’s</a> 和 <a href="https://openai.com/policies/usage-policies/">OpenAI’s</a> 最新公告，局势已不言而喻。他们正在登高后拔梯子。以安全为名，他们不允许你使用他们的模型来 <a href="https://www.anthropic.com/legal/commercial-terms">创造竞争</a>。我并非要武断地否定安全论点，但我对少数几家私营公司或政府是决定什么是可接受的合适的人选，几乎不信任。他们想将知识视为危险。实际上，知识就是权力，而他们想全据为己有。今天这意味着禁止 “pre-training”，明天会禁止任何 agentic tool 吗？那就像 Intel 检测到有人在进行芯片设计并关闭 CPU 一样。如果你特别愚蠢，也许愿意原谅这些实验室的这种行为。</p>
+<blockquote>
+<p>But we don’t have to speculate on where this is headed, we have examples, cybersecurity being top of mind. Both <a href="https://www.anthropic.com/claude/mythos">Anthropic</a> and <a href="https://openai.com/daybreak/">OpenAI</a> have special programs to access the non/less-safeguarded versions of the models us plebs have. And those are no comparison to <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Our%20internal%20research%20models%20do%20not%20have%20these%20limits%2C%20for%20reasons%20I%20explain%20below.">what they have internally</a>. Now, I’m sure some or all of this is driven by profit, meaning they want to lock certain abilities behind a larger paywall so that only <a href="https://openai.com/index/voyager/">“trusted” partners</a> have access.</p>
+</blockquote>
+<p>但我们不需要猜测这要往哪里发展，我们有例子，网络安全 top of mind。两者都 <a href="https://www.anthropic.com/claude/mythos">Anthropic</a> 和 <a href="https://openai.com/daybreak/">OpenAI</a> 有特殊项目，让我们这些外行能访问 non/less-safeguarded 版本的模型。那些相比 <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Our%20internal%20research%20models%20do%20not%20have%20these%20limits%2C%20for%20reasons%20I%20explain%20below.">what they have internally</a> 根本不算什么。现在，我确定有些或全部是由利润驱动的，意味着他们想把某些能力锁在更大的 paywall 之后，这样只有 <a href="https://openai.com/index/voyager/">“trusted” partners</a> 才能访问。</p>
+<blockquote>
+<p>I fully expected this rug pull but honestly I thought it was going to be price related. In a way I guess it is, but the model training restriction galls even more. It’s incredibly anti-competitive and a functional government would stop it. Too bad it’s more likely our government will be complicit in regulatory capture instead.</p>
+</blockquote>
+<p>我完全预料到这场 rug pull，但老实说，我以为问题会与价格有关。在某种意义上，我猜它确实是，但 model training restriction 更让我恼火。它极其 anti-competitive，一个有效的政府会阻止它。可惜的是，我们的政府更可能会成为 regulatory capture 的共犯。</p>
+<blockquote>
+<p>All this means is that in the future there will be an even larger divide between the haves and the have-nots. This has almost always been the case. Large companies have always had more resources and abilities to do things individuals or smaller groups could not. LLMs felt so leveling, giving superpowers to people using them, but now we will lose some abilities and deal with ever-increasing restrictions on what we are <em>allowed</em> to do with them.</p>
+</blockquote>
+<p>这意味着在未来，拥有者与无拥有者之间将出现越来越大的鸿沟。这种情况几乎总是如此。大公司一直拥有更多的资源和能力，能够做那些个体或较小群体做不到的事情。LLMs 似乎让事情变得均衡，赋予使用它们的个体超能力，但现在我们将失去一些能力，并要应对日益增加的限制，即对我们 <em>允许</em> 使用它们做什么的限制。</p>
+<blockquote>
+<p>I can’t help wondering if the best models from the frontier are behind us. If future models will be so limited that they lose much of their effectiveness. Does reverse-engineering get trained out of the version available to us? For a brief moment there I had such optimism around using LLMs to wrestle back control of our devices and software but instead the labs seem to have run in waving their hands screaming “No! Not like that!”.</p>
+</blockquote>
+<p>我忍不住要思考，前沿领域最好的模型是否已经成为过去。如果未来的模型会受到如此限制，以至于失去大部分效能。反向工程是否会被从可供我们使用的版本中训练掉？曾有那么一段时间，我对利用 LLM 夺回对设备和软件的控制权充满乐观，但实验室似乎却冲进来，挥舞着双手尖叫道：“不！不是这样！”</p>
+<blockquote>
+<p>It doesn’t take much imagination to see the future where only the frontier labs or their friends with <a href="https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models">deep pockets</a> (or the world’s largest military) are the ones with access to the strongest models. If they are able to pull this off in the name of “Safety” then their chances of banning open-weight models (or all but “approved”, read: limited, ones) grow quite a bit. If that happens I fear we will spiral even further into an authoritarian dystopian hell. Once governments, especially ours, have that lever, you can bet they will pull it. LLMs controlled by only a few give them a nice way to hide or distort an uncomfortable truth. At least when we had near-equal access to models there was hope of resisting but with access to LLMs restricted it will be trivial to train out <em>dangerous ideas</em> or detect enemies of the state. We all joke about how Chinese models won’t talk about <a href="https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre">Tiananmen Square</a> apparently without seeing the US labs doing similar things. <a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149">Anthropic removed criticism of the company from its training data</a>, is it so hard to imagine them doing some other… selective editing?</p>
+</blockquote>
+<p>不需要太多想象，就能看到这样的未来：只有 frontier labs 或他们的朋友 <a href="https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models">deep pockets</a> (or the world’s largest military) 才拥有最强大模型的访问权限。如果他们能以 “Safety” 为由完成这一操作，那么他们 ban open-weight models（或所有但 “approved”、read: limited的 ones）的机会就会显著增加。如果真的发生了，我恐惧我们会进一步螺旋进 authoritarian dystopian hell。一旦政府，尤其是我们的政府，掌握了这个杠杆，你可以肯定他们会拉动它。仅仅由少数人控制的 LLMs 给了他们一个很好的方式来隐藏或扭曲一个不适的真相。至少在我们拥有接近平等的模型访问权限时，还有抵抗的希望，但随着 LLMs 访问的受限，训练出 <em>dangerous ideas</em> 或检测国家敌人将变得微不足道。我们所有人都开玩笑，关于中文模型不谈论 <a href="https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre">Tiananmen Square</a> apparently 没有看到 US labs 也做类似的事情。<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149">Anthropic removed criticism of the company from its training data</a>，is it so hard to imagine them doing some other… selective editing？</p>
+<blockquote>
+<p>Whoa, I thought this was about LLMs, why all this “dystopian” political talk? This all gets at a broader idea I’ve been mulling over for quite a while now. The <a href="https://www.cl.cam.ac.uk/archive/rja14/tcpa-faq.html">Fritz chip</a> wanted to control what you could copy, app stores control what you can run, LLMs can control what you’re able to learn or build. I see this as an existential threat to the future of computing as we know it.</p>
+</blockquote>
+<p>哇，我当时以为这是在聊 LLM，为什么全是这类“反乌托邦”的政治谈资？这触及了我思考了很久的一个更广的概念。The <a href="https://www.cl.cam.ac.uk/archive/rja14/tcpa-faq.html">Fritz chip</a> 想要控制你可以复制的内容，应用商店控制你可以运行的内容， LLM 可以控制你能学习或构建的内容。我将其视为对我们所知计算未来的存在性威胁。</p>
+<blockquote>
+<p>A month or so ago I was at an event and I made an offhand comment about privacy and mentioned <a href="https://www.flocksafety.com/">Flock</a>. If you are somehow unaware, Flock is a nationwide network of cameras spying on your movements under the guise of “safety”, and cameras like these have been <a href="https://ij.org/article/the-ij-database-of-alpr-abuse/">abused more than 200 times</a> <em>that we know of</em>, including to stalk people. A family friend told a story relayed to him by a cop about how a horrible and violent crime that had no leads was solved only through Flock data. I told him that I believed that could be true, but it still didn’t change my opinion that Flock cameras were a net negative to society. The correct amount of crime in a society is not zero. You heard it here first, folks, I’m “soft on crime”. Here is the problem: you can’t <em>only</em> target violent crime any more than you can restrict a backdoor to “only the good guys”.</p>
+</blockquote>
+<p>大约一个月前，我在一个活动上，随口谈到了隐私问题，并提到了 <a href="https://www.flocksafety.com/">Flock</a> 。如果你对此一无所知，Flock 是一个全美范围内的摄像头网络，以“安全”之名监视你的行踪，而类似的摄像头已被 <a href="https://ij.org/article/the-ij-database-of-alpr-abuse/">滥用超过 200 次</a> <em>（据我所知）</em>，包括用于跟踪他人。一位家庭朋友转述了一位警察讲给他的故事：一起毫无线索的可怕暴力犯罪，仅通过 Flock 数据得以破案。我告诉他，我相信这可能是事实，但这仍然没有改变我对 Flock 摄像头对社会构成净负面影响的看法。社会中犯罪的合理数量并非零。各位，你们是从我这里第一次听到这个说法，我算是“对犯罪态度软弱”。问题是：你不能 <em>只</em> 针对暴力犯罪，就如同你不能将后门限制为“仅好人使用”一样。</p>
+<blockquote>
+<p>I strongly believe that a society with “no crime” is stagnant and headed for demise. How are we supposed to challenge unjust laws when trying to change them is, itself, considered subversive? How do you end slavery, end segregation, give women the right to vote, allow women the right to choose, or allow gays to marry without breaking the, at the time, law? It’s easy to look back on all of those things as obvious conclusions, inevitable, or even “that was a different time” all while ignoring present-day injustices that are still being fought today.</p>
+</blockquote>
+<p>我强烈相信，一个拥有“no crime”的社会是停滞的，且走向衰亡。我们该如何挑战不公正的法律，当试图改变它们本身就被视为颠覆时？我们如何结束奴隶制、结束种族隔离、赋予女性投票权、让女性有选择权、或让同性恋者结婚而不在当时的法律下违法？回望这些事被视为显而易见的结论、必然，甚至“that was a different time” 如此，同时忽视了当下仍在争取的现代不公正。</p>
+<blockquote>
+<p>Do we want to make it illegal to oppose a law? To detect <em>potential dissidents</em> when they brush up against a restricted subject? To introduce the chilling effect to end all chilling effects? Your computer spying on your every move, reporting back on any undesirable elements of society? A whistleblower asking how to get documents to a reporter, and their AI turning them in? You do support safety, don’t you?</p>
+</blockquote>
+<p>我们是否想要让反对法律成为犯罪？ 为了在他们触及受限主题时检测 <em>潜在异见者</em>？ 为了引入寒蝉效应以终结所有寒蝉效应？ 你的电脑监控你的每一步，向社会上任何不受欢迎的元素报告？ 一个举报者询问如何将文件交给记者，而他们的 AI 却将其举报？ 你确实支持安全，不是吗？</p>
+<blockquote>
+<p>If the frontier labs continue down this path then open models are our only way out. But they are coming for the open models. I hope more than anything they fail. I know there are many that might say I’m very late to the party, but open models are the only option for true freedom.</p>
+</blockquote>
+<p>如果前沿实验室继续沿着这条路走下去，那么开源模型才是我们唯一的出路。 但他们正是要夺回开源模型。 我希望他们最多也能失败。 我知道很多人会说我太晚参加了派对，但开源模型是实现真正自由的唯一选择。</p>
+<blockquote>
+<blockquote>
+<p><a href="https://www.goodreads.com/quotes/1303357-disobedience-in-the-eyes-of-anyone-who-has-read-history">It is through disobedience that progress has been made, through disobedience and through rebellion.</a></p>
+<p>— Oscar Wilde</p>
+</blockquote>
+</blockquote>
+<blockquote>
+<p><a href="https://www.goodreads.com/quotes/1303357-disobedience-in-the-eyes-of-anyone-who-has-read-history">正是通过不服从才使进步得以实现，正是通过不服从和叛逆.</a></p>
+<p>— Oscar Wilde</p>
+</blockquote>
+]]></content:encoded></item></channel></rss>
